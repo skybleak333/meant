@@ -10,21 +10,19 @@ on:
 permissions:
   contents: read
 
+# A tag and its branch arrive together: one after the other, because free Macs are scarce.
+concurrency:
+  group: ${{ github.sha }}
+
 jobs:
-  test:
+  app:
     runs-on: macos-26
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
       # Tests that need the speech models are skipped: the models are not in the repository.
       - run: swift test
         working-directory: Packages/MeantKit
-
-  app:
-    runs-on: macos-26
-    timeout-minutes: 20
-    steps:
-      - uses: actions/checkout@v7
       - run: scripts/build-app.sh Release
       - run: |
           codesign --verify --deep --strict dist/Meant.app
@@ -36,7 +34,7 @@ jobs:
 
   release:
     if: startsWith(github.ref, 'refs/tags/v')
-    needs: [test, app]
+    needs: app
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
