@@ -17,16 +17,25 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  app:
+  # The libraries are for Apple Silicon only, so the tests need such a Mac, and GitHub does not always have one free.
+  test:
     runs-on: macos-26
-    timeout-minutes: 30
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
       # Tests that need the speech models are skipped: the models are not in the repository.
       - run: swift test
         working-directory: Packages/MeantKit
+
+  # Intel Macs are easier to get, and Xcode builds for Apple Silicon on them just as well.
+  app:
+    runs-on: macos-26-intel
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
       - run: scripts/build-app.sh Release
       - run: |
+          test "$(lipo -archs dist/Meant.app/Contents/MacOS/Meant)" = arm64
           codesign --verify --deep --strict dist/Meant.app
           ditto -c -k --keepParent dist/Meant.app Meant.zip
       - uses: actions/upload-artifact@v7
@@ -34,6 +43,7 @@ jobs:
           name: Meant
           path: Meant.zip
 
+  # Does not wait for the test job: run the tests on your own Mac before you raise the version.
   release:
     if: github.ref == 'refs/heads/main'
     needs: app

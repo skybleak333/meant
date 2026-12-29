@@ -5,7 +5,7 @@ config=${1:-Release}
 log=build/xcodebuild.log
 mkdir -p build dist
 if ! xcodebuild -project Meant.xcodeproj -scheme Meant -configuration "$config" -derivedDataPath build/DerivedData \
-     -destination 'platform=macOS,arch=arm64' build >"$log" 2>&1; then
+     -destination 'generic/platform=macOS' ARCHS=arm64 build >"$log" 2>&1; then
   grep -E "error:|Error:" "$log" | grep -v "^Command line" | sort -u | cut -c1-320 | head -40
   exit 1
 fi
