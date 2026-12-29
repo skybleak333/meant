@@ -137,9 +137,11 @@ There is very little code between you and the AI. How Meant writes is decided by
 
 ```sh
 git clone https://github.com/skybleak333/meant.git && cd meant
-scripts/build-app.sh Release                       # → dist/Meant.app, no Apple developer account needed
-cd Packages/MeantKit && swift test                 # the tests
+scripts/build-app.sh Release          # makes dist/Meant.app
+cd Packages/MeantKit && swift test    # runs the tests
 ```
+
+You need Xcode 26 or later and no Apple developer account.
 
 <details>
 <summary>Run the evaluation, change the project, find your way around</summary>
