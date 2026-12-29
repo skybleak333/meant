@@ -43,4 +43,4 @@ export GIT_INDEX_FILE=$work/index
 git read-tree origin/main
 git update-index --add --cacheinfo "100644,$(git hash-object -w dist/Meant.zip),Meant.zip"
 commit=$(git commit-tree "$(git write-tree)" -p origin/main -m "$tag")
-git push --force origin "$commit:refs/heads/notarized"
+git push --force origin "${commit}:refs/heads/notarized"
