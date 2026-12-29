@@ -11,4 +11,4 @@ The first release. You ramble, your AI gets a clear task.
 - Add to a finished task by voice, answer a question when a word was not clear, turn selected notes into a task.
 - Your own API key: Claude, OpenAI, Gemini, OpenRouter or any address with the OpenAI API, Ollama and LM Studio included.
 
-**Install:** needs macOS 26 and Apple Silicon. Unzip, move `Meant.app` to Applications, open it. The app is not notarized, so macOS blocks the first launch: System Settings → Privacy & Security → “Open Anyway”.
+**Install:** needs macOS 26 and Apple Silicon. Unzip, move `Meant.app` to Applications, open it. The app is signed and notarized by Apple.

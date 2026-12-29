@@ -1,0 +1,26 @@
+name: Notarized release
+
+# scripts/notarize.sh --publish pushes the notarized Meant.zip to this branch; the commit message is the tag of the release.
+on:
+  push:
+    branches: [notarized]
+
+permissions:
+  contents: write
+
+jobs:
+  replace:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=$(git log -1 --format=%s)
+          awk -v title="## ${tag#v}" '$0 == title {on = 1; next} /^## / {on = 0} on' CHANGELOG.md > notes.md
+          test -s notes.md
+          printf '\nSHA-256 of `Meant.zip`: `%s`\n' "$(sha256sum Meant.zip | cut -d' ' -f1)" >> notes.md
+          gh release upload "$tag" Meant.zip --clobber
+          gh release edit "$tag" --notes-file notes.md
+          git push origin --delete notarized

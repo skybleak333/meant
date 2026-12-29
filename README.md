@@ -123,11 +123,10 @@ The voices were synthetic and the rules were tuned on these sets, so a live voic
 You need macOS 26 and a Mac with Apple Silicon.
 
 1. [Download Meant.zip](https://github.com/skybleak333/meant/releases/latest/download/Meant.zip), unzip it, move `Meant.app` to Applications and open it.
-2. macOS blocks the first launch, because the app is not notarized by Apple. Open System Settings → Privacy & Security and click **Open Anyway**.
-3. Allow the microphone and Accessibility. The second one lets Meant insert text; without it the task goes to the clipboard.
-4. Paste an API key, or skip it and dictate plain text.
+2. Allow the microphone and Accessibility. The second one lets Meant insert text; without it the task goes to the clipboard.
+3. Paste an API key, or skip it and dictate plain text.
 
-The interface is in English and Russian. After an update macOS may ask for the permissions again.
+The app is signed and notarized by Apple, so it opens without warnings about an unknown developer. The interface is in English and Russian.
 
 ## Make it yours
 

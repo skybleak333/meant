@@ -2,6 +2,7 @@ name: Build
 
 # Every push is built and tested. When main has a version that was not released yet, the app is published as a release.
 # To release: raise MARKETING_VERSION in project.yml, run xcodegen, describe the version in CHANGELOG.md, push.
+# When the release is out, run scripts/notarize.sh --publish on the Mac with the Developer ID.
 on:
   push:
     branches: [main]
