@@ -1,0 +1,22 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSMicrophoneUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meant uses the microphone only while you dictate. The sound never leaves this Mac."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meant слушает микрофон только во время диктовки. Звук никогда не покидает этот Mac."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

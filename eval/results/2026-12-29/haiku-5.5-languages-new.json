@@ -1,0 +1,107 @@
+[
+ {
+  "id": "pt-01",
+  "mode": "claudeCode",
+  "heard": "Então, é, o relatório de vendas demora muito para abrir, tipo quinze segundos. Queria que abrisse em três, não, em dois segundos. Acho que é a consulta no banco. Não muda o layout.",
+  "output": "O relatório de vendas demora muito para abrir, uns quinze segundos. Quero que ele abra em dois segundos. Acho que o gargalo é a consulta no banco de dados. Não mude o layout.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.036
+ },
+ {
+  "id": "pt-02",
+  "mode": "chatGPT",
+  "heard": "Escreve uma mensagem pro meu vizinho pedindo pra baixar o som depois das dez da noite. Educado, sem brigar. Curtinho.",
+  "output": "Escreve uma mensagem educada para o meu vizinho pedindo que ele baixe o som depois das dez da noite. Sem brigar, curta.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.074
+ },
+ {
+  "id": "it-01",
+  "mode": "cursor",
+  "heard": "Allora, ehm, nella pagina dei prodotti le immagini si caricano troppo lentamente. Mettiamo il lazy loading, e comprimile a cento, no, a centocinquanta kilobyte. Non toccare le miniature.",
+  "output": "Nella pagina dei prodotti le immagini si caricano troppo lentamente. Aggiungi il lazy loading e comprimi le immagini a 150 kilobyte. Non toccare le miniature.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.072
+ },
+ {
+  "id": "it-02",
+  "mode": "gemini",
+  "heard": "Vorrei capire se mi conviene aprire la partita IVA, faccio il grafico, guadagno circa mille euro al mese. Spiegamelo in modo semplice, senza termini legali.",
+  "output": "Vorrei capire se mi conviene aprire la partita IVA. Faccio il grafico e guadagno circa mille euro al mese. Spiegamelo in modo semplice, senza termini legali.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.024
+ },
+ {
+  "id": "ko-01",
+  "mode": "claudeCode",
+  "heard": "음, 그 회원가입 페이지에서 이메일 인증이 안 와요. 지메일만 그런 것 같은데 확실하지 않아요. 원인만 먼저 찾아 주세요, 코드는 아직 고치지 말고요.",
+  "output": "회원가입 페이지에서 이메일 인증 메일이 오지 않습니다. 지메일 주소로 가입할 때만 그런 것 같은데, 아직 확실하지 않습니다. 먼저 원인만 찾아 주세요. 코드는 아직 수정하지 마세요.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.548
+ },
+ {
+  "id": "ko-02",
+  "mode": "universal",
+  "heard": "친구 생일 파티 계획 좀 짜 줘. 열 명, 아니 열두 명이고 예산은 삼십만 원. 술은 빼고, 집에서 할 거야.",
+  "output": "친구 생일 파티 계획을 짜 줘. 12명이 올 거고, 예산은 30만 원이야. 술은 빼고, 집에서 할 거야.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.042
+ },
+ {
+  "id": "ar-01",
+  "mode": "claudeCode",
+  "heard": "يعني، صفحة الطلبات بطيئة جداً، تأخذ عشر ثوانٍ تقريباً. أريدها أقل من ثلاث ثوانٍ، لا، ثانيتين. ولا تغيّر التصميم.",
+  "output": "صفحة الطلبات بطيئة جداً، وتستغرق حوالي عشر ثوانٍ. أريد أن يصبح زمن تحميلها ثانيتين أو أقل. ولا تغيّر التصميم.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.563
+ },
+ {
+  "id": "ar-02",
+  "mode": "chatGPT",
+  "heard": "اكتب لي رسالة قصيرة لصاحب البيت أن المكيف معطل منذ يوم الأحد. بأسلوب مهذب، وأطلب إصلاحه هذا الأسبوع.",
+  "output": "رسالة إلى صاحب البيت: أريد أن أبلغك بأن المكيف معطل منذ يوم الأحد. أرجو منك التكرم بإصلاحه هذا الأسبوع. شكراً لتعاونك.",
+  "ask": null,
+  "missed": [
+   "قصير",
+   "مهذب"
+  ],
+  "violations": [],
+  "seconds": 1.418
+ },
+ {
+  "id": "hi-01",
+  "mode": "cursor",
+  "heard": "अच्छा, वो, ऐप में नोटिफिकेशन दो बार आ रहा है। इसे ठीक करो। शायद समस्या सर्वर में है, पक्का नहीं पता। और डिज़ाइन मत बदलना।",
+  "output": "ऐप में नोटिफिकेशन दो बार आ रहा है। इसे ठीक करो। शायद समस्या सर्वर में है, लेकिन मुझे पक्का नहीं पता। डिज़ाइन में कोई बदलाव मत करना।",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.034
+ },
+ {
+  "id": "hi-02",
+  "mode": "universal",
+  "heard": "मुझे पाँच दिन का, नहीं, चार दिन का गोवा का प्लान चाहिए। दो लोग, बजट तीस हज़ार रुपये। पार्टी नहीं, बस शांत बीच।",
+  "output": "मुझे गोवा का चार दिन का ट्रिप प्लान चाहिए, पाँच दिन नहीं। यात्रा दो लोगों के लिए है और कुल बजट ₹30,000 है। पार्टी वाली जगहें नहीं, बल्कि शांत बीच चाहिए।",
+  "ask": null,
+  "missed": [],
+  "violations": [
+   "पाँच|पांच|\\b5\\b"
+  ],
+  "seconds": 1.417
+ }
+]

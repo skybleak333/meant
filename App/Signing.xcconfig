@@ -1,0 +1,10 @@
+// The default is ad-hoc signing: it builds on any Mac without a developer account.
+// The downside: after every build macOS asks for Accessibility and the microphone again.
+// To keep the permissions, create Signing.local.xcconfig next to this file:
+//   MEANT_TEAM = XXXXXXXXXX
+//   MEANT_SIGN_IDENTITY = Apple Development: Name (YYYYYYYYYY)
+//   MEANT_ENTITLEMENTS = App/Meant/Resources/Meant.entitlements
+MEANT_TEAM =
+MEANT_SIGN_IDENTITY = -
+MEANT_ENTITLEMENTS = App/Meant/Resources/MeantAdHoc.entitlements
+#include? "Signing.local.xcconfig"

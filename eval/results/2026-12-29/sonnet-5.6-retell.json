@@ -1,0 +1,82 @@
+[
+ {
+  "id": "retell-ru-newsletter",
+  "mode": "claudeCode",
+  "heard": "Ну вот смотри, значит, рассылка наша, да, она сейчас такая, ну, никакая, её никто не открывает почти. Надо её как-то оживлять, то есть прям чтобы людям хотелось. Ты посмотри, как другие делают, можешь сразу несколько взять, ну чтобы не только магазины, там можешь ещё блоги какие-нибудь потом взять, как бы, да. Главное понять, за что люди цепляются, почему они вообще открывают, вот это прям найди. И по ходу сразу пробуй, не жди меня, там темы писем, вот это всё. Ну и чтобы было красиво, конечно. Только скидки нигде не обещай, у нас их нет сейчас, и подписывай просто от меня, не от компании.",
+  "output": "Наша рассылка сейчас никакая, её почти никто не открывает. Надо её как-то оживить, чтобы людям прямо хотелось. Посмотри, как делают другие. Можешь взять сразу несколько, и не только магазины: потом можешь взять ещё какие-нибудь блоги. Главное, найди, за что люди цепляются и почему вообще открывают письма.\n\nПо ходу дела сразу пробуй сам, не жди меня: темы писем и всё такое. И чтобы было красиво, конечно.\n\nСкидки нигде не обещай, у нас их сейчас нет. Подписывай просто от меня, не от компании.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 2.092
+ },
+ {
+  "id": "retell-ru-game",
+  "mode": "claudeCode",
+  "heard": "Короче, я вчера с другом играл в нашу игру, и он говорит, что там на третьем уровне вообще непонятно, куда идти, ну он прям минут десять ходил кругами. Я сам не проверял, но он вроде нормально играет обычно, так что, наверное, реально проблема. И плюс вот я думаю, надо уже какие-то награды сделать за прохождение, ну чтобы человек возвращался, понимаешь, не то что прошёл и забыл. Там, не знаю, скины какие-нибудь, может, карта секретная, ну что-то такое, прикольное. Но чтобы и без них нормально игралось, чтобы не получилось, что ты без скинов как лох. А, и музыка в меню громкая, ну это так, мелочь, потом можно.",
+  "output": "Мой друг вчера играл в нашу игру и сказал, что на третьем уровне вообще непонятно, куда идти: он прям минут десять ходил кругами. Сам я это не проверял, но играет он вроде нормально, так что, наверное, это реально проблема.\nЕщё я думаю, что уже надо сделать какие-то награды за прохождение, чтобы человек возвращался, а не так, что прошёл и забыл. Например, какие-нибудь скины, может, секретную карту, что-то такое, прикольное.\nИ мелочь, это можно потом: музыка в меню громкая.\nБез наград тоже должно нормально играться, чтобы не получилось, что без скинов ты как лох.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 2.613
+ },
+ {
+  "id": "retell-ru-choose",
+  "mode": "universal",
+  "heard": "Я вот, честно говоря, не знаю, какую тему для диплома брать. Ты глянь, вот там список, который я кидал, изучи, чтобы это было, ну, не слишком сложно и не на полгода, но при этом, чтобы нормально смотрелось, чтобы комиссия не сказала, что это реферат. Я больше по базам данных, фронтенд вообще не моё. И скажи, с какой бы ты сам начал и почему. Можешь, если хочешь, свою какую-нибудь предложить, если там всё скучное. Только без нейросетей, пожалуйста, у нас уже полгруппы про нейросети пишет.",
+  "output": "Не знаю, какую тему взять для диплома. Изучи список, который я кидал, и подбери такую, чтобы было не слишком сложно и не на полгода, но при этом нормально смотрелось и комиссия не сказала, что это реферат. Я больше по базам данных, фронтенд вообще не моё.\n\nСкажи, с какой темы ты бы сам начал и почему. Если всё в списке скучное, можешь, если хочешь, предложить свою. Только без нейросетей, у нас уже полгруппы про них пишет.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 2.091
+ },
+ {
+  "id": "retell-ru-goal",
+  "mode": "claudeGoal",
+  "heard": "Так, цель такая, получается. Надо сайт наш довести до ума, то есть он сейчас грузится долго, ну секунд шесть на телефоне, это вообще не дело. Надо, чтобы до двух хотя бы. Картинки там огромные, я думаю, из-за них, но может, и скрипты эти рекламные, посмотри. И чтобы ничего не поехало, то есть дизайн как есть, так и остался. Проверяй через лайтхаус, там мобильный режим. Можешь картинки пережать, можешь формат поменять, как хочешь. Ну и всё по шагам делай, и каждый раз пиши, сколько стало, чтобы я видел прогресс. Рекламу саму не убирай, она деньги приносит.",
+  "output": "/goal Готово, когда наш сайт на телефоне грузится максимум за 2 секунды, проверено через Lighthouse в мобильном режиме, а дизайн остался как есть. Сейчас сайт грузится долго, секунд 6 на телефоне, это никуда не годится. Картинки там огромные, и я думаю, что дело в них, но, может быть, и в рекламных скриптах, посмотри. Картинки можешь пережать, можешь поменять им формат, как хочешь. Делай всё по шагам и каждый раз пиши, сколько стало, чтобы я видел прогресс. Дизайн должен остаться прежним, ничего не должно поехать. Саму рекламу не убирай, она приносит деньги.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 2.089
+ },
+ {
+  "id": "retell-en-onboarding",
+  "mode": "claudeCode",
+  "heard": "So, okay, the thing is, people sign up and then they just, like, vanish, right, we get maybe forty percent who never even create a first project. And I keep thinking it is the empty screen, but honestly I am not sure, could be the email thing too. So what I want is, go look at how a few others do it, not just Notion, take maybe something small and scrappy as well, and figure out what actually makes somebody do that first thing. That is the main part, really. Then you can just start changing stuff as you go, you do not have to ask me each time. Oh and keep it friendly, not, you know, corporate. And do not touch the pricing page, Mia is on that.",
+  "output": "People sign up and then just vanish: we get maybe 40% who never even create a first project. I keep thinking it's the empty screen, but honestly I'm not sure, it could be the email thing too.\n\nLook at how a few others do it, not just Notion, maybe something small and scrappy as well, and figure out what actually makes somebody do that first thing. That's the main part, really. Then you can just start changing stuff as you go, you don't have to ask me each time.\nKeep it friendly, not corporate. Don't touch the pricing page, Mia is on that.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.618
+ },
+ {
+  "id": "retell-en-research",
+  "mode": "chatGPT",
+  "heard": "I kind of want to understand, um, sleep, like why I wake up at four in the morning all the time, it has been two months now. I do not want pills or anything. I already tried no coffee after noon and, uh, it did nothing. And everybody online says the same ten things, so I would rather hear, like, what is actually proven versus what people just repeat. You can go deep, I do not mind reading. But in normal words, I am not a doctor. And maybe tell me at what point I should really go see someone.",
+  "output": "I want to understand sleep, specifically why I keep waking up at four in the morning. It has been going on for two months. I already tried having no coffee after noon, and it did nothing. I do not want pills or anything like that.\n\nEverybody online says the same ten things, so I would rather hear what is actually proven versus what people just repeat. Also maybe tell me at what point I should really go see someone.\n\nYou can go deep, I do not mind reading, but use normal words, I am not a doctor.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.713
+ },
+ {
+  "id": "retell-es-tienda",
+  "mode": "claudeCode",
+  "heard": "A ver, es que la tienda, o sea, la gente mete cosas en el carrito y luego no compra, ¿sabes? Yo creo que es por el envío, que sale al final de golpe, pero no lo tengo claro. Mira cómo lo hacen otras, coge varias, no solo Amazon, alguna pequeña también. Lo importante es entender en qué momento se van. Y ve cambiando cosas sobre la marcha, no hace falta que me preguntes. Que quede bonito, eso sí. Y los precios no los toques, que los lleva mi hermano.",
+  "output": "La gente mete cosas en el carrito de la tienda y luego no compra. Creo que es por el envío, que sale de golpe al final, pero no lo tengo claro. Lo importante es entender en qué momento se van.\nMira cómo lo hacen otras tiendas, coge varias, no solo Amazon, también alguna pequeña. Ve cambiando cosas sobre la marcha, no hace falta que me preguntes. Eso sí, que quede bonito.\nNo toques los precios, que los lleva mi hermano.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.718
+ },
+ {
+  "id": "retell-uk-app",
+  "mode": "claudeCode",
+  "heard": "Ну дивись, у нас застосунок для бігу, і люди ставлять його, а через тиждень видаляють. Мені здається, що їм просто нудно, але я не впевнений. Треба зробити так, щоб хотілося повертатися, ну, може, якісь челенджі з друзями, може, медальки, я не знаю, подивись, що працює в інших, не тільки в Strava, візьми ще щось маленьке. Головне, щоб це не дратувало, бо я сам ненавиджу ці пуші щогодини. Можеш одразу робити, що зрозуміло, а де сумніваєшся, спитай. І батарею не саджай, це зараз і так больна тема.",
+  "output": "Треба зробити так, щоб у наш застосунок для бігу хотілося повертатися: зараз люди ставлять його, а через тиждень видаляють. Мені здається, що їм просто нудно, але я не впевнений.\nМожливо, це якісь челенджі з друзями, можливо, медальки, я не знаю. Подивись, що працює в інших: не тільки в Strava, а візьми ще щось маленьке.\nТе, що зрозуміло, можеш одразу робити, а де сумніваєшся, спитай.\nГоловне, щоб це не дратувало, бо я сам ненавиджу пуші щогодини. І не саджай батарею, це зараз і так болюча тема.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 2.089
+ }
+]

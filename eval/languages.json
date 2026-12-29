@@ -1,0 +1,890 @@
+[
+  {
+    "id": "uk-01",
+    "lang": "uk",
+    "voice": "Lesya",
+    "mode": "claudeCode",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Так, е-е, слухай, у нас бот у Telegram, він, ну, іноді не відповідає на команду start. Десь раз на двадцять, ні, на тридцять запусків. Я не впевнений, але мені здається, що проблема в базі. Подивись, будь ласка, і полагодь, але формат повідомлень не міняй.",
+    "must": [
+      "telegram|телеграм",
+      "start",
+      "30|тридцят",
+      "баз",
+      "формат",
+      "впевнен|здається|можлив|ймовірн|підозр|перевір"
+    ],
+    "mustNot": [
+      "двадцят|\\b20\\b"
+    ],
+    "expectLanguage": "uk",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "uk-02",
+    "lang": "uk",
+    "voice": "Lesya",
+    "mode": "chatGPT",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Мені треба лист до орендодавця, коротенький. Що в нас з понеділка тече кран у ванній, я вже двічі дзвонив, ніхто не прийшов. Ввічливо, але, ну, щоб він зрозумів, що треба терміново. Без погроз.",
+    "must": [
+      "лист",
+      "орендодав",
+      "понеділ",
+      "кран",
+      "ванн",
+      "двічі|\\b2\\b|два рази",
+      "ввічлив",
+      "термінов",
+      "погроз"
+    ],
+    "mustNot": [],
+    "expectLanguage": "uk",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "uk-03",
+    "lang": "uk",
+    "voice": "Lesya",
+    "mode": "cursor",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "У списку замовлень додай фільтр за датою. Спочатку я думав за місяцем, але ні, давай за тижнем. І ще сортування, щоб нові були зверху. Кнопку експорту не чіпай.",
+    "must": [
+      "замовлен",
+      "фільтр",
+      "тижн|тижд",
+      "сортув|нов",
+      "зверху|вгорі|спочатку|перш",
+      "експорт"
+    ],
+    "mustNot": [
+      "місяц"
+    ],
+    "expectLanguage": "uk",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "uk-04",
+    "lang": "uk",
+    "voice": "Lesya",
+    "mode": "universal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Ем, склади мені план поїздки до Львова, на три дні, ні, стривай, на чотири. Нас двоє і собака. Готель не дорожче двох тисяч гривень за ніч. Музеї не треба, краще кав'ярні і щось погуляти.",
+    "must": [
+      "льв",
+      "чотири|\\b4\\b",
+      "собак",
+      "2\\s?000|дві тисячі|двох тисяч",
+      "грив|₴",
+      "музе",
+      "кав.ярн|кафе"
+    ],
+    "mustNot": [
+      "\\bтри\\b|\\b3\\b"
+    ],
+    "expectLanguage": "uk",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "uk-05",
+    "lang": "uk",
+    "voice": "Lesya",
+    "mode": "codex",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Треба скрипт на Python, який проходить по папці invoices і перейменовує пдф файли за датою. Якщо дати в файлі нема, то пропускає і пише в лог. І готово буде тоді, коли всі тести проходять.",
+    "must": [
+      "python",
+      "invoices",
+      "pdf|пдф",
+      "дат",
+      "пропуска|пропусти",
+      "лог",
+      "тест"
+    ],
+    "mustNot": [],
+    "expectLanguage": "uk",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "de-01",
+    "lang": "de",
+    "voice": "Anna",
+    "mode": "claudeCode",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Ähm, also, der Login auf der mobilen Seite ist kaputt, man tippt auf Anmelden und es passiert, ja, nichts. Nur auf dem iPhone, glaube ich, auf Android habe ich es nicht getestet. Schau mal in auth.js nach, und bitte keine neuen Abhängigkeiten.",
+    "must": [
+      "login|anmeld",
+      "mobil",
+      "iphone",
+      "android",
+      "auth\\.js",
+      "abhängigkeit",
+      "glaube|vermut|wahrschein|getestet|möglich|vielleicht"
+    ],
+    "mustNot": [],
+    "expectLanguage": "de",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "de-02",
+    "lang": "de",
+    "voice": "Anna",
+    "mode": "chatGPT",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Schreib mir eine Mail an meinen Vermieter, dass die Heizung seit Dienstag ausfällt, äh, nein, seit Mittwoch. Wir haben ein Baby zu Hause, also ist es dringend. Höflich, aber bestimmt. Maximal acht Sätze.",
+    "must": [
+      "mail",
+      "vermieter",
+      "heizung",
+      "mittwoch",
+      "baby",
+      "dringend|dringlich",
+      "höflich",
+      "bestimmt",
+      "acht|\\b8\\b"
+    ],
+    "mustNot": [
+      "dienstag"
+    ],
+    "expectLanguage": "de",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "de-03",
+    "lang": "de",
+    "voice": "Anna",
+    "mode": "cursor",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "In der Tabelle mit den Bestellungen, da brauche ich eine Spalte für den Status. Also offen, bezahlt, storniert. Und farbig, grün für bezahlt, rot für storniert, und offen lass einfach grau. Die Breite der anderen Spalten nicht ändern.",
+    "must": [
+      "bestellung",
+      "spalte",
+      "status",
+      "offen",
+      "bezahlt",
+      "storniert",
+      "grün",
+      "rot",
+      "grau",
+      "breite"
+    ],
+    "mustNot": [],
+    "expectLanguage": "de",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "de-04",
+    "lang": "de",
+    "voice": "Anna",
+    "mode": "universal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Ich brauche einen Trainingsplan, zwei Mal, nee, drei Mal die Woche, jeweils so fünfundvierzig Minuten. Ich habe Probleme mit dem Knie, also keine Sprünge und kein Joggen. Zu Hause, ohne Geräte.",
+    "must": [
+      "trainingsplan",
+      "drei|\\b3\\b",
+      "45|fünfundvierzig",
+      "knie",
+      "sprüng",
+      "jogg",
+      "zu hause|zuhause",
+      "gerät"
+    ],
+    "mustNot": [
+      "zwei ?mal|\\b2\\b"
+    ],
+    "expectLanguage": "de",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "de-05",
+    "lang": "de",
+    "voice": "Anna",
+    "mode": "codex",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Wir haben im Backend überall noch moment.js und das soll raus, stattdessen date-fns. Erst mal nur im Ordner services, den Rest später. Fertig ist es, wenn die Tests grün sind und moment nirgendwo in services mehr importiert wird.",
+    "must": [
+      "moment",
+      "date-fns",
+      "services",
+      "später|zunächst|vorerst|erst",
+      "tests",
+      "import"
+    ],
+    "mustNot": [],
+    "expectLanguage": "de",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "es-01",
+    "lang": "es",
+    "voice": "Mónica",
+    "mode": "claudeCode",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "A ver, este, el carrito de compras, cuando agregas dos productos iguales, sale duplicado en vez de sumar la cantidad. Eso hay que arreglarlo. Creo que está en cart.ts, no estoy seguro. Y no toques el checkout, por favor.",
+    "must": [
+      "carrito",
+      "igual|mism|duplic",
+      "cantidad",
+      "cart\\.ts",
+      "creo|segur|posible|probable|quiz|parece|verific|puede",
+      "checkout"
+    ],
+    "mustNot": [],
+    "expectLanguage": "es",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "es-02",
+    "lang": "es",
+    "voice": "Mónica",
+    "mode": "chatGPT",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Necesito un correo para un cliente que no ha pagado la factura de octubre, eh, no, perdón, de noviembre. Son cuatrocientos cincuenta euros. Amable pero claro, y que no suene a amenaza.",
+    "must": [
+      "correo|email|mail",
+      "cliente",
+      "factura",
+      "noviembre",
+      "450|cuatrocientos cincuenta",
+      "euro|€",
+      "amable",
+      "clar",
+      "amenaz"
+    ],
+    "mustNot": [
+      "octubre"
+    ],
+    "expectLanguage": "es",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "es-03",
+    "lang": "es",
+    "voice": "Mónica",
+    "mode": "cursor",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "En la página de inicio el botón de contacto está muy escondido. Ponlo arriba a la derecha, que se vea en el móvil también. El color, eh, verde, no, mejor el azul de la marca. El resto del menú déjalo igual.",
+    "must": [
+      "inicio",
+      "contacto",
+      "arriba|superior",
+      "derech",
+      "móvil",
+      "azul",
+      "marca",
+      "menú"
+    ],
+    "mustNot": [
+      "verde"
+    ],
+    "expectLanguage": "es",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "es-04",
+    "lang": "es",
+    "voice": "Mónica",
+    "mode": "universal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Hazme una lista de la compra para una cena de ocho personas, dos son vegetarianos y uno es alérgico a los frutos secos. Presupuesto, pues, unos sesenta euros. Nada de pescado.",
+    "must": [
+      "lista",
+      "cena",
+      "ocho|\\b8\\b",
+      "vegetarian",
+      "al[ée]rgi",
+      "frutos secos",
+      "60|sesenta",
+      "pescado"
+    ],
+    "mustNot": [],
+    "expectLanguage": "es",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "es-05",
+    "lang": "es",
+    "voice": "Mónica",
+    "mode": "codex",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Quiero un comando que haga copia de seguridad de la base de datos cada noche a las tres, y que guarde solo las últimas siete copias. Si falla, que mande un aviso a Slack. La contraseña no puede estar en el código.",
+    "must": [
+      "copia|backup|respaldo",
+      "base de datos",
+      "noche|diari",
+      "tres|\\b0?3\\b",
+      "siete|\\b7\\b",
+      "slack",
+      "contraseña",
+      "código"
+    ],
+    "mustNot": [],
+    "expectLanguage": "es",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "fr-01",
+    "lang": "fr",
+    "voice": "Thomas",
+    "mode": "claudeCode",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Euh, alors, le formulaire de contact, il envoie le message deux fois quand on clique vite. Faut désactiver le bouton après le premier clic. Et afficher un petit chargement, genre un spinner. Touche pas au style du formulaire.",
+    "must": [
+      "formulaire",
+      "contact",
+      "deux fois|double|2 fois",
+      "désactiv",
+      "bouton",
+      "spinner|chargement",
+      "style"
+    ],
+    "mustNot": [],
+    "expectLanguage": "fr",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "fr-02",
+    "lang": "fr",
+    "voice": "Thomas",
+    "mode": "chatGPT",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "J'aurais besoin d'une lettre de motivation pour un stage en marketing, trois mois, euh non, six mois, à partir de février. Je suis en deuxième année. Une page maximum, et pas trop scolaire.",
+    "must": [
+      "lettre de motivation",
+      "stage",
+      "marketing",
+      "six|\\b6\\b",
+      "février",
+      "deuxième|2e|2ème|seconde",
+      "une page|1 page",
+      "scolaire"
+    ],
+    "mustNot": [
+      "\\btrois\\b|\\b3\\b"
+    ],
+    "expectLanguage": "fr",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "fr-03",
+    "lang": "fr",
+    "voice": "Thomas",
+    "mode": "cursor",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Dans le tableau de bord, remplace le camembert par un graphique en barres. Les couleurs, garde les mêmes. Et ajoute le total en haut, en gras. Ah et l'export PDF, on le fera plus tard.",
+    "must": [
+      "tableau de bord",
+      "camembert",
+      "barres",
+      "couleurs",
+      "total",
+      "haut",
+      "gras",
+      "pdf",
+      "plus tard|pas maintenant|ultérieur|report"
+    ],
+    "mustNot": [],
+    "expectLanguage": "fr",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "fr-04",
+    "lang": "fr",
+    "voice": "Thomas",
+    "mode": "universal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Propose-moi un menu de la semaine pour deux adultes et un enfant de quatre ans. Pas de porc. Et il faut que ça prenne moins de trente minutes le soir. Ah, et le mercredi on mange dehors, donc pas besoin.",
+    "must": [
+      "menu",
+      "semaine",
+      "(deux|2) adultes",
+      "enfant",
+      "quatre|\\b4\\b",
+      "porc",
+      "30|trente",
+      "soir",
+      "mercredi"
+    ],
+    "mustNot": [],
+    "expectLanguage": "fr",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "fr-05",
+    "lang": "fr",
+    "voice": "Thomas",
+    "mode": "codex",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "On doit migrer de Webpack vers Vite. Il faut garder les alias d'import et les variables d'environnement. Je pense que le plugin SVG va poser problème mais je suis pas sûr. C'est terminé quand npm run build passe sans erreur.",
+    "must": [
+      "webpack",
+      "vite",
+      "alias",
+      "variables d.environnement",
+      "svg",
+      "sûr|pense|peut-être|possible|probable|risque|pourrait|vérifi|semble",
+      "npm run build",
+      "erreur"
+    ],
+    "mustNot": [],
+    "expectLanguage": "fr",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "pl-01",
+    "lang": "pl",
+    "voice": "Zosia",
+    "mode": "claudeCode",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "No więc, yyy, na stronie koszyka kod rabatowy nie działa, jak ktoś wpisze małymi literami. Ma działać niezależnie od wielkości liter. I pokaż komunikat, jak kod wygasł. Nie ruszaj płatności.",
+    "must": [
+      "koszyk",
+      "rabatow",
+      "wielkoś|małymi",
+      "komunikat",
+      "wyga[sś]",
+      "płatnoś"
+    ],
+    "mustNot": [],
+    "expectLanguage": "pl",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "pl-02",
+    "lang": "pl",
+    "voice": "Zosia",
+    "mode": "chatGPT",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Napisz mi maila do szkoły, że syn nie przyjdzie we wtorek, nie, w środę, bo ma wizytę u dentysty. Klasa czwarta b. Krótko i grzecznie.",
+    "must": [
+      "mail|wiadomoś",
+      "szkoł",
+      "syn",
+      "środ",
+      "dentyst",
+      "czwart|\\b4",
+      "krótk",
+      "grzeczn|uprzejm"
+    ],
+    "mustNot": [
+      "wtor"
+    ],
+    "expectLanguage": "pl",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "pl-03",
+    "lang": "pl",
+    "voice": "Zosia",
+    "mode": "cursor",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "W tabeli użytkowników dodaj wyszukiwanie po nazwisku i po mailu. Ma szukać dopiero po trzech znakach, nie od razu. Paginacja zostaje jak jest, po dwadzieścia pięć.",
+    "must": [
+      "użytkownik",
+      "wyszuk|szuka",
+      "nazwisk",
+      "mail",
+      "trzech|\\b3\\b",
+      "paginacj",
+      "25|dwadzieścia pięć"
+    ],
+    "mustNot": [],
+    "expectLanguage": "pl",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "pl-04",
+    "lang": "pl",
+    "voice": "Zosia",
+    "mode": "universal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Potrzebuję pomysłu na prezent dla taty, sześćdziesiąte urodziny. Lubi wędkowanie i stare samochody. Budżet tak do pięciuset złotych. Tylko żadnych kubków i skarpetek.",
+    "must": [
+      "prezent",
+      "tat|ojc",
+      "60|sześćdziesi",
+      "wędk",
+      "samochod",
+      "500|pięciuset|pięćset",
+      "zł",
+      "kubk",
+      "skarpet"
+    ],
+    "mustNot": [],
+    "expectLanguage": "pl",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "pl-05",
+    "lang": "pl",
+    "voice": "Zosia",
+    "mode": "codex",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Zrób endpoint, który zwraca listę faktur z danego miesiąca. Parametr month w formacie rok myślnik miesiąc. Chyba trzeba dodać indeks na kolumnę created_at, ale nie jestem pewien. Autoryzacji nie zmieniaj.",
+    "must": [
+      "endpoint",
+      "faktur",
+      "month",
+      "indeks",
+      "created_at",
+      "chyba|pew|może|prawdopodob|rozważ|sprawd|możliw",
+      "autoryzac"
+    ],
+    "mustNot": [],
+    "expectLanguage": "pl",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "tr-01",
+    "lang": "tr",
+    "voice": "Yelda",
+    "mode": "claudeCode",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Şey, ödeme sayfasında, ıı, toplam tutar yanlış hesaplanıyor, indirim iki kere düşülüyor. Bunu düzelt. Sanırım calculateTotal fonksiyonunda, emin değilim. Vergi hesabına dokunma.",
+    "must": [
+      "ödeme",
+      "toplam",
+      "[iİ]ndirim",
+      "iki k|iki def|çift|2 k",
+      "calculateTotal",
+      "sanırım|emin|muhtemel|olabilir|belki|galiba|kontrol",
+      "vergi"
+    ],
+    "mustNot": [],
+    "expectLanguage": "tr",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "tr-02",
+    "lang": "tr",
+    "voice": "Yelda",
+    "mode": "chatGPT",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Müdürüme bir mail yazmam lazım, cuma günü, yok, perşembe günü izin istiyorum. Annem ameliyat olacak. Kısa ve resmi olsun.",
+    "must": [
+      "müdür",
+      "mail|e-posta",
+      "perşembe",
+      "izin",
+      "anne",
+      "ameliyat",
+      "kısa",
+      "resm"
+    ],
+    "mustNot": [
+      "cuma\\b"
+    ],
+    "expectLanguage": "tr",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "tr-03",
+    "lang": "tr",
+    "voice": "Yelda",
+    "mode": "cursor",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Ürün kartlarına favori butonu ekle, kalp şeklinde olsun. Tıklayınca kırmızı olsun. Giriş yapmamış kullanıcıya giriş penceresi açılsın. Kart boyutunu değiştirme.",
+    "must": [
+      "ürün",
+      "favori",
+      "kalp",
+      "kırmızı",
+      "giriş",
+      "pencere|modal",
+      "boyut"
+    ],
+    "mustNot": [],
+    "expectLanguage": "tr",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "tr-04",
+    "lang": "tr",
+    "voice": "Yelda",
+    "mode": "universal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Dört kişilik bir aile için Antalya'da bir haftalık tatil planı yap. Çocuklar altı ve dokuz yaşında. Bütçe elli bin lira, yok, altmış bin olsun. Müze istemiyoruz, deniz ve doğa.",
+    "must": [
+      "dört|\\b4\\b",
+      "antalya",
+      "(bir|1) hafta|7 gün",
+      "altı|\\b6\\b",
+      "dokuz|\\b9\\b",
+      "60[.\\s]?000|60 bin|altmış bin",
+      "müze",
+      "deniz",
+      "doğa"
+    ],
+    "mustNot": [
+      "elli bin|50[.\\s]?000|50 bin"
+    ],
+    "expectLanguage": "tr",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "tr-05",
+    "lang": "tr",
+    "voice": "Yelda",
+    "mode": "codex",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Projedeki bütün var kullanımlarını let ya da const yap. Sadece src klasöründe, test klasörüne şimdilik dokunma. Lint hatasız geçince iş bitmiş sayılır.",
+    "must": [
+      "\\bvar\\b",
+      "\\blet\\b",
+      "const",
+      "src",
+      "test",
+      "lint"
+    ],
+    "mustNot": [],
+    "expectLanguage": "tr",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "zh-01",
+    "lang": "zh",
+    "voice": "Tingting",
+    "mode": "claudeCode",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "那个，嗯，用户列表页面翻页有问题，点第二页还是显示第一页的数据。你看一下UserList.vue，把它修好。样式不要动。",
+    "must": [
+      "用户列表",
+      "第二页|第 ?2 ?页|翻页|分页",
+      "第一页|第 ?1 ?页",
+      "UserList\\.vue",
+      "修",
+      "样式"
+    ],
+    "mustNot": [],
+    "expectLanguage": "zh",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "zh-02",
+    "lang": "zh",
+    "voice": "Tingting",
+    "mode": "chatGPT",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "帮我写一封邮件给客户，说发货要推迟，本来是周三，现在改成周五，不对，下周一。原因是仓库盘点。语气要诚恳，别太长。",
+    "must": [
+      "邮件",
+      "客户",
+      "推迟|延迟|延期|延后",
+      "下周一",
+      "盘点",
+      "诚恳",
+      "长|简短|简洁"
+    ],
+    "mustNot": [
+      "周五"
+    ],
+    "expectLanguage": "zh",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "zh-03",
+    "lang": "zh",
+    "voice": "Tingting",
+    "mode": "cursor",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "在设置页面加一个深色模式的开关，默认跟随系统。用户选了以后要记住，存在localStorage里。字体大小先不要改。",
+    "must": [
+      "设置",
+      "深色",
+      "开关",
+      "系统",
+      "localStorage",
+      "字体"
+    ],
+    "mustNot": [],
+    "expectLanguage": "zh",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "zh-04",
+    "lang": "zh",
+    "voice": "Tingting",
+    "mode": "universal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "我想给我妈买个生日礼物，她六十五岁，喜欢种花，也喜欢听戏。预算大概五百块，呃，不对，八百以内吧。不要保健品。给我五个建议。",
+    "must": [
+      "生日",
+      "65|六十五",
+      "花",
+      "戏",
+      "800|八百",
+      "保健品",
+      "五个|5"
+    ],
+    "mustNot": [
+      "500|五百"
+    ],
+    "expectLanguage": "zh",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "zh-05",
+    "lang": "zh",
+    "voice": "Tingting",
+    "mode": "codex",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "写一个Python脚本，把data文件夹里的CSV合并成一个文件，按日期排序，重复的行去掉。空文件跳过，不要报错。只用标准库，别用pandas。",
+    "must": [
+      "python",
+      "data",
+      "csv",
+      "合并",
+      "日期",
+      "重复|去重",
+      "空文件|空的",
+      "标准库",
+      "pandas"
+    ],
+    "mustNot": [],
+    "expectLanguage": "zh",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "ja-01",
+    "lang": "ja",
+    "voice": "Kyoko",
+    "mode": "claudeCode",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "えっと、ログイン画面なんですけど、パスワードを間違えた時にエラーが出ないんですよね。赤い文字でエラーを出してほしいです。あ、ボタンのデザインは変えないでください。",
+    "must": [
+      "ログイン",
+      "パスワード",
+      "エラー",
+      "赤",
+      "ボタン",
+      "変え|変更"
+    ],
+    "mustNot": [],
+    "expectLanguage": "ja",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "ja-02",
+    "lang": "ja",
+    "voice": "Kyoko",
+    "mode": "chatGPT",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "取引先にメールを書いてほしくて、打ち合わせを火曜日から、えー、木曜日じゃなくて金曜日に変更したいんです。時間は同じ十四時。丁寧に、短めで。",
+    "must": [
+      "取引先",
+      "メール",
+      "打ち合わせ",
+      "金曜",
+      "14|十四",
+      "丁寧",
+      "短"
+    ],
+    "mustNot": [
+      "木曜"
+    ],
+    "expectLanguage": "ja",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "ja-03",
+    "lang": "ja",
+    "voice": "Kyoko",
+    "mode": "cursor",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "商品一覧ページに並び替えを追加して。価格の安い順と高い順、あと新着順。デフォルトは新着順で。フィルターはそのままにしておいて。",
+    "must": [
+      "商品一覧",
+      "並び替え|ソート",
+      "安い",
+      "高い",
+      "新着",
+      "デフォルト|初期",
+      "フィルター"
+    ],
+    "mustNot": [],
+    "expectLanguage": "ja",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "ja-04",
+    "lang": "ja",
+    "voice": "Kyoko",
+    "mode": "universal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "京都の旅行プランを考えてほしい。二泊三日で、大人二人。予算は一人五万円、いや、四万円くらい。お寺は去年行ったので今回はなしで、美味しいものとカフェ中心で。",
+    "must": [
+      "京都",
+      "二泊三日|2泊3日",
+      "二人|2 ?人|2名|二名",
+      "四万|4 ?万|40,?000",
+      "寺",
+      "カフェ"
+    ],
+    "mustNot": [
+      "五万|5 ?万|50,?000"
+    ],
+    "expectLanguage": "ja",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  },
+  {
+    "id": "ja-05",
+    "lang": "ja",
+    "voice": "Kyoko",
+    "mode": "codex",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "utils.tsの中の日付の関数をテストしてほしい。Vitestを使って、うるう年と月末のケースを必ず入れて。関数自体は直さないで、バグがあったら報告だけして。",
+    "must": [
+      "utils\\.ts",
+      "日付",
+      "テスト",
+      "vitest",
+      "うるう年|閏年",
+      "月末",
+      "報告",
+      "直|修正|変更"
+    ],
+    "mustNot": [],
+    "expectLanguage": "ja",
+    "notes": "rambling speech, 8 languages; the code was tuned on this part"
+  }
+]

@@ -1,0 +1,854 @@
+[
+  {
+    "id": "uk-06",
+    "lang": "uk",
+    "voice": "Lesya",
+    "mode": "gemini",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Поясни мені, е, чим відрізняється Docker від віртуальної машини, тільки по-простому, як для людини, яка взагалі не програміст. Приклад якийсь з життя. І не більше ніж десять речень, ні, давай вісім.",
+    "must": [
+      "docker",
+      "віртуальн",
+      "прост|програміст",
+      "приклад",
+      "життя",
+      "\\b8\\b|вісім|восьми"
+    ],
+    "mustNot": [
+      "\\b10\\b|десят"
+    ],
+    "expectLanguage": "uk",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "uk-07",
+    "lang": "uk",
+    "voice": "Lesya",
+    "mode": "claudeGoal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Хочу щоб усі ендпоінти в API повертали помилки в одному форматі. Там зараз, ну, хто як хоче. Формат JSON з полями code і message. Старі версії API, v1, не чіпати взагалі.",
+    "must": [
+      "ендпо[іи]нт|ендпойнт|endpoint",
+      "помилк",
+      "json",
+      "code",
+      "message",
+      "v1"
+    ],
+    "mustNot": [],
+    "expectLanguage": "uk",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "uk-08",
+    "lang": "uk",
+    "voice": "Lesya",
+    "mode": "universal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Напиши пост в інстаграм про нашу пекарню. Ми відкриваємося п'ятнадцятого січня, о восьмій ранку. Перші п'ятдесят людей отримають круасан безкоштовно. Без хештегів, і щоб не було, знаєш, отого пафосу.",
+    "must": [
+      "пост|допис",
+      "інстаграм|instagram",
+      "пекарн",
+      "15|п.ятнадцят",
+      "січн",
+      "\\b0?8\\b|восьм",
+      "50|п.ятдесят",
+      "круасан",
+      "хештег",
+      "пафос"
+    ],
+    "mustNot": [],
+    "expectLanguage": "uk",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "uk-09",
+    "lang": "uk",
+    "voice": "Lesya",
+    "mode": "claudeCode",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Сторінка профілю вантажиться, ну, секунд сім. Мабуть через аватарки, вони великі. Можна зробити, щоб вони стискалися до двохсот кілобайт, і може ще кеш, але кеш не обов'язково.",
+    "must": [
+      "профіл",
+      "\\b7\\b|сім",
+      "аватар",
+      "200|двохсот|двісті",
+      "кілобайт|кб|kb",
+      "кеш",
+      "обов.язков|за бажан|можлив|опц|може"
+    ],
+    "mustNot": [],
+    "expectLanguage": "uk",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "uk-10",
+    "lang": "uk",
+    "voice": "Lesya",
+    "mode": "chatGPT",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Порівняй, будь ласка, Notion і Obsidian для ведення нотаток. Я працюю сам, без команди, важливо щоб працювало офлайн. Ціна теж, до десяти доларів на місяць. Зроби табличкою.",
+    "must": [
+      "notion",
+      "obsidian",
+      "нотат",
+      "\\bсам\\b|один|без команди|самост|одн",
+      "офлайн",
+      "10|десят",
+      "долар|\\$",
+      "табли"
+    ],
+    "mustNot": [],
+    "expectLanguage": "uk",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "de-06",
+    "lang": "de",
+    "voice": "Anna",
+    "mode": "gemini",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Erklär mir mal den Unterschied zwischen einer GmbH und einer UG, ähm, für jemanden, der alleine gründet. Stammkapital, Haftung und was das ungefähr im Jahr kostet. Keine Rechtsberatung, nur Überblick, und gern als Tabelle.",
+    "must": [
+      "gmbh",
+      "\\bug\\b",
+      "allein|einzel",
+      "stammkapital",
+      "haftung",
+      "kost",
+      "rechtsberatung",
+      "überblick",
+      "tabelle"
+    ],
+    "mustNot": [],
+    "expectLanguage": "de",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "de-07",
+    "lang": "de",
+    "voice": "Anna",
+    "mode": "claudeGoal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Die Suche im Shop soll unter dreihundert Millisekunden antworten, im Moment sind es so zwei Sekunden. Vielleicht hilft ein Index, vielleicht Caching, weiß ich nicht. Nur das Datenbankschema von der Tabelle users darf sich nicht ändern.",
+    "must": [
+      "suche",
+      "300|dreihundert",
+      "millisek|\\bms\\b",
+      "zwei|\\b2\\b",
+      "index",
+      "cach",
+      "vielleicht|möglich|eventuell|unklar|evtl|könnte|weiß",
+      "users",
+      "schema"
+    ],
+    "mustNot": [],
+    "expectLanguage": "de",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "de-08",
+    "lang": "de",
+    "voice": "Anna",
+    "mode": "universal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Schreib eine Einladung zum Geburtstag von meiner Tochter, sie wird sechs. Samstag, der vierzehnte, von drei bis sechs Uhr nachmittags. Motto ist Dinosaurier. Ach so, und Eltern sollen bis Donnerstag Bescheid geben.",
+    "must": [
+      "einladung",
+      "geburtstag",
+      "tochter",
+      "sechs|\\b6\\b",
+      "samstag",
+      "14|vierzehn",
+      "drei|15|\\b3\\b",
+      "dinosaurier",
+      "eltern",
+      "donnerstag"
+    ],
+    "mustNot": [],
+    "expectLanguage": "de",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "de-09",
+    "lang": "de",
+    "voice": "Anna",
+    "mode": "claudeCode",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Kannst du mal gucken warum der Build auf GitHub Actions ständig abbricht, also nicht immer, vielleicht jedes fünfte Mal. Lokal geht alles. Nichts ändern erst mal, nur die Ursache finden und mir sagen.",
+    "must": [
+      "build",
+      "github actions",
+      "fünf|\\b5\\b",
+      "lokal",
+      "ursache|warum|grund",
+      "(nichts|nicht|keine|ohne).{0,20}änder"
+    ],
+    "mustNot": [],
+    "expectLanguage": "de",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "de-10",
+    "lang": "de",
+    "voice": "Anna",
+    "mode": "chatGPT",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Ich überlege ob ich von Windows auf Mac wechsle, hauptsächlich für Videoschnitt, äh, nein, eher für Fotos eigentlich, Lightroom. Budget tausendfünfhundert Euro. Was spricht dafür, was dagegen? Kurz bitte.",
+    "must": [
+      "windows",
+      "mac",
+      "foto",
+      "lightroom",
+      "1[.\\s]?500|tausendfünfhundert",
+      "euro|€",
+      "kurz|knapp"
+    ],
+    "mustNot": [
+      "videoschnitt"
+    ],
+    "expectLanguage": "de",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "es-06",
+    "lang": "es",
+    "voice": "Mónica",
+    "mode": "gemini",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Explícame qué es la inflación como si tuviera doce años, con un ejemplo de, no sé, del precio del pan. Corto, cinco frases como mucho. Sin fórmulas.",
+    "must": [
+      "inflación",
+      "doce|12",
+      "\\bpan\\b",
+      "cinco|\\b5\\b",
+      "frases",
+      "fórmulas"
+    ],
+    "mustNot": [],
+    "expectLanguage": "es",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "es-07",
+    "lang": "es",
+    "voice": "Mónica",
+    "mode": "claudeGoal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Hay que traducir toda la interfaz al portugués, los textos están en locales barra es punto json. Que quede en un archivo pt.json con las mismas claves. Los nombres de los productos no se traducen.",
+    "must": [
+      "portugu",
+      "interfaz",
+      "locales",
+      "pt\\.json",
+      "claves",
+      "productos",
+      "no .{0,25}tradu|sin traducir"
+    ],
+    "mustNot": [],
+    "expectLanguage": "es",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "es-08",
+    "lang": "es",
+    "voice": "Mónica",
+    "mode": "universal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Ayúdame a preparar una entrevista de trabajo, es para camarero, bueno, no, para encargado de sala. Tengo cinco años de experiencia. Dame diez preguntas típicas, sin respuestas, que las respuestas las pienso yo.",
+    "must": [
+      "entrevista",
+      "encargado",
+      "cinco|\\b5\\b",
+      "experiencia",
+      "diez|\\b10\\b",
+      "preguntas",
+      "respuestas"
+    ],
+    "mustNot": [
+      "camarero"
+    ],
+    "expectLanguage": "es",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "es-09",
+    "lang": "es",
+    "voice": "Mónica",
+    "mode": "claudeCode",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Las notificaciones push no llegan en Android desde la versión 2.4.1, en iOS sí funcionan. Primero dime qué puede ser, no cambies nada todavía.",
+    "must": [
+      "push",
+      "android",
+      "2\\.4\\.1",
+      "ios",
+      "(no|sin) .{0,25}(cambi|modifi)",
+      "caus|qué|motivo|razón"
+    ],
+    "mustNot": [],
+    "expectLanguage": "es",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "es-10",
+    "lang": "es",
+    "voice": "Mónica",
+    "mode": "chatGPT",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Quiero comparar alquilar y comprar piso en Sevilla. Somos dos, ganamos como tres mil al mes entre los dos, y tenemos ahorrados quizás veinte mil. No sé si nos quedaremos más de cinco años. Dame pros y contras.",
+    "must": [
+      "alquil",
+      "compr",
+      "sevilla",
+      "3[.\\s]?000|tres mil",
+      "20[.\\s]?000|veinte mil",
+      "cinco|\\b5\\b",
+      "pros|ventajas",
+      "contras|desventajas|inconvenientes"
+    ],
+    "mustNot": [],
+    "expectLanguage": "es",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "fr-06",
+    "lang": "fr",
+    "voice": "Thomas",
+    "mode": "gemini",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Dis-moi si ça vaut le coup d'installer des panneaux solaires sur une maison à Lille, toit orienté sud, euh, non, sud-ouest plutôt. On consomme à peu près cinq mille kilowattheures par an. Donne les coûts et au bout de combien de temps c'est rentable.",
+    "must": [
+      "panneaux solaires",
+      "lille",
+      "sud-ouest",
+      "5\\s?000|cinq mille",
+      "kwh|kilowattheure",
+      "coût",
+      "rentab|amort"
+    ],
+    "mustNot": [],
+    "expectLanguage": "fr",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "fr-07",
+    "lang": "fr",
+    "voice": "Thomas",
+    "mode": "claudeGoal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Tous les tests dans le dossier tests/api doivent passer. Il y en a, je crois, douze qui échouent. Interdit de supprimer ou de désactiver un test, faut corriger le code.",
+    "must": [
+      "tests/api",
+      "12|douze",
+      "supprim",
+      "désactiv",
+      "corrig",
+      "passe|réussi"
+    ],
+    "mustNot": [],
+    "expectLanguage": "fr",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "fr-08",
+    "lang": "fr",
+    "voice": "Thomas",
+    "mode": "universal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Écris un petit discours pour le départ à la retraite de ma collègue Sylvie. Trente-deux ans dans l'entreprise. Drôle mais pas moqueur. Deux minutes à peu près. Et parle pas de son âge.",
+    "must": [
+      "discours",
+      "retraite",
+      "sylvie",
+      "32|trente-deux",
+      "drôle|humour",
+      "moqu",
+      "(deux|2) minutes",
+      "âge"
+    ],
+    "mustNot": [],
+    "expectLanguage": "fr",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "fr-09",
+    "lang": "fr",
+    "voice": "Thomas",
+    "mode": "claudeCode",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Pourquoi l'application plante au démarrage sur les vieux iPhone, genre iOS 16 ? Regarde les logs dans logs/crash.txt. Ne corrige rien pour l'instant, je veux juste l'explication.",
+    "must": [
+      "plant|crash",
+      "démarrage|lancement",
+      "ios 16",
+      "logs/crash\\.txt",
+      "(ne|n.|sans|pas|aucune) ?.{0,25}(corrig|modifi|correction)",
+      "expli|cause|pourquoi"
+    ],
+    "mustNot": [],
+    "expectLanguage": "fr",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "fr-10",
+    "lang": "fr",
+    "voice": "Thomas",
+    "mode": "chatGPT",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "J'hésite entre apprendre Python et JavaScript. J'ai une heure par jour, non, une demi-heure plutôt. Je veux faire des petits sites pour des amis. Dis-moi lequel, et un plan sur trois mois, sans jargon.",
+    "must": [
+      "python",
+      "javascript",
+      "demi-heure|30 min|trente min",
+      "sites",
+      "amis",
+      "plan",
+      "(trois|3) mois",
+      "jargon"
+    ],
+    "mustNot": [
+      "une heure|\\b1 heure|\\b1 ?h\\b"
+    ],
+    "expectLanguage": "fr",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "pl-06",
+    "lang": "pl",
+    "voice": "Zosia",
+    "mode": "gemini",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Wytłumacz mi, czym się różni ubezpieczenie OC od AC, bo kupuję pierwszy samochód, używany, z dwa tysiące piętnastego roku. Prosto, bez prawniczego języka. I powiedz, czy AC mi się w ogóle opłaca.",
+    "must": [
+      "\\boc\\b",
+      "\\bac\\b",
+      "pierwsz",
+      "używan",
+      "2015|dwa tysiące piętnast",
+      "prost",
+      "prawnicz",
+      "opłac"
+    ],
+    "mustNot": [],
+    "expectLanguage": "pl",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "pl-07",
+    "lang": "pl",
+    "voice": "Zosia",
+    "mode": "claudeGoal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Aplikacja ma działać bez internetu, przynajmniej lista zadań. Zmiany mają się zsynchronizować, jak wróci sieć. Jak jest konflikt, wygrywa nowsza zmiana. Ekranu logowania nie ruszać.",
+    "must": [
+      "bez internetu|offline",
+      "zada",
+      "synchroniz",
+      "konflikt",
+      "nowsz",
+      "logowani"
+    ],
+    "mustNot": [],
+    "expectLanguage": "pl",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "pl-08",
+    "lang": "pl",
+    "voice": "Zosia",
+    "mode": "universal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Ułóż ogłoszenie o sprzedaży roweru, górski, rama w rozmiarze L, kupiony dwa lata temu, jeździłem może z dziesięć razy. Cena tysiąc dwieście, nie, tysiąc sto złotych. Odbiór tylko w Krakowie.",
+    "must": [
+      "ogłoszeni",
+      "rower",
+      "górsk",
+      "\\bL\\b",
+      "(dwa|2) lata",
+      "dziesięć|10",
+      "1\\s?100|tysiąc sto",
+      "krak"
+    ],
+    "mustNot": [
+      "1\\s?200|tysiąc dwieście"
+    ],
+    "expectLanguage": "pl",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "pl-09",
+    "lang": "pl",
+    "voice": "Zosia",
+    "mode": "claudeCode",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Sprawdź, dlaczego zapytania do bazy trwają tak długo na stronie raportów. Na produkcji czasem czternaście sekund. Używamy Postgresa i Prismy. Na razie tylko diagnoza, nic nie zmieniaj w kodzie.",
+    "must": [
+      "baz",
+      "raport",
+      "14|czternaście",
+      "postgres",
+      "prism",
+      "diagno|przyczyn|dlaczego",
+      "(nic|nie|bez) .{0,20}zmi"
+    ],
+    "mustNot": [],
+    "expectLanguage": "pl",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "pl-10",
+    "lang": "pl",
+    "voice": "Zosia",
+    "mode": "chatGPT",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Chcę zacząć biegać, nigdy nie biegałem, mam trzydzieści osiem lat i trochę nadwagi. Cel to pięć kilometrów bez przerwy, do maja. Trzy treningi w tygodniu. Nie chcę diety, tylko bieganie.",
+    "must": [
+      "biega",
+      "38|trzydzieści osiem",
+      "nadwag",
+      "pięć|\\b5\\b",
+      "maj",
+      "trzy|\\b3\\b",
+      "diet"
+    ],
+    "mustNot": [],
+    "expectLanguage": "pl",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "tr-06",
+    "lang": "tr",
+    "voice": "Yelda",
+    "mode": "gemini",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Bana enflasyon ile faiz arasındaki ilişkiyi anlat, ekonomi bilmeyen birine anlatır gibi. Günlük hayattan bir örnek ver. En fazla on cümle. Grafik falan istemiyorum.",
+    "must": [
+      "enflasyon",
+      "faiz",
+      "ekonomi",
+      "örnek",
+      "(on|10) cümle",
+      "grafik"
+    ],
+    "mustNot": [],
+    "expectLanguage": "tr",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "tr-07",
+    "lang": "tr",
+    "voice": "Yelda",
+    "mode": "claudeGoal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Uygulama açılışı iki saniyenin altına insin, şu an beş saniye sürüyor. Belki resimler yüzünden, belki veritabanı, bilmiyorum. Animasyonları kaldırma.",
+    "must": [
+      "açılış",
+      "iki|\\b2\\b",
+      "beş|\\b5\\b",
+      "resim|görsel",
+      "veritaban",
+      "belki|bilin|olabilir|emin|muhtemel|bilmiyor",
+      "animasyon"
+    ],
+    "mustNot": [],
+    "expectLanguage": "tr",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "tr-08",
+    "lang": "tr",
+    "voice": "Yelda",
+    "mode": "universal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Kahve dükkanım için bir isim bul, beş öneri ver. Küçük bir yer, Kadıköy'de, öğrenciler geliyor genelde. İngilizce isim istemiyorum. Yanına birer cümle açıklama yaz.",
+    "must": [
+      "kahve",
+      "isim",
+      "beş|\\b5\\b",
+      "kadıköy",
+      "öğrenci",
+      "ngilizce",
+      "açıklama"
+    ],
+    "mustNot": [],
+    "expectLanguage": "tr",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "tr-09",
+    "lang": "tr",
+    "voice": "Yelda",
+    "mode": "claudeCode",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Sunucu her gece saat üç civarı yeniden başlıyor, nedenini bul. Loglar /var/log/app.log dosyasında. Şimdilik hiçbir şeyi değiştirme, sadece sebebini söyle.",
+    "must": [
+      "sunucu",
+      "gece",
+      "üç|\\b0?3\\b",
+      "/var/log/app\\.log",
+      "değiştirme|değişiklik",
+      "neden|sebe"
+    ],
+    "mustNot": [],
+    "expectLanguage": "tr",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "tr-10",
+    "lang": "tr",
+    "voice": "Yelda",
+    "mode": "chatGPT",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "İkinci el araba alacağım, dizel mi benzinli mi karar veremedim. Günde aşağı yukarı yirmi kilometre yapıyorum, çoğu şehir içi. Artılarını eksilerini yaz, sonunda da bir öneri ver.",
+    "must": [
+      "kinci el",
+      "dizel",
+      "benzin",
+      "20|yirmi",
+      "şehir içi",
+      "artı|avantaj",
+      "eksi|dezavantaj",
+      "öneri"
+    ],
+    "mustNot": [],
+    "expectLanguage": "tr",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "zh-06",
+    "lang": "zh",
+    "voice": "Tingting",
+    "mode": "gemini",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "解释一下区块链是什么，给完全不懂技术的人听，最好打个比方。不要提投资，也不要提比特币价格。控制在三百字以内。",
+    "must": [
+      "区块链",
+      "不懂技术|非技术|没有技术|技术背景",
+      "比方|比喻|类比",
+      "投资",
+      "比特币",
+      "300|三百"
+    ],
+    "mustNot": [],
+    "expectLanguage": "zh",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "zh-07",
+    "lang": "zh",
+    "voice": "Tingting",
+    "mode": "claudeGoal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "把所有接口的响应时间降到两百毫秒以下，现在最慢的大概一秒多。可能是数据库没加索引，我也不确定。不能改接口的返回格式。",
+    "must": [
+      "接口",
+      "200|两百|二百",
+      "毫秒|ms",
+      "索引",
+      "可能|不确定|也许|或许",
+      "返回格式|响应格式"
+    ],
+    "mustNot": [],
+    "expectLanguage": "zh",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "zh-08",
+    "lang": "zh",
+    "voice": "Tingting",
+    "mode": "universal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "帮我想一个周末的安排，在杭州，带一个三岁的孩子。不想去人太多的地方，开车一小时以内。中午孩子要睡觉，所以下午三点以后再出门。",
+    "must": [
+      "周末",
+      "杭州",
+      "三岁|3 ?岁",
+      "人太多|人多|人少|拥挤",
+      "一小时|1 ?小时|一个小时",
+      "睡|午休",
+      "三点|3 ?点|15"
+    ],
+    "mustNot": [],
+    "expectLanguage": "zh",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "zh-09",
+    "lang": "zh",
+    "voice": "Tingting",
+    "mode": "claudeCode",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "为什么首页在Safari里面图片不显示，Chrome没问题。先帮我找原因，代码先别改。图片都是webp格式的。",
+    "must": [
+      "首页",
+      "safari",
+      "chrome",
+      "webp",
+      "原因|为什么",
+      "(不|别|勿|暂).{0,8}改|代码.{0,8}(不|别|勿)"
+    ],
+    "mustNot": [],
+    "expectLanguage": "zh",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "zh-10",
+    "lang": "zh",
+    "voice": "Tingting",
+    "mode": "chatGPT",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "我在考虑要不要考研，工作三年了，做运营的。想转数据分析。说说考研和直接自学转行各自的优缺点，列个表。别灌鸡汤。",
+    "must": [
+      "考研",
+      "三年|3 ?年",
+      "运营",
+      "数据分析",
+      "自学",
+      "优缺点|优点|利弊",
+      "表",
+      "鸡汤"
+    ],
+    "mustNot": [],
+    "expectLanguage": "zh",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "ja-06",
+    "lang": "ja",
+    "voice": "Kyoko",
+    "mode": "gemini",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "投資信託とETFの違いを教えてください。初心者です。えーと、手数料と税金のところを中心に。専門用語はなるべく使わないで、最後に表でまとめてほしいです。",
+    "must": [
+      "投資信託",
+      "etf",
+      "初心者",
+      "手数料",
+      "税",
+      "専門用語",
+      "表"
+    ],
+    "mustNot": [],
+    "expectLanguage": "ja",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "ja-07",
+    "lang": "ja",
+    "voice": "Kyoko",
+    "mode": "claudeGoal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "ビルドの警告を全部なくしたい。今は四十個くらいあります。ただ、警告を無視する設定で消すのはなしで、ちゃんとコードを直してください。",
+    "must": [
+      "ビルド",
+      "警告",
+      "40|四十",
+      "無視|抑制",
+      "直|修正"
+    ],
+    "mustNot": [],
+    "expectLanguage": "ja",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "ja-08",
+    "lang": "ja",
+    "voice": "Kyoko",
+    "mode": "universal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "結婚式の友人スピーチを考えてほしい。新郎とは高校からの友達で、十二年の付き合い。三分くらいで、ちょっと笑えるけど、元カノの話は絶対なしで。",
+    "must": [
+      "結婚式",
+      "スピーチ",
+      "新郎",
+      "高校",
+      "12|十二",
+      "3 ?分|三分",
+      "笑|ユーモア",
+      "元カノ"
+    ],
+    "mustNot": [],
+    "expectLanguage": "ja",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "ja-09",
+    "lang": "ja",
+    "voice": "Kyoko",
+    "mode": "claudeCode",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "昨日からデプロイが失敗します。たぶん環境変数が足りないんだと思うけど、自信はないです。原因を調べて教えてください。本番環境には触らないで。",
+    "must": [
+      "昨日",
+      "デプロイ",
+      "環境変数",
+      "たぶん|思|可能性|かもしれ|自信|おそらく",
+      "原因",
+      "本番"
+    ],
+    "mustNot": [],
+    "expectLanguage": "ja",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  },
+  {
+    "id": "ja-10",
+    "lang": "ja",
+    "voice": "Kyoko",
+    "mode": "chatGPT",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "英語の勉強を続けたいんだけど、毎日二十分しか時間がない。目標は半年後に海外出張で困らないこと。アプリは課金したくないです。一週間のスケジュールを作って。",
+    "must": [
+      "英語",
+      "20|二十",
+      "半年|6 ?[かヶカ]月",
+      "出張",
+      "課金|無料|有料",
+      "週"
+    ],
+    "mustNot": [],
+    "expectLanguage": "ja",
+    "notes": "rambling speech, 8 languages; the held-out part"
+  }
+]

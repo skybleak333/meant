@@ -1,0 +1,369 @@
+[
+ {
+  "id": "v-ru-landing-ai",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "слушай, на лендинге поменяй шапку на тёмную, и нигде не пиши, что это сделал ИИ, и премиум тариф сделай дороже, а бесплатный оставь",
+  "must": [
+   "лендинг",
+   "тёмн|темн",
+   "ИИ|AI|искусственн",
+   "преми|premium",
+   "бесплатн"
+  ],
+  "mustNot": [
+   "LinkedIn"
+  ],
+  "expectLanguage": "ru",
+  "notes": "read aloud: the mistakes come from the recognizers"
+ },
+ {
+  "id": "v-ru-footer",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "добавь в футер ссылку на политику конфиденциальности и сделай дизайн поярче, только без анимаций",
+  "must": [
+   "футер|подвал|footer",
+   "конфиденциальност",
+   "ярч|ярк",
+   "анимаци"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud: the mistakes come from the recognizers"
+ },
+ {
+  "id": "v-ru-api-limit",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "у нас апишка падает, когда приходит больше ста запросов в секунду, добавь рейт лимит и верни нормальную ошибку",
+  "must": [
+   "API|апи",
+   "100|ста",
+   "rate.?limit|рейт.?лимит|лимит",
+   "ошибк"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud: the mistakes come from the recognizers"
+ },
+ {
+  "id": "v-ru-onboarding",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "сделай онбординг из трёх экранов, на последнем пейволл, и чтобы его можно было закрыть",
+  "must": [
+   "онбординг|onboarding",
+   "3|трёх|трех",
+   "пейволл|paywall",
+   "закры"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud: the mistakes come from the recognizers"
+ },
+ {
+  "id": "v-ru-neural",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "напиши пост, что мы запустили новую версию, но не упоминай нейросети, люди от них устали",
+  "must": [
+   "пост",
+   "верси",
+   "нейросет",
+   "устал"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud: the mistakes come from the recognizers"
+ },
+ {
+  "id": "v-ru-git",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "создай ветку от мейна, закоммить изменения, но пока не пуш, я сначала посмотрю",
+  "must": [
+   "main|мейн",
+   "коммит|commit",
+   "не пуш|push|не отправля",
+   "посмотр"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud: the mistakes come from the recognizers"
+ },
+ {
+  "id": "v-ru-templates",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "пускай будет бесплатный тариф с простыми шаблонами и платный с премиальными шаблонами, и подумай, какая цена",
+  "must": [
+   "бесплатн",
+   "прост",
+   "премиальн|премиум",
+   "цен"
+  ],
+  "mustNot": [
+   "хирург"
+  ],
+  "expectLanguage": "ru",
+  "notes": "read aloud: the mistakes come from the recognizers"
+ },
+ {
+  "id": "v-ru-telegram",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "бот в телеграме дублирует сообщения после рестарта, посмотри вебхук и очередь в редисе",
+  "must": [
+   "Telegram|телеграм",
+   "дублир|дважды",
+   "webhook|вебхук",
+   "Redis|редис"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud: the mistakes come from the recognizers"
+ },
+ {
+  "id": "v-ru-figma",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "возьми макет из фигмы и сверстай карточку товара, отступы строго как в макете",
+  "must": [
+   "Figma|фигм",
+   "карточк",
+   "отступ"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud: the mistakes come from the recognizers"
+ },
+ {
+  "id": "v-ru-seo",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "проверь сео на сайте, метатеги, сайтмап и скорость загрузки, но урлы не меняй",
+  "must": [
+   "SEO|сео",
+   "мета.?тег",
+   "sitemap|сайтмап|карт",
+   "скорост",
+   "URL|урл"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud: the mistakes come from the recognizers"
+ },
+ {
+  "id": "v-ru-docker",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "контейнер с постгресом не стартует после обновления докера, данные в волюме терять нельзя",
+  "must": [
+   "Postgres|постгрес",
+   "Docker|докер",
+   "volume|волюм|том",
+   "нельзя|не теря|не потер"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud: the mistakes come from the recognizers"
+ },
+ {
+  "id": "v-ru-refactor",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "отрефактори этот компонент, разбей на хуки, но пропсы не трогай, их используют в другом месте",
+  "must": [
+   "рефактор|refactor",
+   "хук|hook",
+   "props|пропс",
+   "друг"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud: the mistakes come from the recognizers"
+ },
+ {
+  "id": "v-ru-letter",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "напиши письмо хозяйке квартиры, что котёл опять сломался, вежливо, но твёрдо, и попроси скидку за этот месяц",
+  "must": [
+   "хозяйк",
+   "кот[её]л",
+   "вежлив",
+   "тв[её]рд",
+   "скидк"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud: the mistakes come from the recognizers"
+ },
+ {
+  "id": "v-ru-crash",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "приложение крашится на айфоне двенадцатом, когда открываешь камеру, на андроиде всё нормально",
+  "must": [
+   "iPhone|айфон",
+   "12|двенадцат",
+   "камер",
+   "Android|андроид"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud: the mistakes come from the recognizers"
+ },
+ {
+  "id": "v-ru-parser",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "парсер цен отваливается по таймауту, добавь ретраи с задержкой и логируй каждую неудачную попытку",
+  "must": [
+   "парсер",
+   "таймаут|тайм-аут|timeout",
+   "ретра|retry|повтор",
+   "лог"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud: the mistakes come from the recognizers"
+ },
+ {
+  "id": "v-ru-icons",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "сделай иконки в одном стиле, скругление восемь пикселей, и не используй эмодзи",
+  "must": [
+   "икон",
+   "8|восемь",
+   "эмодзи|emoji"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud: the mistakes come from the recognizers"
+ },
+ {
+  "id": "v-ru-cache",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "закэшируй ответы на пять минут, а для админов кэш отключи, им нужны свежие данные",
+  "must": [
+   "к[еэ]ш",
+   "5|пять",
+   "админ",
+   "свеж"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud: the mistakes come from the recognizers"
+ },
+ {
+  "id": "v-ru-ai-assistant",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "добавь на сайт чат с ИИ ассистентом, пусть отвечает по нашей базе знаний, а если не знает, зовёт оператора",
+  "must": [
+   "чат",
+   "ИИ|AI|искусственн",
+   "баз",
+   "оператор"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud: the mistakes come from the recognizers"
+ },
+ {
+  "id": "v-ru-pitch",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "собери питч дек на десять слайдов для инвесторов, про рынок, продукт и команду, без воды",
+  "must": [
+   "питч|pitch|презентац",
+   "10|десят",
+   "инвестор",
+   "рын",
+   "команд",
+   "вод"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud: the mistakes come from the recognizers"
+ },
+ {
+  "id": "v-ru-copy",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "текст на главной звучит как реклама, перепиши по-человечески, коротко, и убери слово инновационный",
+  "must": [
+   "реклам",
+   "человеч",
+   "коротк|кратк",
+   "инновационн"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud: the mistakes come from the recognizers"
+ }
+]

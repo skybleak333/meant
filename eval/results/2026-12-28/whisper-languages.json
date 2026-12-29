@@ -1,0 +1,1528 @@
+[
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.52543775,
+    "asrWordErrorRate" : 0.08888888888888889,
+    "attempts" : 1,
+    "audioSeconds" : 21.312,
+    "characters" : 215,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "uk",
+    "firstTokenSeconds" : 4.7066321250000005,
+    "id" : "uk-01",
+    "keptFacts" : 5,
+    "lang" : "uk",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "start"
+    ],
+    "mode" : "claudeCode",
+    "output" : "У нас бот у Telegram іноді не відповідає на команду стат. Це відбувається десь раз на 30 запусків. Мені здається, що проблема в базі даних. Подивись і полагодь проблему з командою стат.\nНе змінюй формат повідомлень.",
+    "rewriteSeconds" : 20.793899375,
+    "tokensPerSecond" : 5.06665972763639,
+    "totalFacts" : 6,
+    "transcript" : "Так, е-е, слухай, у нас бот у Телегрем, він, ну, іноді не відповідає на команду стат. Десь раз на 20, ні, на 30 запусків. Я не впевнений, але мені здається, що проблема в базі. Подивись, будь ласка, і полагодь, але формат повідомлень не міняй.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.620097375,
+    "asrWordErrorRate" : 0.030303030303030304,
+    "attempts" : 1,
+    "audioSeconds" : 15.52,
+    "characters" : 232,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "uk",
+    "firstTokenSeconds" : 1.897698042,
+    "id" : "uk-02",
+    "keptFacts" : 9,
+    "lang" : "uk",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "Напиши короткий лист до орендодавця.\n\n**Контекст**\n- У нас з понеділка тече кран у ванній.\n- Я вже двічі дзвонив, але ніхто не прийшов.\n\n**Вигляд відповіді**\n- Ввічливо, але щоб орендодавець зрозумів, що треба терміново, без погроз.",
+    "rewriteSeconds" : 28.942768917,
+    "tokensPerSecond" : 3.1968693875891137,
+    "totalFacts" : 9,
+    "transcript" : "Мені треба лист до орендодавця, коротенький. Що в нас з понеділка тече кран у ванні, я вже двічі дзвонив, ніхто не прийшов. Ввічливо, але, ну, щоб він зрозумів, що треба терміново, без погроз.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.58002775,
+    "asrWordErrorRate" : 0,
+    "attempts" : 1,
+    "audioSeconds" : 12.576,
+    "characters" : 157,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "uk",
+    "firstTokenSeconds" : 2.58482175,
+    "id" : "uk-03",
+    "keptFacts" : 6,
+    "lang" : "uk",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "cursor",
+    "output" : "У списку замовлень додай фільтр за датою. Спочатку я думав за тижнем. Додай сортування, щоб нові замовлення були зверху.\nОбмеження: Кнопку експорту не чіпай.",
+    "rewriteSeconds" : 19.030652459,
+    "tokensPerSecond" : 4.216294438139353,
+    "totalFacts" : 6,
+    "transcript" : "У списку замовлень додай фільтр за датою. Спочатку я думав за місяцем, але ні, давай за тижнем. І ще сортування, щоб нові були зверху. Кнопку експорту не чіпай.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.748051833,
+    "asrWordErrorRate" : 0.02857142857142857,
+    "attempts" : 1,
+    "audioSeconds" : 15.296,
+    "characters" : 198,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "uk",
+    "firstTokenSeconds" : 2.991523583,
+    "id" : "uk-04",
+    "keptFacts" : 7,
+    "lang" : "uk",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Склади мені план поїздки до Львова на 4 дні.\n\nКонтекст:\n- Нас двоє і собака.\n\nОбмеження:\n- Готель не дорожче 2000 гривень за ніч.\n\nВигляд відповіді:\n- Музеї не треба, краще кав'ярні і щось погуляти.",
+    "rewriteSeconds" : 18.248699708,
+    "tokensPerSecond" : 5.142688507884532,
+    "totalFacts" : 7,
+    "transcript" : "М. Склади мені план поїздки до Львова, на три дні, ні, стривай, на чотири. Нас двоє і собака. Готель не дорожче двох тисяч гривень за ніч. Музеї не треба, краще кав'ярні і щось погуляти.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.066718584,
+    "asrWordErrorRate" : 0.17647058823529413,
+    "attempts" : 1,
+    "audioSeconds" : 14.112,
+    "characters" : 222,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "uk",
+    "firstTokenSeconds" : 2.726847417,
+    "id" : "uk-05",
+    "keptFacts" : 5,
+    "lang" : "uk",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "python",
+      "invoices"
+    ],
+    "mode" : "codex",
+    "output" : "Мета: Створіть скрипт на Tizen, який проходить по папці Envoices і переіменовує PDF-файли за датою.\n- Готово буде тоді, коли всі тести проходять.\n\nКонтекст:\n- Якщо дати в файлі немає, то скрипт пропускає його і пише в лог.",
+    "rewriteSeconds" : 21.073525125,
+    "tokensPerSecond" : 4.156882950380491,
+    "totalFacts" : 7,
+    "transcript" : "Треба скрипт на Tizen, який проходить по папці Envoices і переіменовує PDF-файли за датою. Якщо дати в файлі нема, то пропускає і пише влог. І готово буде тоді, коли всі тести проходять.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.7476675419999999,
+    "asrWordErrorRate" : 0.06976744186046512,
+    "attempts" : 1,
+    "audioSeconds" : 15.808,
+    "characters" : 268,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "de",
+    "firstTokenSeconds" : 1.6752925840000001,
+    "id" : "de-01",
+    "keptFacts" : 6,
+    "lang" : "de",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "auth\\.js"
+    ],
+    "mode" : "claudeCode",
+    "output" : "Der Login auf der mobilen Seite ist kaputt: man tippt auf Anmelden und passiert nichts. Das Problem liegt nur auf dem iPhone: auf Android habe ich es nicht getestet. Schau in OutJS nach, um das Problem zu finden.\nEinschränkungen: keine neuen Abhängigkeiten hinzufügen.",
+    "rewriteSeconds" : 18.965860834,
+    "tokensPerSecond" : 3.8295773109845395,
+    "totalFacts" : 7,
+    "transcript" : "Also, der Login auf der mobilen Seite ist kaputt, man tippt auf Anmelden und es passiert, ja, nichts. Nur auf dem iPhone, glaube ich, auf Android habe ich es nicht getestet. Schau mal in OutJS nach, und bitte keine neuen Abhängigkeiten.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.956873833,
+    "asrWordErrorRate" : 0.030303030303030304,
+    "attempts" : 1,
+    "audioSeconds" : 13.312,
+    "characters" : 175,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "de",
+    "firstTokenSeconds" : 1.829533791,
+    "id" : "de-02",
+    "keptFacts" : 9,
+    "lang" : "de",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "Schreib mir eine Mail an meinen Vermieter, dass die Heizung seit Mittwoch ausfällt. Wir haben ein Baby zu Hause, also ist es dringend. Höflich, aber bestimmt, maximal 8 Sätze.",
+    "rewriteSeconds" : 8.294027083,
+    "tokensPerSecond" : 7.635480300538738,
+    "totalFacts" : 9,
+    "transcript" : "Schreibt mir eine Mail an meinen Vermieter, dass die Heizung seit Dienstag ausfällt, äh, nein, seit Mittwoch. Wir haben ein Baby zu Hause, also ist es dringend, höflich, aber bestimmt, maximal acht Sätze.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.01190825,
+    "asrWordErrorRate" : 0,
+    "attempts" : 1,
+    "audioSeconds" : 14.784,
+    "characters" : 250,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "de",
+    "firstTokenSeconds" : 1.929105083,
+    "id" : "de-03",
+    "keptFacts" : 10,
+    "lang" : "de",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "cursor",
+    "output" : "Füge in der Tabelle mit den Bestellungen eine Spalte für den Status hinzu. Die Spalten sollen offen, bezahlt und storniert sein. Farbe: Grün für bezahlt, Rot für storniert, Grau für offen.\nEinschränkungen: Ändere die Breite der anderen Spalten nicht.",
+    "rewriteSeconds" : 23.462821,
+    "tokensPerSecond" : 3.1697350712120604,
+    "totalFacts" : 10,
+    "transcript" : "In der Tabelle mit den Bestellungen, da brauche ich eine Spalte für den Status, also offen, bezahlt, storniert, und farbig, grün für bezahlt, rot für storniert, und offen lass einfach grau, die Breite der anderen Spalten nicht ändern.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.676048666,
+    "asrWordErrorRate" : 0.16129032258064516,
+    "attempts" : 1,
+    "audioSeconds" : 12.768,
+    "characters" : 144,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "de",
+    "firstTokenSeconds" : 3.350617375,
+    "id" : "de-04",
+    "keptFacts" : 8,
+    "lang" : "de",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Erstelle einen Trainingsplan für dreimal die Woche, jeweils 45 Minuten. Keine Sprünge und kein Joggen wegen Knieproblemen. Zu Hause ohne Geräte.",
+    "rewriteSeconds" : 14.324525791,
+    "tokensPerSecond" : 4.114410228094674,
+    "totalFacts" : 8,
+    "transcript" : "Ich brauche einen Trainingsplan, zweimal, nee, dreimal die Woche, jeweils so 45 Minuten. Ich habe Probleme mit dem Knie, also keine Sprünge und kein Joggen. Zu Hause, ohne Geräte.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.73178025,
+    "asrWordErrorRate" : 0.125,
+    "attempts" : 1,
+    "audioSeconds" : 14.656,
+    "characters" : 300,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "de",
+    "firstTokenSeconds" : 1.202962625,
+    "id" : "de-05",
+    "keptFacts" : 5,
+    "lang" : "de",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "date-fns"
+    ],
+    "mode" : "codex",
+    "output" : "Ziel: Entferne Moment JS und ersetze es durch DLFNS.\n\nKontext:\n- Wir haben im Backend überall noch Moment JS.\n\nEinschränkungen:\n- Mache das erstmal nur im Ordner Services, den Rest später.\n\nFertig, wenn:\n- Es ist fertig, wenn die Tests grün sind und Moment nirgendwo in Services mehr importiert wird.",
+    "rewriteSeconds" : 11.08151275,
+    "tokensPerSecond" : 6.936671150680513,
+    "totalFacts" : 6,
+    "transcript" : "Wir haben im Buckend überall noch Moment JS und das soll raus, stattdessen DLFNS, erstmal nur im Ordner Services, den Rest später. Fertig ist es, wenn die Tests grün sind und Moment nirgendwo in Services mehr importiert wird.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.9607198750000001,
+    "asrWordErrorRate" : 0.1,
+    "attempts" : 1,
+    "audioSeconds" : 12.096,
+    "characters" : 337,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "es",
+    "firstTokenSeconds" : 1.007539708,
+    "id" : "es-01",
+    "keptFacts" : 4,
+    "lang" : "es",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "cart\\.ts",
+      "checkout"
+    ],
+    "mode" : "claudeCode",
+    "output" : "Arregla que al agregar 2 productos iguales se sume la cantidad en vez de salir duplicado.\n\nContexto:\n- En el carrito de compras, al agregar 2 productos iguales, sale duplicado en vez de sumar la cantidad.\n- Creo que está en Cartes, pero no estoy seguro.\n\nRestricciones:\n- No toques el check out.\n\nTambién dicho:\n- Eso hay que arreglarlo.",
+    "rewriteSeconds" : 5.210299417,
+    "tokensPerSecond" : 18.136983558461665,
+    "totalFacts" : 6,
+    "transcript" : "A ver, este, el carrito de compras, cuando agregas dos productos iguales, sale duplicado en vez de sumar la cantidad. Eso hay que arreglarlo. Creo que está en cartes, no estoy seguro. Y no toques el check out, por favor.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 3.484434458,
+    "asrWordErrorRate" : 0.09375,
+    "attempts" : 1,
+    "audioSeconds" : 9.856,
+    "characters" : 146,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "es",
+    "firstTokenSeconds" : 0.684206834,
+    "id" : "es-02",
+    "keptFacts" : 9,
+    "lang" : "es",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "Escribe un correo para un cliente que no ha pagado la factura de noviembre. La factura es de 450 euros. Amable pero claro, y que no suene amenaza.",
+    "rewriteSeconds" : 2.7600955000000003,
+    "tokensPerSecond" : 23.115985687762056,
+    "totalFacts" : 9,
+    "transcript" : "Necesito un correo para un cliente que no ha pagado la factura de octubre, eh, no, perdón, de noviembre. Son 450 euros. Amable pero claro, y que no suene amenaza.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 3.350304458,
+    "asrWordErrorRate" : 0,
+    "attempts" : 1,
+    "audioSeconds" : 11.136,
+    "characters" : 231,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "es",
+    "firstTokenSeconds" : 0.662789583,
+    "id" : "es-03",
+    "keptFacts" : 8,
+    "lang" : "es",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "cursor",
+    "output" : "Mueve el botón de contacto a la parte superior derecha de la página de inicio. El botón está muy escondido ahora. Que se vea en el móvil también. Usa el azul de la marca para el color.\nRestricciones: Déjalo igual el resto del menú.",
+    "rewriteSeconds" : 6.158261833,
+    "tokensPerSecond" : 12.532933508180042,
+    "totalFacts" : 8,
+    "transcript" : "En la página de inicio el botón de contacto está muy escondido. Ponlo arriba a la derecha, que se vea en el móvil también. El color, eh, verde, no, mejor el azul de la marca. El resto del menú déjalo igual.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.528254917,
+    "asrWordErrorRate" : 0.03225806451612903,
+    "attempts" : 1,
+    "audioSeconds" : 9.536,
+    "characters" : 200,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "es",
+    "firstTokenSeconds" : 0.759776125,
+    "id" : "es-04",
+    "keptFacts" : 8,
+    "lang" : "es",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Hazme una lista de la compra para una cena de 8 personas.\n\nContexto:\n- 2 son vegetarianos y uno es alérgico a los frutos secos.\n- El presupuesto es de unos 60 euros.\n\nRestricciones:\n- Nada de pescado.",
+    "rewriteSeconds" : 3.329939708,
+    "tokensPerSecond" : 23.032708829231527,
+    "totalFacts" : 8,
+    "transcript" : "Hazme una lista de la compra para una cena de ocho personas, dos son vegetarianos y uno es alérgico a los frutos secos. Presupuesto, pues, unos 60 euros. Nada de pescado.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 4.384961,
+    "asrWordErrorRate" : 0,
+    "attempts" : 1,
+    "audioSeconds" : 10.4,
+    "characters" : 226,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "es",
+    "firstTokenSeconds" : 0.702813,
+    "id" : "es-05",
+    "keptFacts" : 8,
+    "lang" : "es",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "codex",
+    "output" : "Objetivo: Crea un comando que haga copia de seguridad de la base de datos cada noche a las 3.\n- Si falla, mande un aviso a Slack.\n\nRestricciones:\n- Guarda solo las últimas 7 copias.\n- La contraseña no puede estar en el código.",
+    "rewriteSeconds" : 3.996397417,
+    "tokensPerSecond" : 18.634396860476816,
+    "totalFacts" : 8,
+    "transcript" : "Quiero un comando que haga copia de seguridad de la base de datos cada noche a las tres, y que guarde solo las últimas siete copias. Si falla, que mande un aviso a Slack. La contraseña no puede estar en el código.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 4.875331834,
+    "asrWordErrorRate" : 0.02631578947368421,
+    "attempts" : 1,
+    "audioSeconds" : 13.408,
+    "characters" : 207,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "fr",
+    "firstTokenSeconds" : 0.832280459,
+    "id" : "fr-01",
+    "keptFacts" : 7,
+    "lang" : "fr",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Le formulaire de contact envoie le message 2 fois quand on clique vite. Désactive le bouton après le premier clic.\nAffiche un petit chargement, genre un spiné.\nContraintes: Touche pas au style du formulaire.",
+    "rewriteSeconds" : 3.7713187919999998,
+    "tokensPerSecond" : 19.40724722060495,
+    "totalFacts" : 7,
+    "transcript" : "Euh, alors, le formulaire de contact, il envoie le message deux fois quand on clique vite. Faut désactiver le bouton après le premier clic. Et afficher un petit chargement, genre un spiné. Touche pas au style du formulaire.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 4.338111083,
+    "asrWordErrorRate" : 0,
+    "attempts" : 1,
+    "audioSeconds" : 11.968,
+    "characters" : 152,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "fr",
+    "firstTokenSeconds" : 0.639297958,
+    "id" : "fr-02",
+    "keptFacts" : 8,
+    "lang" : "fr",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "Écris une lettre de motivation pour un stage en marketing de 6 mois à partir de février. Je suis en deuxième année. Une page maximum, pas trop scolaire.",
+    "rewriteSeconds" : 2.661691958,
+    "tokensPerSecond" : 21.581632525025913,
+    "totalFacts" : 8,
+    "transcript" : "J'aurais besoin d'une lettre de motivation pour un stage en marketing, trois mois, euh non, six mois, à partir de février. Je suis en deuxième année. Une page maximum, et pas trop scolaire.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 3.616673875,
+    "asrWordErrorRate" : 0.05555555555555555,
+    "attempts" : 1,
+    "audioSeconds" : 11.648,
+    "characters" : 181,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "fr",
+    "firstTokenSeconds" : 0.3849565,
+    "id" : "fr-03",
+    "keptFacts" : 8,
+    "lang" : "fr",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "barres"
+    ],
+    "mode" : "cursor",
+    "output" : "Dans le tableau de bord, remplace le camembert par un graphique en barre. Garde les mêmes couleurs. Ajoute le total en haut, en gras.\nContraintes: L'export PDF on le fera plus tard.",
+    "rewriteSeconds" : 2.446207084,
+    "tokensPerSecond" : 27.054147646781047,
+    "totalFacts" : 9,
+    "transcript" : "Dans le tableau de bord, remplace le camembert par un graphique en barre. Les couleurs, garde les mêmes, et ajoute le total en haut, en gras. A et l'export PDF, on le fera plus tard.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 3.2170265000000002,
+    "asrWordErrorRate" : 0,
+    "attempts" : 1,
+    "audioSeconds" : 11.168,
+    "characters" : 229,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "fr",
+    "firstTokenSeconds" : 0.593872375,
+    "id" : "fr-04",
+    "keptFacts" : 9,
+    "lang" : "fr",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Propose-moi un menu de la semaine pour 2 adultes et un enfant de 4 ans.\n\nContraintes:\n- Pas de porc.\n- Les repas doivent prendre moins de 30 minutes le soir.\n- Le mercredi on mange dehors, donc pas besoin de menu pour ce jour-là.",
+    "rewriteSeconds" : 3.134662792,
+    "tokensPerSecond" : 26.42066095686827,
+    "totalFacts" : 9,
+    "transcript" : "Propose-moi un menu de la semaine pour deux adultes et un enfant de quatre ans. Pas de porc. Et il faut que ça prenne moins de trente minutes le soir. Ah, et le mercredi on mange dehors, donc pas besoin.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 3.240338209,
+    "asrWordErrorRate" : 0.06976744186046512,
+    "attempts" : 1,
+    "audioSeconds" : 12.832,
+    "characters" : 267,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "fr",
+    "firstTokenSeconds" : 0.492365208,
+    "id" : "fr-05",
+    "keptFacts" : 8,
+    "lang" : "fr",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "codex",
+    "output" : "Objectif: Migrer de Webpack vers vite.\n\nContexte:\n- Il faut garder les alias d'import et les variables d'environnement.\n- Je pense que le plus jeune SVG va poser problème, mais je ne suis pas sûr.\n\nTerminé quand:\n- C'est terminé quand NPM Run Build passe sans erreur.",
+    "rewriteSeconds" : 2.478430833,
+    "tokensPerSecond" : 33.33517958943367,
+    "totalFacts" : 8,
+    "transcript" : "On doit migrer de Webpack vers vite. Il faut garder les alias d'import et les variables d'environnement. Je pense que le plus jeune SVG va poser problème mais je suis pas sûr. C'est terminé quand NPM Run Build Pass sans erreur.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 3.022410208,
+    "asrWordErrorRate" : 0,
+    "attempts" : 1,
+    "audioSeconds" : 14.208,
+    "characters" : 206,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "pl",
+    "firstTokenSeconds" : 0.669548625,
+    "id" : "pl-01",
+    "keptFacts" : 6,
+    "lang" : "pl",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Na stronie koszyka kod rabatowy nie działa, jeśli ktoś wpisze go małymi literami. Kod rabatowy ma działać niezależnie od wielkości liter.\nPokaż komunikat, jak kod wygasł.\nOgraniczenia: nie ruszaj płatności.",
+    "rewriteSeconds" : 3.3929391669999998,
+    "tokensPerSecond" : 23.357642583577725,
+    "totalFacts" : 6,
+    "transcript" : "No więc, yyy, na stronie koszyka kod rabatowy nie działa, jak ktoś wpisze małymi literami, ma działać niezależnie od wielkości liter, i pokaż komunikat, jak kod wygasł, nie ruszaj płatności.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.7103427079999998,
+    "asrWordErrorRate" : 0.08,
+    "attempts" : 1,
+    "audioSeconds" : 8.896,
+    "characters" : 111,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "pl",
+    "firstTokenSeconds" : 0.381987083,
+    "id" : "pl-02",
+    "keptFacts" : 8,
+    "lang" : "pl",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "Napisz mi maila do szkoły, że syn nie przyjdzie w środę, bo ma wizytę u dentysty. Klasa 4b, krótko i grzecznie.",
+    "rewriteSeconds" : 2.5237225,
+    "tokensPerSecond" : 23.080220251244683,
+    "totalFacts" : 8,
+    "transcript" : "Napisz mi maila do szkoły, że syn nie przyjdzie we wtorek, nie, w środę, bo ma wizytę u dentysty. Klasa 4b krótko i grzecznie.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 3.243411167,
+    "asrWordErrorRate" : 0.15384615384615385,
+    "attempts" : 1,
+    "audioSeconds" : 10.88,
+    "characters" : 190,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "pl",
+    "firstTokenSeconds" : 0.423726833,
+    "id" : "pl-03",
+    "keptFacts" : 7,
+    "lang" : "pl",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "cursor",
+    "output" : "W tabeli użytkowników dodaj wyszukiwanie po nazwisku i po mailu. Paginacja zostaje jak jest, po 25 rekordów na stronie.\nOgraniczenia: Łączenie wyszukiwania dopiero po 3 znakach, nie od razu.",
+    "rewriteSeconds" : 4.2064795,
+    "tokensPerSecond" : 15.427476761698152,
+    "totalFacts" : 7,
+    "transcript" : "W tabeli użytkowników dodaj wyszukiwanie po nazwisku i po mailu. Masz łukać dopiero po trzech znakach, nie od razu. Paginacja zostaje jak jest, po 25.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 3.190608,
+    "asrWordErrorRate" : 0.043478260869565216,
+    "attempts" : 1,
+    "audioSeconds" : 10.944,
+    "characters" : 196,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "pl",
+    "firstTokenSeconds" : 0.518756166,
+    "id" : "pl-04",
+    "keptFacts" : 9,
+    "lang" : "pl",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Pomóż mi z pomysłem na prezent dla taty na sześćdziesiąte urodziny.\n\nKontekst:\n- Tata lubi wędkowanie i stare samochody.\n\nOgraniczenia:\n- Budżet do 500 złotych.\n- Tylko żadnych kubków i skarpetek.",
+    "rewriteSeconds" : 3.96332125,
+    "tokensPerSecond" : 18.72209420665272,
+    "totalFacts" : 9,
+    "transcript" : "Potrzebuje pomysłu na prezent dla taty, sześćdziesiąte urodziny. Lubi wędkowanie i stare samochody. Budżet tak do pięciuset złotych. Tylko żadnych kubków i skarpetek.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.987032083,
+    "asrWordErrorRate" : 0.12903225806451613,
+    "attempts" : 1,
+    "audioSeconds" : 13.376,
+    "characters" : 234,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "pl",
+    "firstTokenSeconds" : 0.478210334,
+    "id" : "pl-05",
+    "keptFacts" : 6,
+    "lang" : "pl",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "created_at"
+    ],
+    "mode" : "codex",
+    "output" : "Cel: Stwórz endpoint, który zwraca listę faktur z danego miesiąca.\n- Parametr month w formacie rok-miesiąc.\n\nKontekst:\n- Chyba trzeba dodać indeks na kolumnę CREATEDAT, ale nie jestem pewien.\n\nOgraniczenia:\n- Autoryzacji nie zmieniaj.",
+    "rewriteSeconds" : 3.704734375,
+    "tokensPerSecond" : 21.861971631280984,
+    "totalFacts" : 7,
+    "transcript" : "Zrób endpoint, który zwraca listę faktur z danego miesiąca. Parametr mont w formacie rok-miesiąc. Chyba trzeba dodać indeks na kolumnę CREAT-ETAT, ale nie jestem pewien. Autoryzacji nie zmieniaj.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 3.024713,
+    "asrWordErrorRate" : 0.13636363636363635,
+    "attempts" : 1,
+    "audioSeconds" : 13.888,
+    "characters" : 211,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "tr",
+    "firstTokenSeconds" : 0.575670459,
+    "id" : "tr-01",
+    "keptFacts" : 6,
+    "lang" : "tr",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "calculateTotal"
+    ],
+    "mode" : "claudeCode",
+    "output" : "Ödeme sayfasında toplam tutar yanlış hesaplanıyor. İndirim 2 kere düşülüyor. Toplam tutar hesaplamasını düzelt.\nSanırım calculate total fonksiyonunda hata var, ama emin değilim.\nKısıtlar: Vergi hesabına dokunma.",
+    "rewriteSeconds" : 3.992734542,
+    "tokensPerSecond" : 22.077582981539315,
+    "totalFacts" : 7,
+    "transcript" : "Şey, ödeme sayfasında, ı, toplam tutar yanlış hesaplanıyor, indirim iki kere düşülüyor. Bunu düzelt. Sanırım calculate total fonksiyonunda, emin değilim. Vergi hesabına dokunma.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.77917725,
+    "asrWordErrorRate" : 0.10526315789473684,
+    "attempts" : 1,
+    "audioSeconds" : 9.472,
+    "characters" : 133,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "tr",
+    "firstTokenSeconds" : 0.51808,
+    "id" : "tr-02",
+    "keptFacts" : 8,
+    "lang" : "tr",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "Müdürüme bir mail yaz.\n\n**Bağlam**\n- Perşembe günü izin istiyorum.\n- Annem ameliyatı olacak.\n\n**Yanıt biçimi**\n- Kısa ve resmi olsun.",
+    "rewriteSeconds" : 2.065651292,
+    "tokensPerSecond" : 26.821630271022762,
+    "totalFacts" : 8,
+    "transcript" : "Müdürüme bir mail yazman lazım. Cuma günü, yok. Perşembe günü izin istiyorum. Annem ameliyatı olacak. Kısa ve resmi olsun.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 3.031514291,
+    "asrWordErrorRate" : 0,
+    "attempts" : 1,
+    "audioSeconds" : 11.36,
+    "characters" : 173,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "tr",
+    "firstTokenSeconds" : 0.406319958,
+    "id" : "tr-03",
+    "keptFacts" : 7,
+    "lang" : "tr",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "cursor",
+    "output" : "Ürün kartlarına kalp şeklinde bir favori butonu ekle. Tıklayınca buton kırmızı olsun. Giriş yapmamış kullanıcıya giriş penceresi açılsın.\nKısıtlar: Kart boyutunu değiştirme.",
+    "rewriteSeconds" : 4.490253875,
+    "tokensPerSecond" : 14.267953144041874,
+    "totalFacts" : 7,
+    "transcript" : "Ürün kartlarına favori butonu ekle, kalp şeklinde olsun. Tıklayınca kırmızı olsun. Giriş yapmamış kullanıcıya giriş penceresi açılsın. Kart boyutunu değiştirme.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.988030417,
+    "asrWordErrorRate" : 0.16666666666666666,
+    "attempts" : 1,
+    "audioSeconds" : 12.832,
+    "characters" : 176,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "tr",
+    "firstTokenSeconds" : 0.457511625,
+    "id" : "tr-04",
+    "keptFacts" : 9,
+    "lang" : "tr",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Antalya'da 4 kişilik bir aile için bir haftalık tatil planı yap.\n\nBağlam:\n- Çocuklar 6 ve 9 yaşında.\n- Bütçe 60 bin olsun.\n- Deniz ve doğa olsun.\n\nKısıtlar:\n- Müze istemiyoruz.",
+    "rewriteSeconds" : 2.795164625,
+    "tokensPerSecond" : 28.480316217814007,
+    "totalFacts" : 9,
+    "transcript" : "4 kişilik bir aile için Antalya'da bir haftalık tatil planı yap. Çocuklar 6 ve 9 yaşında. Bütçe 50 bin lira, yok, 60 bin olsun. Müze istemiyoruz, deniz ve doğa.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.136631167,
+    "asrWordErrorRate" : 0.09090909090909091,
+    "attempts" : 1,
+    "audioSeconds" : 11.36,
+    "characters" : 192,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "tr",
+    "firstTokenSeconds" : 0.347798542,
+    "id" : "tr-05",
+    "keptFacts" : 3,
+    "lang" : "tr",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "\\bvar\\b",
+      "\\blet\\b",
+      "const"
+    ],
+    "mode" : "codex",
+    "output" : "Hedef: Projedeki tüm kullanımları LED veya Jonst'a taşı.\n\nKısıtlar:\n- Sadece SRC klasöründe çalıştır: test klasörüne şimdilik dokunma.\n\nBitti sayılır:\n- Lint hatasız geçince iş bitmiş sayılır.",
+    "rewriteSeconds" : 3.152398625,
+    "tokensPerSecond" : 20.49704249252667,
+    "totalFacts" : 6,
+    "transcript" : "Projedeki bütün var kullanımlarını LED ya da Jonst yap. Sadece SRC klasöründe, test klasörüne şimdilik dokunma. Lint hatasız geçince iş bitmiş sayılır.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.499434708,
+    "asrWordErrorRate" : 0.09615384615384616,
+    "attempts" : 1,
+    "audioSeconds" : 11.36,
+    "characters" : 53,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "zh",
+    "firstTokenSeconds" : 0.312898917,
+    "id" : "zh-01",
+    "keptFacts" : 5,
+    "lang" : "zh",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "UserList\\.vue"
+    ],
+    "mode" : "claudeCode",
+    "output" : "用户列表页面翻页有问题。点第二页还是显示第一页的数据。查看并修复 User ListBoo。\n样式不要动。",
+    "rewriteSeconds" : 1.343031042,
+    "tokensPerSecond" : 42.992261392949274,
+    "totalFacts" : 6,
+    "transcript" : "嗯，用户列表页面翻页有问题。点第二页还是显示第一页的数据。你看一下User ListBoo,把它修好,样式不要动。",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.58170425,
+    "asrWordErrorRate" : 0,
+    "attempts" : 1,
+    "audioSeconds" : 13.472,
+    "characters" : 79,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "zh",
+    "firstTokenSeconds" : 0.206295209,
+    "id" : "zh-02",
+    "keptFacts" : 7,
+    "lang" : "zh",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "帮我写一封邮件给客户，说明发货要推迟。\n\n**背景**\n- 原计划是周三，现在改成下周一。\n- 原因是仓库盘点。\n\n**输出形式**\n- 语气要诚恳，别太长。",
+    "rewriteSeconds" : 1.200294625,
+    "tokensPerSecond" : 48.85360342099956,
+    "totalFacts" : 7,
+    "transcript" : "帮我写一封邮件给客户,说发货要推迟,本来是周三,现在改成周五,不对，下周一，原因是仓库盘点,语气要诚恳,别太长。",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.616489083,
+    "asrWordErrorRate" : 0,
+    "attempts" : 1,
+    "audioSeconds" : 10.976,
+    "characters" : 65,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "zh",
+    "firstTokenSeconds" : 0.211789459,
+    "id" : "zh-03",
+    "keptFacts" : 5,
+    "lang" : "zh",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "localStorage"
+    ],
+    "mode" : "cursor",
+    "output" : "在设置页面加一个深色模式的开关，默认跟随系统。用户选了以后要记住，存在 Local Storage 里。\n限制：字体大小先不要改。",
+    "rewriteSeconds" : 1.00834775,
+    "tokensPerSecond" : 54.6077215318246,
+    "totalFacts" : 6,
+    "transcript" : "在设置页面加一个深色模式的开关,默认跟随系统。用户选了以后要记住,存在Local Storage里,字体大小先不要改。",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.688304708,
+    "asrWordErrorRate" : 0.11764705882352941,
+    "attempts" : 1,
+    "audioSeconds" : 13.536,
+    "characters" : 66,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "zh",
+    "firstTokenSeconds" : 0.240935792,
+    "id" : "zh-04",
+    "keptFacts" : 7,
+    "lang" : "zh",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "给我五个给妈妈的生日礼物建议。\n\n背景：\n- 妈妈65岁，喜欢种花，也喜欢听戏。\n\n限制：\n- 预算在800以内。\n- 不要保健品。",
+    "rewriteSeconds" : 1.4830314580000001,
+    "tokensPerSecond" : 37.950632826802384,
+    "totalFacts" : 7,
+    "transcript" : "我想给我妈买个生日礼物。她65岁,喜欢种花,也喜欢听戏。预算大概500块。呃,不对，八百以内吧，不要保健品，给我五个建议。",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.623059292,
+    "asrWordErrorRate" : 0.03125,
+    "attempts" : 1,
+    "audioSeconds" : 15.04,
+    "characters" : 97,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "zh",
+    "firstTokenSeconds" : 0.2628255,
+    "id" : "zh-05",
+    "keptFacts" : 8,
+    "lang" : "zh",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "data"
+    ],
+    "mode" : "codex",
+    "output" : "目标: 写一个 Python 脚本，把 Date 文件夹里的 CSV 合并成一个文件。\n- 按日期排序，去掉重复的行。\n- 空文件跳过，不要报错。\n\n限制：\n- 只用标准库，别用 Pandas。",
+    "rewriteSeconds" : 1.6475111249999999,
+    "tokensPerSecond" : 41.52996386893144,
+    "totalFacts" : 9,
+    "transcript" : "写一个Python脚本,把Date文件夹里的CSV合并成一个文件,按日期排序,重复的形去掉。空文件跳过,不要报错,只用标准库,别用Pandas。",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.571261291,
+    "asrWordErrorRate" : 0.02666666666666667,
+    "attempts" : 1,
+    "audioSeconds" : 11.808,
+    "characters" : 68,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ja",
+    "firstTokenSeconds" : 0.257441459,
+    "id" : "ja-01",
+    "keptFacts" : 6,
+    "lang" : "ja",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "ログイン画面でパスワードを間違えたときにエラーが出ない。赤い文字でエラーを表示してほしい。\n制約：ボタンのデザインは変えないでください。",
+    "rewriteSeconds" : 1.200606625,
+    "tokensPerSecond" : 42.75443823956956,
+    "totalFacts" : 6,
+    "transcript" : "えっと、ログイン画面なんですけど、パスワードを間違えたときにエラーが出ないんですよね。赤い文字でエラーを出してほしいです。あ、ボタンのデザインは変えないでください。",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.590819834,
+    "asrWordErrorRate" : 0.06451612903225806,
+    "attempts" : 1,
+    "audioSeconds" : 12.32,
+    "characters" : 84,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ja",
+    "firstTokenSeconds" : 0.195295291,
+    "id" : "ja-02",
+    "keptFacts" : 7,
+    "lang" : "ja",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "取引先にメールを書いてほしい。\n\n**背景**\n- 打ち合わせの日付を火曜日から金曜日に変更したい。\n- 時間は同じ 14 時。\n\n**出力形式**\n- 丁寧に短めで。",
+    "rewriteSeconds" : 1.999912583,
+    "tokensPerSecond" : 26.459092272988023,
+    "totalFacts" : 7,
+    "transcript" : "取引先にメールを書いてほしくて、打ち合わせを火曜日から、A、木曜日じゃなくて、金曜日に変更したいんです。時間は同じ14時。丁寧に短めで。",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.7046320000000001,
+    "asrWordErrorRate" : 0.034482758620689655,
+    "attempts" : 1,
+    "audioSeconds" : 11.296,
+    "characters" : 70,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ja",
+    "firstTokenSeconds" : 0.237561208,
+    "id" : "ja-03",
+    "keptFacts" : 7,
+    "lang" : "ja",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "cursor",
+    "output" : "商品一覧ページに並び替えを追加する。価格の安い順、高い順、新着順の並び替えを提供する。デフォルトは新着順にする。フィルターはそのままにする。",
+    "rewriteSeconds" : 1.8739248750000002,
+    "tokensPerSecond" : 34.37111176798125,
+    "totalFacts" : 7,
+    "transcript" : "商品一覧ページに並び、買いを追加して、価格の安い順と高い順、あと新着順、デフォルトは新着順で、フィルターはそのままにしておいて、",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.6603016670000001,
+    "asrWordErrorRate" : 0.028985507246376812,
+    "attempts" : 1,
+    "audioSeconds" : 14.112,
+    "characters" : 98,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ja",
+    "firstTokenSeconds" : 0.329877167,
+    "id" : "ja-04",
+    "keptFacts" : 6,
+    "lang" : "ja",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "京都の二泊三日の旅行プランを考えてほしい。\n\n背景：\n- 大人二人、予算は一人40000円くらい。\n\n制約：\n- お寺は去年行ったので、今回はなし。\n\n出力形式：\n- おいしいものとカフェ中心で。",
+    "rewriteSeconds" : 1.8583191669999999,
+    "tokensPerSecond" : 36.83490395131364,
+    "totalFacts" : 6,
+    "transcript" : "京都の旅行プランを考えてほしい。二泊三日で、大人二人、予算は一人五万円、いや、四万円くらい。お寺は、去年行ったので、今回はなしで、おいしいものとカフェ中心で。",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.622768959,
+    "asrWordErrorRate" : 0.21621621621621623,
+    "attempts" : 1,
+    "audioSeconds" : 13.984,
+    "characters" : 104,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ja",
+    "firstTokenSeconds" : 0.28358675,
+    "id" : "ja-05",
+    "keptFacts" : 5,
+    "lang" : "ja",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "utils\\.ts",
+      "vitest",
+      "うるう年|閏年"
+    ],
+    "mode" : "codex",
+    "output" : "目標: ユータルズ、T、S の中の日付の関数をバイタストを使ってテストしてほしい。\n- バグがあったら報告だけして。\n\n背景：\n- ウルウト市と月末のケースを必ず入れて。\n\n制約：\n- 関数自体は直さないで。",
+    "rewriteSeconds" : 2.100421625,
+    "tokensPerSecond" : 34.910794473959086,
+    "totalFacts" : 8,
+    "transcript" : "ユータルズ、T、S、の中の日付の関数をテストしてほしい。バイタストを使って、ウルウト市と月末のケースを必ず入れて、関数自体は直さないで、バグがあったら報告だけして。",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  }
+]

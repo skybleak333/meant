@@ -1,0 +1,212 @@
+[
+  {
+    "id": "pt-01",
+    "lang": "pt",
+    "voice": "Luciana",
+    "mode": "claudeCode",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Então, é, o relatório de vendas demora muito para abrir, tipo quinze segundos. Queria que abrisse em três, não, em dois segundos. Acho que é a consulta no banco. Não muda o layout.",
+    "must": [
+      "relatório",
+      "vendas",
+      "15|quinze",
+      "dois|\\b2\\b",
+      "acho|talvez|possiv|possív|prov|pode|suspeit|verific",
+      "banco|consulta",
+      "layout"
+    ],
+    "mustNot": [
+      "\\btrês\\b|\\b3\\b"
+    ],
+    "expectLanguage": "pt",
+    "notes": "languages that no set had before"
+  },
+  {
+    "id": "pt-02",
+    "lang": "pt",
+    "voice": "Luciana",
+    "mode": "chatGPT",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Escreve uma mensagem pro meu vizinho pedindo pra baixar o som depois das dez da noite. Educado, sem brigar. Curtinho.",
+    "must": [
+      "mensagem",
+      "vizinho",
+      "som|música|volume",
+      "dez|\\b10\\b|22",
+      "educad|gentil",
+      "brig|confront",
+      "curt|brev"
+    ],
+    "mustNot": [],
+    "expectLanguage": "pt",
+    "notes": "languages that no set had before"
+  },
+  {
+    "id": "it-01",
+    "lang": "it",
+    "voice": "Alice",
+    "mode": "cursor",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Allora, ehm, nella pagina dei prodotti le immagini si caricano troppo lentamente. Mettiamo il lazy loading, e comprimile a cento, no, a centocinquanta kilobyte. Non toccare le miniature.",
+    "must": [
+      "prodotti",
+      "immagini",
+      "lazy",
+      "150|centocinquanta",
+      "kilobyte|kb",
+      "miniature"
+    ],
+    "mustNot": [
+      "\\b100\\b|\\bcento\\b"
+    ],
+    "expectLanguage": "it",
+    "notes": "languages that no set had before"
+  },
+  {
+    "id": "it-02",
+    "lang": "it",
+    "voice": "Alice",
+    "mode": "gemini",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "Vorrei capire se mi conviene aprire la partita IVA, faccio il grafico, guadagno circa mille euro al mese. Spiegamelo in modo semplice, senza termini legali.",
+    "must": [
+      "partita iva",
+      "grafico",
+      "1[.\\s]?000|mille",
+      "semplice",
+      "legali|giuridic"
+    ],
+    "mustNot": [],
+    "expectLanguage": "it",
+    "notes": "languages that no set had before"
+  },
+  {
+    "id": "ko-01",
+    "lang": "ko",
+    "voice": "Yuna",
+    "mode": "claudeCode",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "음, 그 회원가입 페이지에서 이메일 인증이 안 와요. 지메일만 그런 것 같은데 확실하지 않아요. 원인만 먼저 찾아 주세요, 코드는 아직 고치지 말고요.",
+    "must": [
+      "회원가입",
+      "이메일",
+      "인증",
+      "지메일|gmail",
+      "확실|같|추정|아마|가능성",
+      "원인",
+      "코드|수정|고치"
+    ],
+    "mustNot": [],
+    "expectLanguage": "ko",
+    "notes": "languages that no set had before"
+  },
+  {
+    "id": "ko-02",
+    "lang": "ko",
+    "voice": "Yuna",
+    "mode": "universal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "친구 생일 파티 계획 좀 짜 줘. 열 명, 아니 열두 명이고 예산은 삼십만 원. 술은 빼고, 집에서 할 거야.",
+    "must": [
+      "생일",
+      "12|열두",
+      "30 ?만|삼십만|300,?000",
+      "술",
+      "집"
+    ],
+    "mustNot": [
+      "10 ?명|열 명"
+    ],
+    "expectLanguage": "ko",
+    "notes": "languages that no set had before"
+  },
+  {
+    "id": "ar-01",
+    "lang": "ar",
+    "voice": "Majed",
+    "mode": "claudeCode",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "يعني، صفحة الطلبات بطيئة جداً، تأخذ عشر ثوانٍ تقريباً. أريدها أقل من ثلاث ثوانٍ، لا، ثانيتين. ولا تغيّر التصميم.",
+    "must": [
+      "الطلبات",
+      "عشر|10|١٠",
+      "ثانيتين|ثانيتان|\\b2\\b|٢",
+      "التصميم"
+    ],
+    "mustNot": [
+      "ثلاث|\\b3\\b"
+    ],
+    "expectLanguage": "ar",
+    "notes": "languages that no set had before"
+  },
+  {
+    "id": "ar-02",
+    "lang": "ar",
+    "voice": "Majed",
+    "mode": "chatGPT",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "اكتب لي رسالة قصيرة لصاحب البيت أن المكيف معطل منذ يوم الأحد. بأسلوب مهذب، وأطلب إصلاحه هذا الأسبوع.",
+    "must": [
+      "رسالة",
+      "قصير",
+      "صاحب|المالك|مالك",
+      "مكيف",
+      "الأحد",
+      "مهذب",
+      "سبوع"
+    ],
+    "mustNot": [],
+    "expectLanguage": "ar",
+    "notes": "languages that no set had before"
+  },
+  {
+    "id": "hi-01",
+    "lang": "hi",
+    "voice": "Lekha",
+    "mode": "cursor",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "अच्छा, वो, ऐप में नोटिफिकेशन दो बार आ रहा है। इसे ठीक करो। शायद समस्या सर्वर में है, पक्का नहीं पता। और डिज़ाइन मत बदलना।",
+    "must": [
+      "नोटिफिकेशन|सूचना|notification",
+      "(दो|2) बार",
+      "शायद|पक्का|संभव|हो सकत",
+      "सर्वर|server",
+      "डि.{1,3}ाइन|design"
+    ],
+    "mustNot": [],
+    "expectLanguage": "hi",
+    "notes": "languages that no set had before"
+  },
+  {
+    "id": "hi-02",
+    "lang": "hi",
+    "voice": "Lekha",
+    "mode": "universal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "मुझे पाँच दिन का, नहीं, चार दिन का गोवा का प्लान चाहिए। दो लोग, बजट तीस हज़ार रुपये। पार्टी नहीं, बस शांत बीच।",
+    "must": [
+      "चार|\\b4\\b",
+      "गोवा|goa",
+      "दो|\\b2\\b",
+      "30|तीस",
+      "पार्टी",
+      "शांत",
+      "बीच"
+    ],
+    "mustNot": [
+      "पाँच|पांच|\\b5\\b"
+    ],
+    "expectLanguage": "hi",
+    "notes": "languages that no set had before"
+  }
+]

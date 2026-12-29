@@ -1,0 +1,427 @@
+[
+ {
+  "id": "x-ru-blog",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "блог на вордпрессе стал открываться секунд по шесть, отключи лишние плагины, но комментарии оставь",
+  "must": [
+   "WordPress|вордпресс",
+   "6|шесть",
+   "плагин",
+   "комментар"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ },
+ {
+  "id": "x-ru-shop",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "магазин на шопифае, надо чтобы скидка считалась от суммы без доставки, а не с доставкой",
+  "must": [
+   "Shopify|шопифа",
+   "скидк",
+   "без доставки|без учёта доставки"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ },
+ {
+  "id": "x-ru-mod",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "сделай мод для майнкрафта, который добавляет летающую лодку, версия один двадцать один, крафт простой",
+  "must": [
+   "Minecraft|майнкрафт",
+   "лодк",
+   "1[.,]21|один двадцать один",
+   "крафт|рецепт"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ },
+ {
+  "id": "x-ru-kanban",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "в канбане нельзя перетащить задачу обратно, если случайно закрыл, добавь отмену на пять секунд",
+  "must": [
+   "канбан|kanban",
+   "задач",
+   "отмен",
+   "5|пять"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ },
+ {
+  "id": "x-ru-squash",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "сделай сквош последних четырёх коммитов в один, сообщение напиши понятное, форс пуш не делай",
+  "must": [
+   "squash|сквош",
+   "4|четыр",
+   "сообщени",
+   "force|форс"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ },
+ {
+  "id": "x-ru-vim",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "объясни, как выйти из вима и сохранить файл, а то я тут застрял, серьёзно",
+  "must": [
+   "Vim|вим",
+   "выйти|выход",
+   "сохран"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ },
+ {
+  "id": "x-ru-spotify",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "собери статистику по спотифаю, что я слушал чаще всего летом, и сделай картинку для сторис",
+  "must": [
+   "Spotify|спотифа",
+   "летом|лето",
+   "картинк|изображени",
+   "сторис|stories"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ },
+ {
+  "id": "x-ru-arduino",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "ардуино читает датчик влажности, но показывает сто процентов всегда, где я напутал",
+  "must": [
+   "Arduino|ардуино",
+   "влажност",
+   "100|сто"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ },
+ {
+  "id": "x-ru-webp",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "переведи все картинки на сайте в веб пи, но для старого сафари оставь джипег",
+  "must": [
+   "WebP|веб.?п",
+   "картинк|изображени",
+   "Safari|сафари",
+   "JPE?G|джипег"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ },
+ {
+  "id": "x-ru-oauth-vk",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "добавь вход через вк айди рядом с кнопкой яндекса, порядок такой: сначала яндекс, потом вк",
+  "must": [
+   "VK|вк",
+   "Яндекс|Yandex",
+   "порядок|сначала|рядом"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ },
+ {
+  "id": "x-ru-letter-school",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "напиши записку в школу, что сын не придёт в понедельник, нет, во вторник, у него температура",
+  "must": [
+   "школ|учител",
+   "вторник",
+   "температур"
+  ],
+  "mustNot": [
+   "понедельник"
+  ],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ },
+ {
+  "id": "x-ru-taxes",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "помоги понять, надо ли платить налог с продажи машины, если я владел ею два с половиной года",
+  "must": [
+   "налог",
+   "машин|авто",
+   "2[.,]5|два с половиной|2 с половиной"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ },
+ {
+  "id": "x-ru-gamejam",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "у нас гейм джем на выходных, тема отражения, придумай пять идей, чтобы успеть вдвоём за двое суток",
+  "must": [
+   "джем|jam",
+   "отражени",
+   "5|пять",
+   "вдво|2 человек|двое"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ },
+ {
+  "id": "x-ru-shopping",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "составь список покупок на пикник для восьми человек, один вегетарианец, и без алкоголя",
+  "must": [
+   "пикник",
+   "8|восьм",
+   "вегетариан",
+   "алкогол"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ },
+ {
+  "id": "x-ru-print3d",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "модель для три дэ печати трескается по слоям, пластик петг, что поменять в настройках слайсера",
+  "must": [
+   "3D|три.?д",
+   "сло[яи]",
+   "PETG|петг",
+   "слайсер|slicer"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ },
+ {
+  "id": "x-ru-notes-voice",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "диктофон режет запись каждые десять минут, склей куски обратно, порядок по имени файла",
+  "must": [
+   "10|десять",
+   "скле|объедин",
+   "имен"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ },
+ {
+  "id": "x-ru-a11y",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "контраст текста на жёлтых кнопках слишком слабый, подбери тёмный оттенок, жёлтый не меняй",
+  "must": [
+   "контраст",
+   "кнопк",
+   "оттен|цвет",
+   "ж[её]лт"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ },
+ {
+  "id": "x-ru-subs",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "сделай субтитры к ролику на русском и английском, тайминги проверь, мат запикай",
+  "must": [
+   "субтитр",
+   "англ",
+   "тайминг",
+   "мат"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ },
+ {
+  "id": "x-ru-sql-dup",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "в таблице клиентов дубли, одна почта у трёх людей, найди такие и покажи, удалять пока не надо",
+  "must": [
+   "дубл",
+   "почт|email",
+   "покажи|найди",
+   "не надо|не удал|не нужно"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ },
+ {
+  "id": "x-ru-keyboard",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "хочу поменять раскладку на маке капслоком, а не глобусом, как это настроить",
+  "must": [
+   "расклад",
+   "Caps ?Lock|капслок",
+   "Mac|мак",
+   "глобус|Globe|🌐"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ },
+ {
+  "id": "x-ru-price-page",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "на странице цен переключатель месяц год, по умолчанию год, и покажи, сколько человек экономит",
+  "must": [
+   "цен|тариф",
+   "месяц",
+   "год",
+   "эконом"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ },
+ {
+  "id": "x-ru-rename-app",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "мы сменили имя приложения с лиса на рысь, поменяй везде, кроме истории версий",
+  "must": [
+   "Лис",
+   "Рысь|Рыси",
+   "истори",
+   "везде|все"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ },
+ {
+  "id": "x-ru-coach",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "будь моим тренером по бегу, хочу десять километров меньше чем за час, сейчас бегаю за час десять",
+  "must": [
+   "тренер",
+   "10|десять",
+   "час"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ },
+ {
+  "id": "x-ru-deploy-night",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "выкати обновление ночью, часа в три, и если что то пойдёт не так, сразу верни старую версию",
+  "must": [
+   "ноч",
+   "3|три",
+   "старую верси|откат|верни"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "written after the rules of the prompt were final"
+ }
+]

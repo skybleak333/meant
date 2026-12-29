@@ -1,0 +1,31 @@
+name: It wrote something I did not mean
+description: The task lost, changed or invented something. These reports make Meant better the fastest.
+labels: [rules]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Replace names, addresses and anything else private before you paste.
+  - type: textarea
+    id: said
+    attributes:
+      label: What you said
+      description: In the panel, the quote button shows the recognized words.
+    validations:
+      required: true
+  - type: textarea
+    id: wrote
+    attributes:
+      label: What Meant wrote
+    validations:
+      required: true
+  - type: textarea
+    id: meant
+    attributes:
+      label: What you meant
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Format and model
+      placeholder: Claude Code, Haiku 5.5

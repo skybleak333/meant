@@ -1,0 +1,744 @@
+[
+  {
+    "asrComputeSeconds" : 0.572117834,
+    "asrWordErrorRate" : 0.058823529411764705,
+    "attempts" : 1,
+    "audioSeconds" : 7.616,
+    "characters" : 111,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 4.9657638330000005,
+    "id" : "w-ru-dashboard",
+    "keptFacts" : 4,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "На дашборде графики грузятся 10 секунд. Посмотри, может, там лишние запросы.\nДобавь скелетон на время загрузки.",
+    "rewriteSeconds" : 6.649185,
+    "tokensPerSecond" : 25.797595664084106,
+    "totalFacts" : 4,
+    "transcript" : "На дашборде графики грузятся секунд 10. Посмотри, может, там лишние запросы, и добавь скелетон на время загрузки.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 0.245007042,
+    "asrWordErrorRate" : 0.13333333333333333,
+    "attempts" : 1,
+    "audioSeconds" : 6.144,
+    "characters" : 92,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.615896625,
+    "id" : "w-ru-push",
+    "keptFacts" : 4,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Пуш-уведомления приходит 2 раза, но только у тех, кто обновился. Проверь подписку на топике.",
+    "rewriteSeconds" : 1.988111542,
+    "tokensPerSecond" : 25.12349305224578,
+    "totalFacts" : 4,
+    "transcript" : "Пуш-уведомления приходит 2 раза, но только у тех, кто обновился. Проверь подписку на топики.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 0.197279416,
+    "asrWordErrorRate" : 0,
+    "attempts" : 1,
+    "audioSeconds" : 5.408,
+    "characters" : 81,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.3419785,
+    "id" : "w-ru-landing-hero",
+    "keptFacts" : 4,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Сделай хиро-секцию на весь экран с видео на фоне.\nЗаголовок пусть будет покороче.",
+    "rewriteSeconds" : 1.392689584,
+    "tokensPerSecond" : 28.89171385646597,
+    "totalFacts" : 4,
+    "transcript" : "Сделай хиро-секцию на весь экран с видео на фоне, а заголовок пусть будет покороче.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 0.218708417,
+    "asrWordErrorRate" : 0.16666666666666666,
+    "attempts" : 1,
+    "audioSeconds" : 6.432,
+    "characters" : 97,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.464730708,
+    "id" : "w-ru-invoice",
+    "keptFacts" : 4,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "PDF|пдф"
+    ],
+    "mode" : "claudeCode",
+    "output" : "Нужен экспорт инвойсов в Excel с фильтром по дате.\nЧтобы бухгалтер мог скачать всё одним архивом.",
+    "rewriteSeconds" : 2.212707667,
+    "tokensPerSecond" : 17.360578639659778,
+    "totalFacts" : 5,
+    "transcript" : "Нужен экспорт инвойсов в фексель, фильтр по дате, и чтобы бухгалтер мог скачать всё одним архивом.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 0.175842458,
+    "asrWordErrorRate" : 0,
+    "attempts" : 1,
+    "audioSeconds" : 5.408,
+    "characters" : 90,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.453637334,
+    "id" : "w-ru-typescript",
+    "keptFacts" : 3,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Перепиши утилиты на TypeScript со строгим режимом включенным.\nОставь джест тесты как есть.",
+    "rewriteSeconds" : 2.369978,
+    "tokensPerSecond" : 18.951817110753368,
+    "totalFacts" : 3,
+    "transcript" : "Перепиши утилиты на тайпскрипт, строгий режим включи, а джест тесты оставь как есть.",
+    "unclear" : [
+      "джест | джест | аджест"
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 0.132372958,
+    "asrWordErrorRate" : 0.6,
+    "attempts" : 1,
+    "audioSeconds" : 3.904,
+    "characters" : 67,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.368630875,
+    "id" : "w-ru-staging",
+    "keptFacts" : 2,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "прод|prod"
+    ],
+    "mode" : "claudeCode",
+    "output" : "Задеплый на стейджинг и пришли мне ссылку.\nОграничения: не на прот.",
+    "rewriteSeconds" : 1.549261958,
+    "tokensPerSecond" : 22.215310792197982,
+    "totalFacts" : 3,
+    "transcript" : "И пришли мне ссылку.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 0.147110125,
+    "asrWordErrorRate" : 0.16666666666666666,
+    "attempts" : 1,
+    "audioSeconds" : 5.408,
+    "characters" : 84,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.398792959,
+    "id" : "w-ru-cards",
+    "keptFacts" : 4,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Карточки в каталоге разной высоты. Выровняй их овер.\nСделай ховер помягче, без тени.",
+    "rewriteSeconds" : 1.9330177499999999,
+    "tokensPerSecond" : 25.111647707372647,
+    "totalFacts" : 4,
+    "transcript" : "Карточки в каталоге разной высоты, выровняй их овер, сделай помягче, без тени.",
+    "unclear" : [
+      "овер | овер | ховер",
+      "ховер | ховер | овер"
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 0.224319084,
+    "asrWordErrorRate" : 0.07142857142857142,
+    "attempts" : 1,
+    "audioSeconds" : 6.368,
+    "characters" : 103,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.464962292,
+    "id" : "w-ru-kotlin",
+    "keptFacts" : 3,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "корутин|coroutine"
+    ],
+    "mode" : "claudeCode",
+    "output" : "Почему котлинг-рутина не отменяется, когда закрываю экран. Объясни это простыми словами.\nПокажи пример.",
+    "rewriteSeconds" : 1.843832334,
+    "tokensPerSecond" : 28.720713157400557,
+    "totalFacts" : 4,
+    "transcript" : "Почему Котлин рутина не отменяется? Когда закрываю экран? Объясни простыми словами и покажи пример.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 0.240528584,
+    "asrWordErrorRate" : 0.15384615384615385,
+    "attempts" : 1,
+    "audioSeconds" : 7.264,
+    "characters" : 93,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.419731375,
+    "id" : "w-ru-newsletter",
+    "keptFacts" : 4,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Напиши рассылку про Чёрную пятницу со скидкой 40% до воскресенья.\nБез восклицательных знаков.",
+    "rewriteSeconds" : 1.9189672500000001,
+    "tokensPerSecond" : 23.499648176695867,
+    "totalFacts" : 4,
+    "transcript" : "Напиши рассылку про Чёрную пятницу: скидка 40% до воскресенья без восклицательных знаков.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 0.180037375,
+    "asrWordErrorRate" : 0.15384615384615385,
+    "attempts" : 2,
+    "audioSeconds" : 5.632,
+    "characters" : 85,
+    "checkerInvented" : [
+      "vippack"
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.657655584,
+    "id" : "w-ru-webpack",
+    "keptFacts" : 2,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "Webpack|вебпак",
+      "Vite|вайт"
+    ],
+    "mode" : "claudeCode",
+    "output" : "Сборка vippack занимает 5 минут. Попробуй перейти на white, но старые алиасы сохрани.",
+    "rewriteSeconds" : 3.103456084,
+    "tokensPerSecond" : 26.376455320922336,
+    "totalFacts" : 4,
+    "transcript" : "Сборка витпаком занимает 5 минут. Попробуй перейти на вайт, но старые алиасы сохрани.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 0.182777708,
+    "asrWordErrorRate" : 0.08333333333333333,
+    "attempts" : 1,
+    "audioSeconds" : 5.152,
+    "characters" : 83,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.519394875,
+    "id" : "w-ru-graphql",
+    "keptFacts" : 5,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "В схеме Графкуэль поле прайс должно быть обязательным. Добавь пагинацию с курсором.",
+    "rewriteSeconds" : 1.669733125,
+    "tokensPerSecond" : 26.62038269462162,
+    "totalFacts" : 5,
+    "transcript" : "В графку схеме поле прайс должно быть обязательным, и добавь пагинацию курсором.",
+    "unclear" : [
+      "пагинацию | пагинацию | генацию"
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 0.209959166,
+    "asrWordErrorRate" : 0.07692307692307693,
+    "attempts" : 1,
+    "audioSeconds" : 5.28,
+    "characters" : 83,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.414009541,
+    "id" : "w-ru-ios-widget",
+    "keptFacts" : 6,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Сделай виджет для iOS: маленький и средний, показывай только погоду и время заката.",
+    "rewriteSeconds" : 1.101513208,
+    "tokensPerSecond" : 35.75253880267727,
+    "totalFacts" : 6,
+    "transcript" : "Сделай виджет для айос: маленький и средний, показывай только погоду и время заката.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 0.209353125,
+    "asrWordErrorRate" : 0.07692307692307693,
+    "attempts" : 1,
+    "audioSeconds" : 5.376,
+    "characters" : 83,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.419270542,
+    "id" : "w-ru-legal",
+    "keptFacts" : 3,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Добавь страницу с офертой и куки-баннер.\nТекст юридический не придумывай: я пришлю.",
+    "rewriteSeconds" : 1.748953792,
+    "tokensPerSecond" : 25.179941201022153,
+    "totalFacts" : 3,
+    "transcript" : "Добавь страницу с офертой куки-баннер, текст юридический не придумывай, я пришлю.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 0.155926084,
+    "asrWordErrorRate" : 0,
+    "attempts" : 1,
+    "audioSeconds" : 4.928,
+    "characters" : 76,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.341359542,
+    "id" : "w-ru-n8n",
+    "keptFacts" : 4,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Настрой вебхук из Страйпа, чтобы после оплаты клиент попадал в Гугл-таблицу.",
+    "rewriteSeconds" : 1.6774956250000002,
+    "tokensPerSecond" : 21.16690101449933,
+    "totalFacts" : 4,
+    "transcript" : "Настрой вебхук из Страйпа, чтобы после оплаты клиент попадал в Гугл-таблицу.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 0.161962625,
+    "asrWordErrorRate" : 0.23076923076923078,
+    "attempts" : 1,
+    "audioSeconds" : 5.344,
+    "characters" : 106,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.477413667,
+    "id" : "w-ru-sidebar",
+    "keptFacts" : 3,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "сайдбар|sidebar|боков"
+    ],
+    "mode" : "claudeCode",
+    "output" : "Сайтбар на мобилке перекрывает контент. Сделай бургер меню на мобилке.\nОграничения: На десктопе не трогай.",
+    "rewriteSeconds" : 1.488216834,
+    "tokensPerSecond" : 41.564234483108194,
+    "totalFacts" : 4,
+    "transcript" : "Сайт бар на мобилке перекрывает контент: сделай бургер меню, а на дисктопе не трогай.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 0.131310709,
+    "asrWordErrorRate" : 0,
+    "attempts" : 2,
+    "audioSeconds" : 4.896,
+    "characters" : 79,
+    "checkerInvented" : [
+      "macOS"
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.348521417,
+    "id" : "w-ru-python",
+    "keptFacts" : 4,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Скрипт на Python падает с ошибкой кодировки на Windows.\nНа macOS всё нормально.",
+    "rewriteSeconds" : 2.519845958,
+    "tokensPerSecond" : 28.736394422486892,
+    "totalFacts" : 4,
+    "transcript" : "Скрипт на питоне падает с ошибкой кодировки на виндоус, на маке всё нормально.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 0.148809417,
+    "asrWordErrorRate" : 0,
+    "attempts" : 1,
+    "audioSeconds" : 6.048,
+    "characters" : 104,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.511440792,
+    "id" : "w-ru-vacancy",
+    "keptFacts" : 4,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Напиши вакансию для фронтендера.\nReact обязательно, Vue будет плюсом.\nОграничения: Зарплату не указывай.",
+    "rewriteSeconds" : 2.381115958,
+    "tokensPerSecond" : 19.977247534834653,
+    "totalFacts" : 4,
+    "transcript" : "Напиши вакансию фронтендера, реакт обязательно, вью будет плюсом, зарплату не указывай.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 0.132914125,
+    "asrWordErrorRate" : 0.08333333333333333,
+    "attempts" : 1,
+    "audioSeconds" : 4.928,
+    "characters" : 71,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.447597458,
+    "id" : "w-ru-claude-plan",
+    "keptFacts" : 3,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Пока ничего не готово. Сначала составь план.\nСкажи, что тебе непонятно.",
+    "rewriteSeconds" : 1.4086805,
+    "tokensPerSecond" : 30.76404086737622,
+    "totalFacts" : 3,
+    "transcript" : "Пока ничего не коть, сначала составь план и скажи, что тебе непонятно.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 0.1811275,
+    "asrWordErrorRate" : 0.08333333333333333,
+    "attempts" : 1,
+    "audioSeconds" : 7.616,
+    "characters" : 127,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.523916167,
+    "id" : "w-ru-design",
+    "keptFacts" : 5,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Дизайн слишком скучный. Сделай дизайн дерзким с крупной типографикой и одним акцентным цветом.\nОграничения: никаких градиентов.",
+    "rewriteSeconds" : 2.608781542,
+    "tokensPerSecond" : 19.401210732555768,
+    "totalFacts" : 5,
+    "transcript" : "Дизайн слишком скучный. Хочу дерзко, крупная типографика, один акцентный цвет, никаких инградиентов.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 0.181355958,
+    "asrWordErrorRate" : 0.08333333333333333,
+    "attempts" : 1,
+    "audioSeconds" : 5.152,
+    "characters" : 82,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.350404458,
+    "id" : "w-ru-bug-cart",
+    "keptFacts" : 5,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Если добавить в корзину последний товар и обновить страницу, счётчик показывает 0.",
+    "rewriteSeconds" : 0.948775,
+    "tokensPerSecond" : 32.428410017989236,
+    "totalFacts" : 5,
+    "transcript" : "Если добавить в корзину последний товар и обновить страницу, счётчик показывает 0.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  }
+]

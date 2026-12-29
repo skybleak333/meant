@@ -1,0 +1,55 @@
+name: Build
+
+# Every push is built and tested. A tag such as v1.0.0 also publishes the app as a release.
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: macos-26
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      # Tests that need the speech models are skipped: the models are not in the repository.
+      - run: swift test
+        working-directory: Packages/MeantKit
+
+  app:
+    runs-on: macos-26
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - run: scripts/build-app.sh Release
+      - run: |
+          codesign --verify --deep --strict dist/Meant.app
+          ditto -c -k --keepParent dist/Meant.app Meant.zip
+      - uses: actions/upload-artifact@v7
+        with:
+          name: Meant
+          path: Meant.zip
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [test, app]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: Meant
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=${GITHUB_REF_NAME#v}
+          awk -v title="## $version" '$0 == title {on = 1; next} /^## / {on = 0} on' CHANGELOG.md > notes.md
+          printf '\nSHA-256 of `Meant.zip`: `%s`\n' "$(sha256sum Meant.zip | cut -d' ' -f1)" >> notes.md
+          gh release create "$GITHUB_REF_NAME" Meant.zip --title "Meant $version" --notes-file notes.md

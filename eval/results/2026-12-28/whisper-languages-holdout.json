@@ -1,0 +1,1522 @@
+[
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.32438675,
+    "asrWordErrorRate" : 0.125,
+    "attempts" : 1,
+    "audioSeconds" : 15.072,
+    "characters" : 207,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "uk",
+    "firstTokenSeconds" : 5.470685209,
+    "id" : "uk-06",
+    "keptFacts" : 5,
+    "lang" : "uk",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "docker"
+    ],
+    "mode" : "gemini",
+    "output" : "# Обмеження та формат\n- Не більше ніж 8 речень.\n- Тільки по-простому, як для людини, яка взагалі не програміст.\n- Дай приклад з життя.\n\n# Завдання\nПоясни мені, чим відрізняється докер від віртуальної машини.",
+    "rewriteSeconds" : 17.449469292,
+    "tokensPerSecond" : 5.798990353757742,
+    "totalFacts" : 6,
+    "transcript" : "Поясни мені, е-е, чим відрізняється доукер від віртуальної машини, тільки по-простому, як для людини, яка взагалі не програміст. Приклад якийсь з життя. І не більше ніж 10 речень, ні, давай 8.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 3.848667291,
+    "asrWordErrorRate" : 0.12903225806451613,
+    "attempts" : 1,
+    "audioSeconds" : 14.272,
+    "characters" : 194,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "uk",
+    "firstTokenSeconds" : 3.174840708,
+    "id" : "uk-07",
+    "keptFacts" : 5,
+    "lang" : "uk",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "v1"
+    ],
+    "mode" : "claudeGoal",
+    "output" : "/goal Усі ендпоінти в піповертали мають повертати помилки в форматі JSON з полями Code і Message. Обмеження: Старі версії EPI, ввод, не чіпати взагалі. Також сказано: Там зараз, ну, хто як хоче.",
+    "rewriteSeconds" : 22.760191291,
+    "tokensPerSecond" : 2.66769188117731,
+    "totalFacts" : 6,
+    "transcript" : "Хочу, щоб усі ендпоінти в піповертали помилки в одному форматі. Там зараз, ну, хто як хоче. Формат JSON з полями Code і Message. Старі версії EPI, ввод, не чіпати взагалі.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.835312,
+    "asrWordErrorRate" : 0.16129032258064516,
+    "attempts" : 1,
+    "audioSeconds" : 15.808,
+    "characters" : 216,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "uk",
+    "firstTokenSeconds" : 2.3835605,
+    "id" : "uk-08",
+    "keptFacts" : 10,
+    "lang" : "uk",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Напиши пост в інстаграм про нашу пекарню.\n\nКонтекст:\n- Ми відкриваємося 15 січня о 8 ранку.\n\nОбмеження:\n- Не використовуй хештегів.\n- Не пиши пафосу.\n\nВигляд відповіді:\n- Перші 50 людей отримають круасан безкоштовно.",
+    "rewriteSeconds" : 23.792540208,
+    "tokensPerSecond" : 3.707702564345653,
+    "totalFacts" : 10,
+    "transcript" : "Напиши пост в інстаграм про нашу пекарню. Ми відкриваємося 15 січня, о 8 ранку. Перші 50 людей отримають круасан безкоштовно, без хештегів, і щоб не було, знаєш, отого пафосу.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.41058375,
+    "asrWordErrorRate" : 0.07142857142857142,
+    "attempts" : 1,
+    "audioSeconds" : 14.24,
+    "characters" : 288,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "uk",
+    "firstTokenSeconds" : 2.479516791,
+    "id" : "uk-09",
+    "keptFacts" : 7,
+    "lang" : "uk",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Зробіть аватарки стиснутими до 200 кБ.\n\nКонтекст:\n- Сторінка профілю завантажується приблизно 7 секунд.\n- Проблема, мабуть, у великих аватарках.\n\nВигляд відповіді:\n- Кеш не обов'язково.\n\nТакож сказано:\n- Можна зробити, щоб вони стискалися до 200 кБ, і може ще кеш, але кеш не обов'язково.",
+    "rewriteSeconds" : 35.156037125,
+    "tokensPerSecond" : 2.0855117474729887,
+    "totalFacts" : 7,
+    "transcript" : "Сторінка профілю вантажиться, ну, секунд сім. Мабуть через аватарки, вони великі. Можна зробити, щоб вони стискалися до 200 кБ, і може ще кеш, але кеш не обов'язково.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.270993208,
+    "asrWordErrorRate" : 0.1111111111111111,
+    "attempts" : 1,
+    "audioSeconds" : 14.272,
+    "characters" : 248,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "uk",
+    "firstTokenSeconds" : 0.908874042,
+    "id" : "uk-10",
+    "keptFacts" : 7,
+    "lang" : "uk",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "notion"
+    ],
+    "mode" : "chatGPT",
+    "output" : "Порівняй Noosen і Obsidian для ведення нотаток.\n\n**Контекст**\n- Я працюю сам, без команди.\n- Важливо, щоб програми працювали офлайн.\n\n**Вигляд відповіді**\n- Зроби порівняння у вигляді таблиці.\n\n**Обмеження**\n- Ціна має бути до 10 доларів на місяць.",
+    "rewriteSeconds" : 18.162049958,
+    "tokensPerSecond" : 4.595641702830682,
+    "totalFacts" : 8,
+    "transcript" : "Порівняй, будь ласка, Noosen і Obsidian для ведення нотаток. Я працюю сам, без команди, важливо, щоб працювали офлайн. Ціна теж, до 10 доларів на місяць. Зроби табличкою.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.010264208,
+    "asrWordErrorRate" : 0.029411764705882353,
+    "attempts" : 1,
+    "audioSeconds" : 14.688,
+    "characters" : 331,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "de",
+    "firstTokenSeconds" : 2.45301525,
+    "id" : "de-06",
+    "keptFacts" : 9,
+    "lang" : "de",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "gemini",
+    "output" : "# Einschränkungen und Format\n- Keine Rechtsberatung.\n- Gib nur einen Überblick und erstelle eine Tabelle.\n\n# Kontext\n- Die Erklärung soll sich auf jemanden konzentrieren, der alleine gründet.\n- Erkläre Stammkapital, Haftung und die ungefähren Kosten im Jahr.\n\n# Aufgabe\nErkläre mir den Unterschied zwischen einer GmbH und einer UG.",
+    "rewriteSeconds" : 27.076029209,
+    "tokensPerSecond" : 3.097412144757393,
+    "totalFacts" : 9,
+    "transcript" : "Erklär mir mal den Unterschied zwischen einer GmbH und einer UG, im, für jemanden, der alleine gründet, Stammkapital, Haftung und was das ungefähr im Jahr kostet, keine Rechtsberatung, nur Überblick, und gern als Tabelle.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.146177083,
+    "asrWordErrorRate" : 0.05555555555555555,
+    "attempts" : 1,
+    "audioSeconds" : 13.984,
+    "characters" : 327,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "de",
+    "firstTokenSeconds" : 2.3700050839999998,
+    "id" : "de-07",
+    "keptFacts" : 9,
+    "lang" : "de",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeGoal",
+    "output" : "/goal Die Suche im Shop soll unter 300 Millisekunden antworten. Die Suche im Shop antwortet im Moment in etwa 2 Sekunden. Prüfe, ob ein Index oder Caching helfen kann. Einschränkungen: Das Datenbankschema der Tabelle Users darf sich nicht ändern. Außerdem gesagt: Vielleicht hilft ein Index, vielleicht Kaching, weiß ich nicht.",
+    "rewriteSeconds" : 24.636396334,
+    "tokensPerSecond" : 2.9751401347350805,
+    "totalFacts" : 9,
+    "transcript" : "Die Suche im Shop soll unter 300 Millisekunden antworten, im Moment sind es so zwei Sekunden. Vielleicht hilft ein Index, vielleicht Kaching, weiß ich nicht. Nur das Datenbankschema von der Tabelle Users darf sich nicht ändern.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.821425125,
+    "asrWordErrorRate" : 0.03125,
+    "attempts" : 1,
+    "audioSeconds" : 13.568,
+    "characters" : 242,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "de",
+    "firstTokenSeconds" : 0.828258458,
+    "id" : "de-08",
+    "keptFacts" : 10,
+    "lang" : "de",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Schreib eine Einladung zum Geburtstag meiner Tochter.\n\nKontext:\n- Sie wird 6.\n- Das ist Samstag, der 14.\n- Die Zeit ist von 3 bis 6 Uhr nachmittags.\n- Das Motto ist Dinosaurier.\n\nEinschränkungen:\n- Eltern sollen bis Donnerstag Bescheid geben.",
+    "rewriteSeconds" : 10.352054208,
+    "tokensPerSecond" : 7.1778317311462905,
+    "totalFacts" : 10,
+    "transcript" : "Schreib eine Einladung zum Geburtstag von meiner Tochter, sie wird sechs, Samstag, der 14., von drei bis sechs Uhr nachmittags. Motto ist Dinosaurier, ach so, und Eltern sollen bis Donnerstag Bescheid geben.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.948905916,
+    "asrWordErrorRate" : 0.12121212121212122,
+    "attempts" : 1,
+    "audioSeconds" : 12.352,
+    "characters" : 221,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "de",
+    "firstTokenSeconds" : 0.778890375,
+    "id" : "de-09",
+    "keptFacts" : 5,
+    "lang" : "de",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "build"
+    ],
+    "mode" : "claudeCode",
+    "output" : "Der Bild auf GitHub Actions bricht ständig ab, nicht immer, vielleicht jedes fünfte Mal. Lokal geht alles. Finde die Ursache, warum der Bild auf GitHub Actions abbricht.\nMehr sagen.\nEinschränkungen: Nichts ändern erstmal.",
+    "rewriteSeconds" : 8.389195916,
+    "tokensPerSecond" : 7.822627360660114,
+    "totalFacts" : 6,
+    "transcript" : "Kannst du mal gucken warum der Bild auf GitHub Actions ständig abbricht, also nicht immer, vielleicht jedes fünfte Mal, lokal geht alles, nichts ändern erstmal, nur die Ursache finden und mehr sagen.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 3.7255595,
+    "asrWordErrorRate" : 0.034482758620689655,
+    "attempts" : 1,
+    "audioSeconds" : 13.568,
+    "characters" : 224,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "de",
+    "firstTokenSeconds" : 1.135626125,
+    "id" : "de-10",
+    "keptFacts" : 7,
+    "lang" : "de",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "Sage mir, was spricht dafür und was dagegen.\n\n**Kontext**\n- Ich überlege, ob ich von Windows auf Mac wechsle.\n- Der Hauptgrund sind Fotos und Lightroom.\n\n**Ausgabe**\n- Kurz bitte.\n\n**Einschränkungen**\n- Budget von 1500 Euro.",
+    "rewriteSeconds" : 4.043988125,
+    "tokensPerSecond" : 20.270541835078173,
+    "totalFacts" : 7,
+    "transcript" : "Ich überlege ob ich von Windows auf Mac wechsle, hauptsächlich für Videoschnitt, äh, nein, eher für Fotos eigentlich, Lightroom. Budget 1500 Euro. Was spricht dafür, was dagegen? Kurz bitte.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 3.409395667,
+    "asrWordErrorRate" : 0.037037037037037035,
+    "attempts" : 1,
+    "audioSeconds" : 8.896,
+    "characters" : 168,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "es",
+    "firstTokenSeconds" : 0.782788417,
+    "id" : "es-06",
+    "keptFacts" : 6,
+    "lang" : "es",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "gemini",
+    "output" : "# Restricciones y formato\n- Sin fórmulas.\n- Usa un ejemplo del precio del pan.\n- Corto, máximo 5 frases.\n\n# Tarea\nExplícame qué es la inflación como si tuviera 12 años.",
+    "rewriteSeconds" : 2.851191375,
+    "tokensPerSecond" : 23.7215329249935,
+    "totalFacts" : 6,
+    "transcript" : "Explícame qué es la inflación como si tuviera 12 años, con un ejemplo de, no sé, del precio del pan. Corto, cinco frases como mucho, sin fórmulas.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 3.857037334,
+    "asrWordErrorRate" : 0.1388888888888889,
+    "attempts" : 1,
+    "audioSeconds" : 10.112,
+    "characters" : 216,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "es",
+    "firstTokenSeconds" : 0.8160355,
+    "id" : "es-07",
+    "keptFacts" : 6,
+    "lang" : "es",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "locales"
+    ],
+    "mode" : "claudeGoal",
+    "output" : "/goal Traduce toda la interfaz al portugués. Los textos están en el archivo barras.json. El resultado debe quedar en un archivo pt.json con las mismas claves. Restricciones: no traduzcas los nombres de los productos.",
+    "rewriteSeconds" : 5.413745166,
+    "tokensPerSecond" : 11.667329649832617,
+    "totalFacts" : 7,
+    "transcript" : "Hay que traducir toda la interfaz al portugués. Los textos están en locales barras.json. Que quede en un archivo ptjson con las mismas claves. Los nombres de los productos no se traducen.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 4.013038916,
+    "asrWordErrorRate" : 0.06060606060606061,
+    "attempts" : 1,
+    "audioSeconds" : 11.968,
+    "characters" : 237,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "es",
+    "firstTokenSeconds" : 0.802888583,
+    "id" : "es-08",
+    "keptFacts" : 6,
+    "lang" : "es",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "encargado"
+    ],
+    "mode" : "universal",
+    "output" : "Ayúdame a preparar una entrevista de trabajo para el cargo de cargado de sala.\n\nContexto:\n- Tengo 5 años de experiencia.\n\nRequisitos:\n- Dame 10 preguntas típicas.\n\nFormato de respuesta:\n- Sin respuestas: que las respuestas las pienso yo.",
+    "rewriteSeconds" : 4.297540708,
+    "tokensPerSecond" : 15.972511018128511,
+    "totalFacts" : 7,
+    "transcript" : "Ayúdame a preparar una entrevista de trabajo, es para camarero, bueno, no, para el cargado de sala. Tengo cinco años de experiencia. Dame diez preguntas típicas, sin respuestas, que las respuestas las pienso yo.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 4.783921833,
+    "asrWordErrorRate" : 0.07692307692307693,
+    "attempts" : 1,
+    "audioSeconds" : 8.384,
+    "characters" : 186,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "es",
+    "firstTokenSeconds" : 0.753411125,
+    "id" : "es-09",
+    "keptFacts" : 5,
+    "lang" : "es",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "push"
+    ],
+    "mode" : "claudeCode",
+    "output" : "Las notificaciones de Pug no llegan en Android desde la versión 2.4.1. En iOS las notificaciones de Pug funcionan. Dime qué puede ser el problema.\nRestricciones: no cambies nada todavía.",
+    "rewriteSeconds" : 3.466177833,
+    "tokensPerSecond" : 19.957712243679904,
+    "totalFacts" : 6,
+    "transcript" : "Las notificaciones Pug no llegan en Android desde la versión 2.4.1, en iOS si funcionan. Primero dime qué puede ser, no cambies nada todavía.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.517811542,
+    "asrWordErrorRate" : 0.10526315789473684,
+    "attempts" : 1,
+    "audioSeconds" : 11.168,
+    "characters" : 234,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "es",
+    "firstTokenSeconds" : 0.673453375,
+    "id" : "es-10",
+    "keptFacts" : 8,
+    "lang" : "es",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "Compara alquilar y comprar piso en Sevilla.\n\n**Contexto**\n- Somos 2 personas.\n- Ganamos como 3.000 al mes entre los 2.\n- Tenemos ahorrados quizás 20.000.\n- No sé si nos quedaremos más de 5 años.\n\n**Requisitos**\n- Dame pros y contras.",
+    "rewriteSeconds" : 4.997396208,
+    "tokensPerSecond" : 18.709380181621306,
+    "totalFacts" : 8,
+    "transcript" : "Quiero comparar alquilar y comprar piso en Sevilla. Somos dos, ganamos como 3.000 al mes entre los dos, y tenemos ahorrados quizás 20.000. No sé si nos quedaremos más de cinco años. Dame pros y contras.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 3.6187437080000002,
+    "asrWordErrorRate" : 0.10416666666666667,
+    "attempts" : 1,
+    "audioSeconds" : 13.216,
+    "characters" : 296,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "fr",
+    "firstTokenSeconds" : 0.805983541,
+    "id" : "fr-06",
+    "keptFacts" : 7,
+    "lang" : "fr",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "gemini",
+    "output" : "# Contexte\n- Je veux savoir si l'installation de panneaux solaires sur une maison à Lille vaut le coup.\n- L'orientation de la maison est plutôt sud-ouest.\n- La consommation annuelle est d'environ 5000 kWh.\n\n# Tâche\nDonne-moi les coûts et le temps nécessaire pour que l'installation soit rentable.",
+    "rewriteSeconds" : 5.261652291,
+    "tokensPerSecond" : 16.960635946959794,
+    "totalFacts" : 7,
+    "transcript" : "Dis-moi si ça vaut le coup d'installer des panneaux solaires sur une maison à Lille, toi orienté sud, euh, non, sud-ouest plutôt. On consomme à peu près 5000 kWh par an. Donne les coups et au bout de combien de temps c'est rentable ?",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 3.07929175,
+    "asrWordErrorRate" : 0.03225806451612903,
+    "attempts" : 1,
+    "audioSeconds" : 9.76,
+    "characters" : 183,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "fr",
+    "firstTokenSeconds" : 0.478004375,
+    "id" : "fr-07",
+    "keptFacts" : 5,
+    "lang" : "fr",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "tests/api"
+    ],
+    "mode" : "claudeGoal",
+    "output" : "/goal Tous les tests dans le dossier test API doivent passer. Il y en a, je crois, 12 qui échouent. Faut corriger le code. Contraintes: Interdit de supprimer ou de désactiver un test.",
+    "rewriteSeconds" : 2.468501916,
+    "tokensPerSecond" : 29.140955312089403,
+    "totalFacts" : 6,
+    "transcript" : "Tous les tests dans le dossier test API doivent passer. Il y en a, je crois, douze qui échouent. Interdit de supprimer ou de désactiver un test, faut corriger le code.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.940702791,
+    "asrWordErrorRate" : 0.05714285714285714,
+    "attempts" : 1,
+    "audioSeconds" : 10.08,
+    "characters" : 274,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "fr",
+    "firstTokenSeconds" : 0.612747458,
+    "id" : "fr-08",
+    "keptFacts" : 8,
+    "lang" : "fr",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Écris un petit discours pour le départ à la retraite de ma collègue Sylvie.\n\nContexte:\n- Sylvie a 32 ans dans l'entreprise.\n\nContraintes:\n- Ne parle pas de son âge.\n\nFormat de réponse:\n- Le discours doit être drôle mais pas moqueur.\n- La durée doit être d'environ 2 minutes.",
+    "rewriteSeconds" : 3.662455333,
+    "tokensPerSecond" : 24.570677220990003,
+    "totalFacts" : 8,
+    "transcript" : "Écris un petit discours pour le départ à la retraite de ma collègue Sylvie, 32 ans dans l'entreprise. Drôle mais pas moqueur. Deux minutes à peu près. Et parle pas de son âge.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.636951208,
+    "asrWordErrorRate" : 0.0967741935483871,
+    "attempts" : 1,
+    "audioSeconds" : 10.816,
+    "characters" : 182,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "fr",
+    "firstTokenSeconds" : 0.512619833,
+    "id" : "fr-09",
+    "keptFacts" : 5,
+    "lang" : "fr",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "logs/crash\\.txt"
+    ],
+    "mode" : "claudeCode",
+    "output" : "L'application plante au démarrage sur les vieux iPhone, genre iOS 16. Regarde les lots dans l'eau Crash TXT.\nJe veux juste l'explication.\nContraintes: ne corrige rien pour l'instant.",
+    "rewriteSeconds" : 2.790824458,
+    "tokensPerSecond" : 24.42376565618887,
+    "totalFacts" : 6,
+    "transcript" : "Pourquoi l'application plante au démarrage sur les vieux iPhone, genre iOS 16 ? Regarde les lots dans l'eau Crash TXT. Ne corrige rien pour l'instant, je veux juste l'explication.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.659248,
+    "asrWordErrorRate" : 0.05263157894736842,
+    "attempts" : 1,
+    "audioSeconds" : 12.064,
+    "characters" : 251,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "fr",
+    "firstTokenSeconds" : 0.584439875,
+    "id" : "fr-10",
+    "keptFacts" : 8,
+    "lang" : "fr",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "Dis-moi lequel choisir.\n\n**Contexte**\n- J'hésite entre Python et JavaScript.\n\n**Format de réponse**\n- Un plan sur 3 mois, sans jargon.\n\n**Contraintes**\n- Une demi-heure par jour.\n\n**Également mentionné**\n- Je veux faire des petits sites pour des amis.",
+    "rewriteSeconds" : 2.685885583,
+    "tokensPerSecond" : 21.303884908666856,
+    "totalFacts" : 8,
+    "transcript" : "J'hésite entreprendre Python et JavaScript. J'ai une heure par jour, non, une demi-heure plutôt. Je veux faire des petits sites pour des amis. Dis-moi lequel, et un plan sur trois mois, sans jargon.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.896590125,
+    "asrWordErrorRate" : 0.09375,
+    "attempts" : 1,
+    "audioSeconds" : 13.984,
+    "characters" : 221,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "pl",
+    "firstTokenSeconds" : 0.850627291,
+    "id" : "pl-06",
+    "keptFacts" : 8,
+    "lang" : "pl",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "gemini",
+    "output" : "# Ograniczenia i format\n- Prosto, bez prawniczego języka.\n\n# Kontekst\n- Kupuję pierwszy samochód, używany z 2015 roku.\n\n# Zadanie\nWyjaśnij mi różnicę między ubezpieczeniem OC a AC.\n- Powiedz, czy AC mi się w ogóle opłaca.",
+    "rewriteSeconds" : 4.867133916,
+    "tokensPerSecond" : 17.02540616234576,
+    "totalFacts" : 8,
+    "transcript" : "Wytłumacz mi, czym się różni ubezpieczenie OC od AC, bo kupuję pierwszy samochód, używany, z 2015 roku, prosto, bez prawniczego języka, i powiedz, czy AC mi się w ogóle opłaca.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 3.200982542,
+    "asrWordErrorRate" : 0,
+    "attempts" : 1,
+    "audioSeconds" : 12.832,
+    "characters" : 205,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "pl",
+    "firstTokenSeconds" : 0.49382475,
+    "id" : "pl-07",
+    "keptFacts" : 6,
+    "lang" : "pl",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeGoal",
+    "output" : "/goal Zmiany mają się zsynchronizować po powrocie sieci. Aplikacja ma działać bez internetu, przynajmniej lista zadań. W przypadku konfliktu wygrywa nowsza zmiana. Ograniczenia: Ekran logowania nie ruszać.",
+    "rewriteSeconds" : 4.119170625,
+    "tokensPerSecond" : 17.803107643708632,
+    "totalFacts" : 6,
+    "transcript" : "Aplikacja ma działać bez internetu, przynajmniej lista zadań. Zmiany mają się zsynchronizować? Jak wróci sieć? Jak jest konflikt? Wygrywa nowsza zmiana. Ekranu logowania nie ruszać.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.6418950839999997,
+    "asrWordErrorRate" : 0.16666666666666666,
+    "attempts" : 1,
+    "audioSeconds" : 13.216,
+    "characters" : 178,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "pl",
+    "firstTokenSeconds" : 0.526230708,
+    "id" : "pl-08",
+    "keptFacts" : 8,
+    "lang" : "pl",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Ułóż ogłoszenie o sprzedaży roweru górskiego.\n\nKontekst:\n- Rama w rozmiarze L, kupiona 2 lata temu, jeździłem z 10 razy.\n- Cena 1100 zł.\n\nOgraniczenia:\n- Odbiór tylko w Krakowie.",
+    "rewriteSeconds" : 3.558600583,
+    "tokensPerSecond" : 21.321961620469082,
+    "totalFacts" : 8,
+    "transcript" : "Ułóż ogłoszenie o sprzedaży roweru, górski, rama w rozmiarze L, kupiony dwa lata temu, jeździłem może z dziesięć razy. Cena 1200, nie, 1100 zł. Odbiór tylko w Krakowie.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.641656084,
+    "asrWordErrorRate" : 0.034482758620689655,
+    "attempts" : 1,
+    "audioSeconds" : 12.64,
+    "characters" : 215,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "pl",
+    "firstTokenSeconds" : 0.478595,
+    "id" : "pl-09",
+    "keptFacts" : 7,
+    "lang" : "pl",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Zapytania do bazy trwają 14 sekund na stronie raportów w produkcji. Sprawdź, dlaczego zapytania do bazy trwają tak długo.\nUżywamy Postgresa i Prismy.\nOgraniczenia: Na razie tylko diagnoza, nic nie zmieniaj w kodzie.",
+    "rewriteSeconds" : 3.142488583,
+    "tokensPerSecond" : 27.342357070676574,
+    "totalFacts" : 7,
+    "transcript" : "Sprawdź, dlaczego zapytania do bazy trwają tak długo na stronie raportów. Na produkcji czasem 14 sekund. Używamy Postgresa i Prismy. Na razie tylko diagnoza, nic nie zmieniaj w kodzie.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.98927875,
+    "asrWordErrorRate" : 0.13333333333333333,
+    "attempts" : 1,
+    "audioSeconds" : 12.096,
+    "characters" : 165,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "pl",
+    "firstTokenSeconds" : 0.516984708,
+    "id" : "pl-10",
+    "keptFacts" : 7,
+    "lang" : "pl",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "Chcę zacząć biegać, nigdy nie biegałem, mam 38 lat i trochę nadwagi. Cel to 5 kilometrów bez przerwy, do maja, 3 treningi w tygodniu. Nie chcę diety, tylko bieganie.",
+    "rewriteSeconds" : 2.62723525,
+    "tokensPerSecond" : 30.26516609090791,
+    "totalFacts" : 7,
+    "transcript" : "Chcę zacząć biegać, nigdy nie biegałem, mam 38 lat i trochę nadwagi. Cel to 5 kilometrów bez przerwy, do maja, 3 treningi w tygodniu. Nie chcę diety, tylko bieganie.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.798061958,
+    "asrWordErrorRate" : 0.08333333333333333,
+    "attempts" : 1,
+    "audioSeconds" : 11.84,
+    "characters" : 185,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "tr",
+    "firstTokenSeconds" : 0.615034708,
+    "id" : "tr-06",
+    "keptFacts" : 6,
+    "lang" : "tr",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "gemini",
+    "output" : "# Kısıtlar ve biçim\n- En fazla 10 cümle.\n- Grafik isteme.\n- Ekonomi bilmeyen birini anlatır gibi.\n- Günlük hayattan bir örnek ver.\n\n# Görev\nEnflasyon ile faiz arasındaki ilişkiyi anlat.",
+    "rewriteSeconds" : 3.492359291,
+    "tokensPerSecond" : 20.64699999090132,
+    "totalFacts" : 6,
+    "transcript" : "Bana enflasyon ile faiz arasındaki ilişkiyi anlat, ekonomi bilmeyen birini anlatır gibi. Günlük hayattan bir örnek ver. En fazla 10 cümle. Grafik falan istemiyorum.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.976366875,
+    "asrWordErrorRate" : 0.21052631578947367,
+    "attempts" : 1,
+    "audioSeconds" : 11.328,
+    "characters" : 182,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "tr",
+    "firstTokenSeconds" : 0.535471791,
+    "id" : "tr-07",
+    "keptFacts" : 6,
+    "lang" : "tr",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "veritaban"
+    ],
+    "mode" : "claudeGoal",
+    "output" : "/goal Uygulama açılışı şu an 5 saniye sürüyor, 2 saniyenin altına inmesi gerekiyor. Yavaşlık belki resimler yüzünden, belki veri tabanı, bilmiyorum. Kısıtlar: Animasyonları kaldırma.",
+    "rewriteSeconds" : 3.253160416,
+    "tokensPerSecond" : 22.242965847408808,
+    "totalFacts" : 7,
+    "transcript" : "Uygulama açılışı 2 saniyenin altına insin, şu an 5 saniye sürüyor. Belki resimler yüzünden, belki veri tabanı, bilmiyorum. Animasyonları kaldırma.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.0922395,
+    "asrWordErrorRate" : 0.04,
+    "attempts" : 1,
+    "audioSeconds" : 12,
+    "characters" : 196,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "tr",
+    "firstTokenSeconds" : 0.451287625,
+    "id" : "tr-08",
+    "keptFacts" : 7,
+    "lang" : "tr",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Kahve dükkanım için 5 isim önerisi bul.\n\nBağlam:\n- Küçük bir yer, Kadıköy'de, öğrenciler geliyor genelde.\n\nKısıtlar:\n- İngilizce isim istemiyorum.\n\nYanıt biçimi:\n- Yanına birer cümle açıklama yaz.",
+    "rewriteSeconds" : 2.1515675,
+    "tokensPerSecond" : 36.90296068882352,
+    "totalFacts" : 7,
+    "transcript" : "Kahve dükkanım için bir isim bul, 5 öneri ver. Küçük bir yer, Kadıköy'de, öğrenciler geliyor genelde. İngilizce isim istemiyorum. Yanına birer cümle açıklama yaz.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 2.074281208,
+    "asrWordErrorRate" : 0.13043478260869565,
+    "attempts" : 1,
+    "audioSeconds" : 10.88,
+    "characters" : 167,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "tr",
+    "firstTokenSeconds" : 0.317424125,
+    "id" : "tr-09",
+    "keptFacts" : 5,
+    "lang" : "tr",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "/var/log/app\\.log"
+    ],
+    "mode" : "claudeCode",
+    "output" : "Sunucu her gece saat 3 civarı yeniden başlıyor. Log up log dosyasındaki logları inceleyerek yeniden başlatma nedenini söyle.\nKısıtlar: Şimdilik hiçbir şeyi değiştirme.",
+    "rewriteSeconds" : 2.044521584,
+    "tokensPerSecond" : 28.73263288256328,
+    "totalFacts" : 6,
+    "transcript" : "Sunucu her gece saat 3 civarı yeniden başlıyor. Nedenini bu loglar var log up log dosyasında. Şimdilik hiçbir şeyi değiştirme, sadece sebebini söyle.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.4077055,
+    "asrWordErrorRate" : 0.07407407407407407,
+    "attempts" : 1,
+    "audioSeconds" : 12.032,
+    "characters" : 197,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "tr",
+    "firstTokenSeconds" : 0.23412225,
+    "id" : "tr-10",
+    "keptFacts" : 8,
+    "lang" : "tr",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "İkinci el araba alırken dizel mi benzinli mi karar veremem.\n\n**Bağlam**\n- Günde yaklaşık 20 km yapıyorum, çoğu şehir içi.\n\n**Gereksinimler**\n- Artılarını ve eksilerini yaz.\n- Sonunda bir öneri ver.",
+    "rewriteSeconds" : 1.731923833,
+    "tokensPerSecond" : 41.33990073002199,
+    "totalFacts" : 8,
+    "transcript" : "İkinci el araba alacağım, dizel mi benzinli mi karar veremedim. Günde aşağı yukarı 20 km yapıyorum, çoğu şehir içi. Artılarını eksilerini yaz, sonunda da bir öneri ver.",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.427450375,
+    "asrWordErrorRate" : 0.0625,
+    "attempts" : 1,
+    "audioSeconds" : 11.936,
+    "characters" : 92,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "zh",
+    "firstTokenSeconds" : 0.252143583,
+    "id" : "zh-06",
+    "keptFacts" : 6,
+    "lang" : "zh",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "gemini",
+    "output" : "# 限制与格式\n- 不要提投资。\n- 不要提比特币价格。\n- 控制在 300 字以内。\n- 最好打个比方。\n\n# 背景\n- 听众是完全不懂技术的人。\n\n# 任务\n解释一下区块链是什么。",
+    "rewriteSeconds" : 1.184858333,
+    "tokensPerSecond" : 62.332342694315514,
+    "totalFacts" : 6,
+    "transcript" : "解释一下区块链是什么,给完全不懂技术的人听,最好打个比方,不要提投资,也不要提比特币价格,控制在300字以内。",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.591006375,
+    "asrWordErrorRate" : 0.05660377358490566,
+    "attempts" : 1,
+    "audioSeconds" : 12.608,
+    "characters" : 70,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "zh",
+    "firstTokenSeconds" : 0.27601825,
+    "id" : "zh-07",
+    "keptFacts" : 6,
+    "lang" : "zh",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeGoal",
+    "output" : "/goal 把所有接口的响应时间降到 200 毫秒以下。现在最慢的大概一秒多。可能是数据库没加索引，我也不确定。限制：不能改接口的返回格式。",
+    "rewriteSeconds" : 1.333821542,
+    "tokensPerSecond" : 51.67520282517109,
+    "totalFacts" : 6,
+    "transcript" : "把所有接口的响应时间降到200毫秒以下,现在最慢的大概一秒多,可能是数据库没加索引,我也不确定,不能改接口的返回格式。",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.489577125,
+    "asrWordErrorRate" : 0,
+    "attempts" : 1,
+    "audioSeconds" : 13.504,
+    "characters" : 88,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "zh",
+    "firstTokenSeconds" : 0.257679375,
+    "id" : "zh-08",
+    "keptFacts" : 7,
+    "lang" : "zh",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "帮我想一个周末的安排，地点在杭州。\n\n背景：\n- 要带一个三岁的孩子。\n- 中午孩子要睡觉。\n\n限制：\n- 不想去人太多的地方。\n- 开车一小时以内。\n- 下午三点以后再出门。",
+    "rewriteSeconds" : 1.636270708,
+    "tokensPerSecond" : 43.183004360738906,
+    "totalFacts" : 7,
+    "transcript" : "帮我想一个周末的安排,在杭州,带一个三岁的孩子,不想去人太多的地方,开车一小时以内,中午孩子要睡觉,所以下午三点以后再出门。",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.55730575,
+    "asrWordErrorRate" : 0.02,
+    "attempts" : 1,
+    "audioSeconds" : 9.856,
+    "characters" : 59,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "zh",
+    "firstTokenSeconds" : 0.232535416,
+    "id" : "zh-09",
+    "keptFacts" : 5,
+    "lang" : "zh",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "webp"
+    ],
+    "mode" : "claudeCode",
+    "output" : "首页在 Safari 里图片不显示，Chrome 没问题。帮我找原因。\n图片都是 Web 格式的。\n限制：代码先别改。",
+    "rewriteSeconds" : 1.185572875,
+    "tokensPerSecond" : 46.364935169959836,
+    "totalFacts" : 6,
+    "transcript" : "为什么首页在Safari里面图片不显示?Chrome没问题,先帮我找原因,代码先别改,图片都是Web格式的。",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.6356451669999998,
+    "asrWordErrorRate" : 0.020833333333333332,
+    "attempts" : 1,
+    "audioSeconds" : 12.512,
+    "characters" : 107,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "zh",
+    "firstTokenSeconds" : 0.268201125,
+    "id" : "zh-10",
+    "keptFacts" : 8,
+    "lang" : "zh",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "说说考研和直接自学转行做数据分析各自的优缺点。\n\n**背景**\n- 我工作三年了，做运营，想赚数据分析。\n\n**输出形式**\n- 列个表。\n\n**限制**\n- 别灌鸡汤。\n\n**另外提到**\n- 我在考虑要不要考研",
+    "rewriteSeconds" : 1.392728667,
+    "tokensPerSecond" : 43.15438342945131,
+    "totalFacts" : 8,
+    "transcript" : "我在考虑要不要考研,工作三年了,做运营的,想赚数据分析,说说考研和直接自学转行各自的优缺点,列个表,别灌鸡汤。",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.5564831670000001,
+    "asrWordErrorRate" : 0.014492753623188406,
+    "attempts" : 2,
+    "audioSeconds" : 14.528,
+    "characters" : 104,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ja",
+    "firstTokenSeconds" : 0.234884833,
+    "id" : "ja-06",
+    "keptFacts" : 6,
+    "lang" : "ja",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "etf"
+    ],
+    "mode" : "gemini",
+    "output" : "# 制約と形式\n- 手数料と税金のところを中心に。\n- 専門用語はなるべく使わないで。\n- 最後に表でまとめてほしいです。\n\n# 背景\n- 初心者です。\n\n# タスク\n投資信託とEDFの違いを教えてください。",
+    "rewriteSeconds" : 2.908614,
+    "tokensPerSecond" : 43.80480305976549,
+    "totalFacts" : 7,
+    "transcript" : "投資信託とEDFの違いを教えてください。初心者です。えーと、手数料と税金のところを中心に、専門用語はなるべく使わないで、最後に表でまとめてほしいです。",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.474207875,
+    "asrWordErrorRate" : 0.03333333333333333,
+    "attempts" : 1,
+    "audioSeconds" : 10.784,
+    "characters" : 75,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ja",
+    "firstTokenSeconds" : 0.248247833,
+    "id" : "ja-07",
+    "keptFacts" : 5,
+    "lang" : "ja",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeGoal",
+    "output" : "/goal ビルドの警告を全部なくしてください。今は 40 個くらいあります。ちゃんとコードを直してください。制約：警告を無視する設定で消すのはなし。",
+    "rewriteSeconds" : 1.238179708,
+    "tokensPerSecond" : 52.01506356240767,
+    "totalFacts" : 5,
+    "transcript" : "ビルドの警告を全部なくしたい。今は40個くらいあります。ただ、警告を無視する設定で消すのはなしで、ちゃんとコードを直してください。",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.6262193329999999,
+    "asrWordErrorRate" : 0.047619047619047616,
+    "attempts" : 1,
+    "audioSeconds" : 13.184,
+    "characters" : 99,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ja",
+    "firstTokenSeconds" : 0.217756583,
+    "id" : "ja-08",
+    "keptFacts" : 7,
+    "lang" : "ja",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "結婚式"
+    ],
+    "mode" : "universal",
+    "output" : "新郎の友人スピーチを考えてほしい。\n\n背景：\n- 新郎とは高校からの友達で、12 年の付き合い。\n- スピーチは 3 分くらいで。\n- 少し笑える内容にしたい。\n\n制約：\n- 元カノの話は絶対なし。",
+    "rewriteSeconds" : 1.8053490829999999,
+    "tokensPerSecond" : 41.17797313008572,
+    "totalFacts" : 8,
+    "transcript" : "結婚式の友人スピーチを考えてほしい。新郎とは、高校からの友達で、12年の付き合い、3分くらいで、ちょっと笑えるけど、元カノの話は絶対なしで。",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 1.495550167,
+    "asrWordErrorRate" : 0.046875,
+    "attempts" : 1,
+    "audioSeconds" : 12.288,
+    "characters" : 75,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ja",
+    "firstTokenSeconds" : 0.239671584,
+    "id" : "ja-09",
+    "keptFacts" : 6,
+    "lang" : "ja",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "デプロイが昨日から失敗しています。環境変数が足りない可能性がありますが、自信はありません。原因を調べて教えてください。\n制約：本番環境には触らないで。",
+    "rewriteSeconds" : 1.112222209,
+    "tokensPerSecond" : 54.728741750534496,
+    "totalFacts" : 6,
+    "transcript" : "昨日からデプロイが失敗します。多分環境変数が足りないんだと思うけど、自信はないです。原因を調べて教えてください。本番環境には触らないで。",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asksRight" : true,
+    "asrComputeSeconds" : 0.898833,
+    "asrWordErrorRate" : 0.04225352112676056,
+    "attempts" : 1,
+    "audioSeconds" : 13.568,
+    "characters" : 100,
+    "checkerInvented" : [
+
+    ],
+    "checkerLost" : 0,
+    "checkerMissing" : [
+
+    ],
+    "detectedLanguage" : "ja",
+    "firstTokenSeconds" : 0.167428833,
+    "id" : "ja-10",
+    "keptFacts" : 5,
+    "lang" : "ja",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "20|二十"
+    ],
+    "mode" : "chatGPT",
+    "output" : "一週間のスケジュールを作って。\n\n**背景**\n- 英語の勉強を続けたい。\n- 目標は、半年後に海外出張で困らないこと。\n\n**制約**\n- 毎日に10分しか時間がない。\n- アプリは課金したくない。",
+    "rewriteSeconds" : 0.896492083,
+    "tokensPerSecond" : 85.00767230262733,
+    "totalFacts" : 6,
+    "transcript" : "英語の勉強を続けたいんだけど、毎日に10分しか時間がない。目標は、半年後に海外出張で困らないこと。アプリは、課金したくないです。一週間のスケジュールを作って、",
+    "unclear" : [
+
+    ],
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  }
+]

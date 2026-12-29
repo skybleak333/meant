@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Without this entitlement the hardened runtime keeps macOS from asking about the microphone. -->
+	<key>com.apple.security.device.audio-input</key>
+	<true/>
+	<!-- An ad-hoc signature has no Team ID: without this entitlement macOS does not load the frameworks inside the app, and it crashes at launch. -->
+	<key>com.apple.security.cs.disable-library-validation</key>
+	<true/>
+</dict>
+</plist>

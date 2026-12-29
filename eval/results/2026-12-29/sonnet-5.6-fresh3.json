@@ -1,0 +1,244 @@
+[
+ {
+  "id": "g-ru-site-speed",
+  "mode": "claudeCode",
+  "heard": "слушай ну вот наш сайт он какой-то медленный стал последнее время ну прям чувствуется особенно на телефоне и я хз из-за чего посмотри пожалуйста что там может быть и скажи мне ну нормальным языком без терминов",
+  "output": "Наш сайт в последнее время стал медленным, это прям чувствуется, особенно на телефоне, а из-за чего, я не знаю. Посмотри, что там может быть, и расскажи мне нормальным языком, без терминов.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.118
+ },
+ {
+  "id": "g-ru-competitor-app",
+  "mode": "claudeCode",
+  "heard": "короче посмотри вот это приложение duolingo как у них сделаны уведомления ну чтоб человек возвращался и потом посмотри как у нас и скажи чего нам не хватает только не надо копировать один в один",
+  "output": "Посмотри, как в приложении Duolingo сделаны уведомления, которые заставляют человека возвращаться. Потом посмотри, как это сделано у нас, и скажи, чего нам не хватает. Только не надо копировать один в один.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.564
+ },
+ {
+  "id": "g-ru-readme",
+  "mode": "claudeCode",
+  "heard": "так надо переписать ридми а то он щас вообще ни о чем человек заходит и не понимает что это за проект и нафига он ему сделай чтоб за десять секунд было понятно и картинку сверху ну или гифку и установка в одну команду",
+  "output": "Надо переписать README: сейчас он вообще ни о чём, человек заходит и не понимает, что это за проект и зачем он ему. Сделай так, чтобы это было понятно за 10 секунд, сверху поставь картинку или гифку, и установка должна быть в одну команду.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.145
+ },
+ {
+  "id": "g-ru-mom-phone",
+  "mode": "chatGPT",
+  "heard": "мне надо маме выбрать телефон ей шестьдесят восемь она видит плоховато и ей главное чтоб кнопки большие и батарея долго и ну камера внуков снимать до двадцати тысяч а нет до двадцати пяти и не сяоми у неё был не понравился",
+  "output": "Помоги выбрать телефон для мамы, бюджет до 25 000. Ей 68 лет, и видит она плоховато.\n\nГлавное для неё — большие кнопки и долгая работа от батареи, а ещё камера, чтобы снимать внуков. Xiaomi не предлагай: у неё такой был, и ей не понравился.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.557
+ },
+ {
+  "id": "g-ru-bot-crash",
+  "mode": "codex",
+  "heard": "бот в телеграме падает раз в сутки примерно ночью в логах написано out of memory я думаю это из-за картинок которые он кеширует но может и нет найди причину почини и чтоб он сам перезапускался если что",
+  "output": "Бот в Telegram падает примерно раз в сутки, ночью, в логах написано out of memory. Я думаю, это из-за картинок, которые он кеширует, но может и нет. Найди причину и почини. И сделай, чтобы он сам перезапускался, если что.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.555
+ },
+ {
+  "id": "g-ru-vague",
+  "mode": "universal",
+  "heard": "ну вот смотри мне не нравится главная она какая-то скучная сделай поживее но без вот этих всех анимаций которые бесят",
+  "output": "Мне не нравится главная, она какая-то скучная. Сделай её поживее, но без всех этих анимаций, которые бесят.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.107
+ },
+ {
+  "id": "g-uk-invoices",
+  "mode": "claudeCode",
+  "heard": "дивись треба щоб рахунки відправлялися клієнтам автоматично першого числа кожного місяця зараз Оля це робить руками і часто забуває пошту беремо з CRM і копію мені тільки спочатку зроби на тестовому клієнті",
+  "output": "Треба, щоб рахунки клієнтам відправлялися автоматично першого числа кожного місяця. Зараз Оля робить це руками й часто забуває. Пошту бери з CRM, а копію надсилай тільки мені.\n\nСпочатку зроби це на тестовому клієнті.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.554
+ },
+ {
+  "id": "g-uk-trip",
+  "mode": "gemini",
+  "heard": "ми їдемо в Карпати на чотири дні ні стоп на п'ять двоє дорослих і дитина шість років хочемо не дуже складні маршрути і щоб було де поїсти і машини в нас нема",
+  "output": "Ми їдемо в Карпати на 5 днів: двоє дорослих і дитина 6 років. Машини в нас немає. Хочемо не дуже складні маршрути і щоб було де поїсти.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.565
+ },
+ {
+  "id": "g-en-onboarding",
+  "mode": "claudeCode",
+  "heard": "okay so um the onboarding, people drop off at like step three, that's where we ask for the credit card, and I kinda feel we should just move it to the end or maybe drop it, I don't know, look at the numbers in Mixpanel first and then tell me what you'd do, don't change anything yet",
+  "output": "People drop off at around step three of the onboarding, where we ask for the credit card. I kind of feel we should move that to the end or maybe drop it, but I don't know. Look at the numbers in Mixpanel first, then tell me what you'd do.\nDon't change anything yet.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.566
+ },
+ {
+  "id": "g-en-cover-letter",
+  "mode": "chatGPT",
+  "heard": "I need a cover letter for a barista job, um, I worked two years in a bakery, no, three years, and I'm good with people, I don't have like latte art experience and I wanna be honest about that, keep it short, not cheesy",
+  "output": "Write me a cover letter for a barista job. I worked in a bakery for three years and I'm good with people. I don't have latte art experience, and I want to be honest about that.\n\nKeep it short and not cheesy.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.567
+ },
+ {
+  "id": "g-en-flaky",
+  "mode": "cursor",
+  "heard": "the checkout test is flaky, it passes locally but fails on CI like one out of five times, I think it's a race with the Stripe mock but that's a guess, don't just add a sleep, and don't skip it either",
+  "output": "The checkout test is flaky: it passes locally but fails on CI about one out of five times. I think it's a race with the Stripe mock, but that's a guess. Don't just add a sleep, and don't skip the test either.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.564
+ },
+ {
+  "id": "g-en-goal",
+  "mode": "claudeGoal",
+  "heard": "migrate all the class components in src slash legacy to hooks, one commit per component, tests have to stay green the whole time, if something is weird just leave it and write it down in notes.md, it's done when there are no class components left in that folder",
+  "output": "/goal Done when there are no class components left in the src/legacy folder. Migrate all the class components in src/legacy to hooks, with one commit per component. Tests have to stay green the whole time. If something is weird, just leave it and write it down in notes.md.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.565
+ },
+ {
+  "id": "g-es-recipe-app",
+  "mode": "claudeCode",
+  "heard": "mira, en la app de recetas la gente se queja de que, eh, cuando cambian las porciones las cantidades no cambian, o cambian mal, sobre todo con las cucharadas. Arréglalo y, este, pon también gramos y onzas. El diseño ni lo toques.",
+  "output": "En la app de recetas, la gente se queja de que, al cambiar las porciones, las cantidades no cambian o cambian mal, sobre todo con las cucharadas. Arréglalo y pon también gramos y onzas.\nEl diseño no lo toques.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.067
+ },
+ {
+  "id": "g-es-landlord",
+  "mode": "chatGPT",
+  "heard": "necesito escribirle al casero porque la calefacción lleva una semana sin funcionar, no, diez días ya, y tengo un bebé en casa. Que sea educado pero firme, y que quede claro que si no lo arregla esta semana llamo yo a un técnico y se lo descuento del alquiler.",
+  "output": "Escribe un mensaje a mi casero: la calefacción lleva ya 10 días sin funcionar y tengo un bebé en casa. Que sea educado pero firme, y que quede claro que, si no la arregla esta semana, llamo yo a un técnico y se lo descuento del alquiler.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.57
+ },
+ {
+  "id": "g-de-newsletter",
+  "mode": "universal",
+  "heard": "also wir haben so einen Newsletter, ähm, den öffnet kaum noch jemand, früher waren es vierzig Prozent, jetzt so zwölf. Schau dir mal die letzten zehn an und sag mir, woran es liegt, vielleicht sind es die Betreffzeilen. Bitte nicht gleich alles neu schreiben.",
+  "output": "Unseren Newsletter öffnet kaum noch jemand: Früher lag die Öffnungsrate bei 40 %, jetzt bei etwa 12 %. Schau dir die letzten 10 Ausgaben an und sag mir, woran es liegt. Vielleicht sind es die Betreffzeilen.\n\nBitte schreib nicht gleich alles neu.",
+  "ask": null,
+  "missed": [
+   "neu schreiben|umschreiben|neuschreiben"
+  ],
+  "violations": [],
+  "seconds": 1.572
+ },
+ {
+  "id": "g-de-export",
+  "mode": "codex",
+  "heard": "der PDF Export schneidet lange Tabellen ab, also ab Seite zwei fehlt die Kopfzeile, und Umlaute sind kaputt. Bibliothek ist, glaube ich, pdfmake. Keine neue Bibliothek bitte, und teste es mit der Rechnung von Müller.",
+  "output": "Der PDF-Export schneidet lange Tabellen ab: Ab Seite 2 fehlt die Kopfzeile, und die Umlaute sind kaputt. Die Bibliothek ist, glaube ich, pdfmake.\n\nBitte keine neue Bibliothek. Teste es mit der Rechnung von Müller.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.569
+ },
+ {
+  "id": "g-fr-planning",
+  "mode": "claudeCode",
+  "heard": "alors euh le planning de l'équipe, quand quelqu'un pose un congé ça ne se voit pas chez les autres avant de recharger la page. Il faudrait que ce soit en direct. On a déjà des websockets quelque part, je crois, regarde. Et ne touche pas aux droits, c'est sensible.",
+  "output": "Dans le planning de l'équipe, quand quelqu'un pose un congé, les autres ne le voient pas avant de recharger la page. Il faudrait que ce soit en direct. Je crois qu'on a déjà des websockets quelque part, regarde.\nNe touche pas aux droits, c'est sensible.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.57
+ },
+ {
+  "id": "g-pt-podcast",
+  "mode": "chatGPT",
+  "heard": "eu queria um roteiro pro meu podcast, episódio sobre dormir mal, uns quinze minutos, não, vinte minutos, com uma história no começo e três dicas no final, e fala simples porque quem ouve é gente comum, nada de médico falando difícil",
+  "output": "Quero um roteiro de 20 minutos para um episódio do meu podcast sobre dormir mal, com uma história no começo e três dicas no final.\n\nUse uma linguagem simples, porque quem ouve é gente comum. Nada de médico falando difícil.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.568
+ },
+ {
+  "id": "g-it-gym",
+  "mode": "gemini",
+  "heard": "senti ho una palestra piccola e vorrei che la gente prenotasse da sola i corsi, adesso scrivono tutti su WhatsApp ed è un casino. Budget poco, tipo trenta euro al mese. Dimmi che opzioni ci sono, non mi serve un'app fatta da zero.",
+  "output": "Ho una piccola palestra e vorrei che le persone prenotassero da sole i corsi: adesso scrivono tutti su WhatsApp ed è un casino. Dimmi che opzioni ci sono. Il budget è poco, circa 30 euro al mese, e non mi serve un'app fatta da zero.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.572
+ },
+ {
+  "id": "g-pl-shop",
+  "mode": "claudeCode",
+  "heard": "słuchaj w sklepie jak ktoś wpisze kod rabatowy małymi literami to nie działa, a dużymi działa. Napraw to, i niech spacje też nie przeszkadzają. I dodaj test. Cen nie ruszaj.",
+  "output": "W sklepie kod rabatowy wpisany małymi literami nie działa, a wpisany dużymi działa. Napraw to tak, żeby spacje też nie przeszkadzały, i dodaj test.\nCen nie ruszaj.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.564
+ },
+ {
+  "id": "g-zh-minutes",
+  "mode": "universal",
+  "heard": "呃，我这儿有个会议录音的文字稿，大概一个多小时的，帮我整理一下，主要是谁要做什么，什么时候做完，别的不重要。对了，老王说的那个预算的事别写进去，那个还没定。",
+  "output": "帮我整理一份会议录音的文字稿，录音大概一个多小时。主要整理谁要做什么、什么时候做完，别的不重要。\n\n老王说的那个预算的事还没定，别写进去。",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.569
+ },
+ {
+  "id": "g-zh-login",
+  "mode": "claudeCode",
+  "heard": "登录那个页面，手机上键盘弹出来就把按钮挡住了，苹果上是这样，安卓好像没事，我没仔细看。你看看怎么弄，别动电脑版的样式。",
+  "output": "登录页面在手机上键盘弹出来时，按钮会被挡住。苹果手机上是这样，安卓好像没事，不过我没仔细看。你看看怎么弄。\n别动电脑版的样式。",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.564
+ },
+ {
+  "id": "g-ja-report",
+  "mode": "chatGPT",
+  "heard": "えっと、上司に出す週報なんですけど、箇条書きのメモしかなくて、これを読みやすくしてほしいです。三百字、いや、五百字くらいで。かたすぎない感じで、あと遅れてるって話は正直に書いてください。",
+  "output": "上司に出す週報を読みやすくしてほしいです。今は箇条書きのメモしかありません。\n\n500字くらいで、かたすぎない感じにしてください。遅れているという話は正直に書いてください。",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.047
+ },
+ {
+  "id": "g-ko-calendar",
+  "mode": "cursor",
+  "heard": "음 캘린더에서 반복 일정을 지우면 전체가 다 지워져요. 이번 것만 지울지 전체를 지울지 물어보게 해 주세요. 디자인은 기존 팝업 그대로 쓰고, 서버 쪽은 건드리지 마세요.",
+  "output": "캘린더에서 반복 일정을 지우면 전체가 다 지워져요. 이번 것만 지울지 전체를 지울지 물어보게 해 주세요.\n\n디자인은 기존 팝업을 그대로 쓰고, 서버 쪽은 건드리지 마세요.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.564
+ }
+]

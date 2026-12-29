@@ -1,0 +1,104 @@
+[
+ {
+  "id": "pt-01",
+  "mode": "claudeCode",
+  "heard": "Então, é, o relatório de vendas demora muito para abrir, tipo quinze segundos. Queria que abrisse em três, não, em dois segundos. Acho que é a consulta no banco. Não muda o layout.",
+  "output": "O relatório de vendas demora muito para abrir, uns 15 segundos, e eu queria que abrisse em 2 segundos. Acho que o problema é a consulta no banco.\nNão mude o layout.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.049
+ },
+ {
+  "id": "pt-02",
+  "mode": "chatGPT",
+  "heard": "Escreve uma mensagem pro meu vizinho pedindo pra baixar o som depois das dez da noite. Educado, sem brigar. Curtinho.",
+  "output": "Escreve uma mensagem curta para o meu vizinho pedindo para ele baixar o som depois das 10 da noite. Que seja educada, sem brigar.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.142
+ },
+ {
+  "id": "it-01",
+  "mode": "cursor",
+  "heard": "Allora, ehm, nella pagina dei prodotti le immagini si caricano troppo lentamente. Mettiamo il lazy loading, e comprimile a cento, no, a centocinquanta kilobyte. Non toccare le miniature.",
+  "output": "Nella pagina dei prodotti le immagini si caricano troppo lentamente. Metti il lazy loading e comprimile a 150 kilobyte. Non toccare le miniature.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.13
+ },
+ {
+  "id": "it-02",
+  "mode": "gemini",
+  "heard": "Vorrei capire se mi conviene aprire la partita IVA, faccio il grafico, guadagno circa mille euro al mese. Spiegamelo in modo semplice, senza termini legali.",
+  "output": "Vorrei capire se mi conviene aprire la partita IVA: faccio il grafico e guadagno circa 1000 euro al mese. Spiegamelo in modo semplice, senza termini legali.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.042
+ },
+ {
+  "id": "ko-01",
+  "mode": "claudeCode",
+  "heard": "음, 그 회원가입 페이지에서 이메일 인증이 안 와요. 지메일만 그런 것 같은데 확실하지 않아요. 원인만 먼저 찾아 주세요, 코드는 아직 고치지 말고요.",
+  "output": "회원가입 페이지에서 이메일 인증이 안 와요. Gmail만 그런 것 같은데 확실하지는 않아요. 원인만 먼저 찾아 주세요. 코드는 아직 고치지 마세요.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.091
+ },
+ {
+  "id": "ko-02",
+  "mode": "universal",
+  "heard": "친구 생일 파티 계획 좀 짜 줘. 열 명, 아니 열두 명이고 예산은 삼십만 원. 술은 빼고, 집에서 할 거야.",
+  "output": "친구 생일 파티 계획을 좀 짜 줘. 인원은 12명이고 예산은 30만 원이야. 집에서 할 거고, 술은 빼 줘.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.557
+ },
+ {
+  "id": "ar-01",
+  "mode": "claudeCode",
+  "heard": "يعني، صفحة الطلبات بطيئة جداً، تأخذ عشر ثوانٍ تقريباً. أريدها أقل من ثلاث ثوانٍ، لا، ثانيتين. ولا تغيّر التصميم.",
+  "output": "صفحة الطلبات بطيئة جداً، تأخذ نحو 10 ثوانٍ. أريدها أقل من ثانيتين. ولا تغيّر التصميم.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.563
+ },
+ {
+  "id": "ar-02",
+  "mode": "chatGPT",
+  "heard": "اكتب لي رسالة قصيرة لصاحب البيت أن المكيف معطل منذ يوم الأحد. بأسلوب مهذب، وأطلب إصلاحه هذا الأسبوع.",
+  "output": "اكتب لي رسالة قصيرة ومهذبة إلى صاحب البيت أخبره فيها أن المكيف معطل منذ يوم الأحد، وأطلب منه إصلاحه هذا الأسبوع.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.561
+ },
+ {
+  "id": "hi-01",
+  "mode": "cursor",
+  "heard": "अच्छा, वो, ऐप में नोटिफिकेशन दो बार आ रहा है। इसे ठीक करो। शायद समस्या सर्वर में है, पक्का नहीं पता। और डिज़ाइन मत बदलना।",
+  "output": "ऐप में नोटिफ़िकेशन दो बार आ रहा है, इसे ठीक करो। शायद समस्या सर्वर में है, पर मुझे पक्का नहीं पता। डिज़ाइन मत बदलना।",
+  "ask": null,
+  "missed": [
+   "नोटिफिकेशन|सूचना|notification"
+  ],
+  "violations": [],
+  "seconds": 1.16
+ },
+ {
+  "id": "hi-02",
+  "mode": "universal",
+  "heard": "मुझे पाँच दिन का, नहीं, चार दिन का गोवा का प्लान चाहिए। दो लोग, बजट तीस हज़ार रुपये। पार्टी नहीं, बस शांत बीच।",
+  "output": "मुझे गोवा का 4 दिन का प्लान चाहिए, 2 लोगों के लिए, बजट 30,000 रुपये। पार्टी नहीं करनी, बस शांत बीच चाहिए।",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.045
+ }
+]

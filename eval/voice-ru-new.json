@@ -1,0 +1,364 @@
+[
+ {
+  "id": "w-ru-dashboard",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "на дашборде графики грузятся секунд десять, посмотри, может там лишние запросы, и добавь скелетон на время загрузки",
+  "must": [
+   "дашборд|dashboard",
+   "10|десят",
+   "запрос",
+   "скелетон|skeleton"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud; written after the solution was chosen and run once"
+ },
+ {
+  "id": "w-ru-push",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "пуш уведомления приходят два раза, но только у тех, кто обновился, проверь подписку на топики",
+  "must": [
+   "пуш|push|уведомлен",
+   "два|дважды|2",
+   "обнов",
+   "топик|topic"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud; written after the solution was chosen and run once"
+ },
+ {
+  "id": "w-ru-landing-hero",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "сделай хиро секцию на весь экран, с видео на фоне, а заголовок пусть будет покороче",
+  "must": [
+   "hero|хиро|геро",
+   "весь|полн",
+   "видео",
+   "коро|кратк"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud; written after the solution was chosen and run once"
+ },
+ {
+  "id": "w-ru-invoice",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "нужен экспорт инвойсов в пдф и эксель, фильтр по дате, и чтобы бухгалтер мог скачать всё одним архивом",
+  "must": [
+   "инвойс|invoice|счет|счёт",
+   "PDF|пдф",
+   "Excel|эксель",
+   "дат",
+   "архив|zip"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud; written after the solution was chosen and run once"
+ },
+ {
+  "id": "w-ru-typescript",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "перепиши утилиты на тайпскрипт, строгий режим включи, а джест тесты оставь как есть",
+  "must": [
+   "TypeScript|тайпскрипт",
+   "строг|strict",
+   "Jest|джест"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud; written after the solution was chosen and run once"
+ },
+ {
+  "id": "w-ru-staging",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "задеплой на стейджинг, не на прод, и пришли мне ссылку",
+  "must": [
+   "стейджинг|staging",
+   "прод|prod",
+   "ссылк"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud; written after the solution was chosen and run once"
+ },
+ {
+  "id": "w-ru-cards",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "карточки в каталоге разной высоты, выровняй, и ховер сделай помягче, без тени",
+  "must": [
+   "карточ",
+   "выс",
+   "hover|ховер|наведен",
+   "тен"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud; written after the solution was chosen and run once"
+ },
+ {
+  "id": "w-ru-kotlin",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "почему котлин корутина не отменяется, когда закрываю экран, объясни простыми словами и покажи пример",
+  "must": [
+   "Kotlin|котлин",
+   "корутин|coroutine",
+   "прост",
+   "пример"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud; written after the solution was chosen and run once"
+ },
+ {
+  "id": "w-ru-newsletter",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "напиши рассылку про чёрную пятницу, скидка сорок процентов, до воскресенья, без восклицательных знаков",
+  "must": [
+   "ч[её]рн",
+   "40|сорок",
+   "воскресен",
+   "восклицат"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud; written after the solution was chosen and run once"
+ },
+ {
+  "id": "w-ru-webpack",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "сборка вебпаком занимает пять минут, попробуй перейти на вайт, но старые алиасы сохрани",
+  "must": [
+   "Webpack|вебпак",
+   "5|пять",
+   "Vite|вайт",
+   "алиас|alias"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud; written after the solution was chosen and run once"
+ },
+ {
+  "id": "w-ru-graphql",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "в графкуэль схеме поле прайс должно быть обязательным, и добавь пагинацию курсором",
+  "must": [
+   "GraphQL|граф",
+   "price|прайс|цен",
+   "обязательн",
+   "пагинац",
+   "курсор|cursor"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud; written after the solution was chosen and run once"
+ },
+ {
+  "id": "w-ru-ios-widget",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "сделай виджет для айоэс, маленький и средний, показывай только погоду и время заката",
+  "must": [
+   "виджет",
+   "iOS|айос",
+   "маленьк",
+   "средн",
+   "погод",
+   "закат"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud; written after the solution was chosen and run once"
+ },
+ {
+  "id": "w-ru-legal",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "добавь страницу с офертой и куки баннер, текст юридический не придумывай, я пришлю",
+  "must": [
+   "оферт",
+   "cookie|куки",
+   "не придумыва|не выдумыва|не пиши|пришл"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud; written after the solution was chosen and run once"
+ },
+ {
+  "id": "w-ru-n8n",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "настрой вебхук из страйпа, чтобы после оплаты клиент попадал в гугл таблицу",
+  "must": [
+   "webhook|вебхук",
+   "Stripe|страйп",
+   "оплат",
+   "Google|гугл"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud; written after the solution was chosen and run once"
+ },
+ {
+  "id": "w-ru-sidebar",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "сайдбар на мобилке перекрывает контент, сделай бургер меню, а на десктопе не трогай",
+  "must": [
+   "сайдбар|sidebar|боков",
+   "моб",
+   "бургер|burger",
+   "десктоп|desktop|компьютер"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud; written after the solution was chosen and run once"
+ },
+ {
+  "id": "w-ru-python",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "скрипт на питоне падает с ошибкой кодировки на виндоус, на маке всё нормально",
+  "must": [
+   "Python|питон",
+   "кодировк",
+   "Windows|винд",
+   "mac|мак"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud; written after the solution was chosen and run once"
+ },
+ {
+  "id": "w-ru-vacancy",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "напиши вакансию фронтендера, реакт обязательно, вью будет плюсом, зарплату не указывай",
+  "must": [
+   "фронтенд|frontend",
+   "React|реакт",
+   "Vue|вью",
+   "зарплат"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud; written after the solution was chosen and run once"
+ },
+ {
+  "id": "w-ru-claude-plan",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "пока ничего не кодь, сначала составь план и скажи, что тебе непонятно",
+  "must": [
+   "пока|сначала",
+   "план",
+   "непонятн|вопрос|не понят"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud; written after the solution was chosen and run once"
+ },
+ {
+  "id": "w-ru-design",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "дизайн слишком скучный, хочу дерзко, крупная типографика, один акцентный цвет, никаких градиентов",
+  "must": [
+   "скучн",
+   "дерзк",
+   "типографик",
+   "акцент",
+   "градиент"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud; written after the solution was chosen and run once"
+ },
+ {
+  "id": "w-ru-bug-cart",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "если добавить в корзину последний товар и обновить страницу, счётчик показывает ноль",
+  "must": [
+   "корзин",
+   "последн",
+   "обнов",
+   "сч[её]тчик",
+   "0|ноль"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "read aloud; written after the solution was chosen and run once"
+ }
+]

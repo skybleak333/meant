@@ -1,0 +1,402 @@
+[
+ {
+  "id": "uk-01",
+  "mode": "claudeCode",
+  "heard": "Так, е-е, слухай, у нас бот у Telegram, він, ну, іноді не відповідає на команду start. Десь раз на двадцять, ні, на тридцять запусків. Я не впевнений, але мені здається, що проблема в базі. Подивись, будь ласка, і полагодь, але формат повідомлень не міняй.",
+  "output": "Бот у Telegram іноді не відповідає на команду /start, десь раз на 30 запусків. Я не впевнений, але мені здається, що проблема в базі. Подивись і полагодь.\nФормат повідомлень не міняй.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.565
+ },
+ {
+  "id": "uk-02",
+  "mode": "chatGPT",
+  "heard": "Мені треба лист до орендодавця, коротенький. Що в нас з понеділка тече кран у ванній, я вже двічі дзвонив, ніхто не прийшов. Ввічливо, але, ну, щоб він зрозумів, що треба терміново. Без погроз.",
+  "output": "Напиши короткий лист орендодавцю: з понеділка в нас у ванній тече кран, я вже двічі дзвонив, але ніхто не прийшов.\n\nТон ввічливий, але такий, щоб він зрозумів, що це треба зробити терміново. Без погроз.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.562
+ },
+ {
+  "id": "uk-03",
+  "mode": "cursor",
+  "heard": "У списку замовлень додай фільтр за датою. Спочатку я думав за місяцем, але ні, давай за тижнем. І ще сортування, щоб нові були зверху. Кнопку експорту не чіпай.",
+  "output": "У списку замовлень додай фільтр за датою, за тижнем. І ще додай сортування, щоб нові замовлення були зверху.\n\nКнопку експорту не чіпай.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.09
+ },
+ {
+  "id": "uk-04",
+  "mode": "universal",
+  "heard": "Ем, склади мені план поїздки до Львова, на три дні, ні, стривай, на чотири. Нас двоє і собака. Готель не дорожче двох тисяч гривень за ніч. Музеї не треба, краще кав'ярні і щось погуляти.",
+  "output": "Склади мені план поїздки до Львова на чотири дні. Нас двоє і собака. Готель не дорожче 2000 гривень за ніч. Музеї не треба, краще кав'ярні і щось, щоб погуляти.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.569
+ },
+ {
+  "id": "uk-05",
+  "mode": "codex",
+  "heard": "Треба скрипт на Python, який проходить по папці invoices і перейменовує пдф файли за датою. Якщо дати в файлі нема, то пропускає і пише в лог. І готово буде тоді, коли всі тести проходять.",
+  "output": "Мета: Python-скрипт, який проходить по папці invoices і перейменовує PDF-файли за датою.\nОбмеження: якщо дати у файлі немає, пропускати його й писати про це в лог.\nГотово, коли: всі тести проходять.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.569
+ },
+ {
+  "id": "de-01",
+  "mode": "claudeCode",
+  "heard": "Ähm, also, der Login auf der mobilen Seite ist kaputt, man tippt auf Anmelden und es passiert, ja, nichts. Nur auf dem iPhone, glaube ich, auf Android habe ich es nicht getestet. Schau mal in auth.js nach, und bitte keine neuen Abhängigkeiten.",
+  "output": "Der Login auf der mobilen Seite ist kaputt: Man tippt auf Anmelden und es passiert nichts. Ich glaube, das ist nur auf dem iPhone so, auf Android habe ich es nicht getestet. Schau in auth.js nach.\nBitte keine neuen Abhängigkeiten.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.571
+ },
+ {
+  "id": "de-02",
+  "mode": "chatGPT",
+  "heard": "Schreib mir eine Mail an meinen Vermieter, dass die Heizung seit Dienstag ausfällt, äh, nein, seit Mittwoch. Wir haben ein Baby zu Hause, also ist es dringend. Höflich, aber bestimmt. Maximal acht Sätze.",
+  "output": "Schreib mir eine Mail an meinen Vermieter: Die Heizung fällt seit Mittwoch aus. Wir haben ein Baby zu Hause, deshalb ist es dringend.\n\nDer Ton soll höflich, aber bestimmt sein, und die Mail höchstens acht Sätze lang.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.569
+ },
+ {
+  "id": "de-03",
+  "mode": "cursor",
+  "heard": "In der Tabelle mit den Bestellungen, da brauche ich eine Spalte für den Status. Also offen, bezahlt, storniert. Und farbig, grün für bezahlt, rot für storniert, und offen lass einfach grau. Die Breite der anderen Spalten nicht ändern.",
+  "output": "In der Tabelle mit den Bestellungen brauche ich eine Spalte für den Status: offen, bezahlt, storniert. Sie soll farbig sein: grün für bezahlt, rot für storniert, und offen lass einfach grau.\n\nDie Breite der anderen Spalten nicht ändern.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.57
+ },
+ {
+  "id": "de-04",
+  "mode": "universal",
+  "heard": "Ich brauche einen Trainingsplan, zwei Mal, nee, drei Mal die Woche, jeweils so fünfundvierzig Minuten. Ich habe Probleme mit dem Knie, also keine Sprünge und kein Joggen. Zu Hause, ohne Geräte.",
+  "output": "Ich brauche einen Trainingsplan für dreimal die Woche, jeweils etwa 45 Minuten, für zu Hause und ohne Geräte. Ich habe Probleme mit dem Knie, also keine Sprünge und kein Joggen.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.571
+ },
+ {
+  "id": "de-05",
+  "mode": "codex",
+  "heard": "Wir haben im Backend überall noch moment.js und das soll raus, stattdessen date-fns. Erst mal nur im Ordner services, den Rest später. Fertig ist es, wenn die Tests grün sind und moment nirgendwo in services mehr importiert wird.",
+  "output": "Ziel: Im Backend steckt überall noch moment.js. Das soll raus und durch date-fns ersetzt werden.\n\nEinschränkungen: Erst mal nur im Ordner services, den Rest später.\n\nFertig ist es, wenn: die Tests grün sind und moment nirgendwo in services mehr importiert wird.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.577
+ },
+ {
+  "id": "es-01",
+  "mode": "claudeCode",
+  "heard": "A ver, este, el carrito de compras, cuando agregas dos productos iguales, sale duplicado en vez de sumar la cantidad. Eso hay que arreglarlo. Creo que está en cart.ts, no estoy seguro. Y no toques el checkout, por favor.",
+  "output": "En el carrito de compras, cuando agregas dos productos iguales, sale duplicado en vez de sumar la cantidad. Hay que arreglarlo. Creo que está en cart.ts, pero no estoy seguro.\nNo toques el checkout.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.088
+ },
+ {
+  "id": "es-02",
+  "mode": "chatGPT",
+  "heard": "Necesito un correo para un cliente que no ha pagado la factura de octubre, eh, no, perdón, de noviembre. Son cuatrocientos cincuenta euros. Amable pero claro, y que no suene a amenaza.",
+  "output": "Escribe un correo para un cliente que no ha pagado la factura de noviembre, de 450 euros. El tono debe ser amable pero claro, y que no suene a amenaza.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.04
+ },
+ {
+  "id": "es-03",
+  "mode": "cursor",
+  "heard": "En la página de inicio el botón de contacto está muy escondido. Ponlo arriba a la derecha, que se vea en el móvil también. El color, eh, verde, no, mejor el azul de la marca. El resto del menú déjalo igual.",
+  "output": "En la página de inicio, el botón de contacto está muy escondido. Ponlo arriba a la derecha, que se vea también en el móvil, y en el azul de la marca. El resto del menú déjalo igual.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.557
+ },
+ {
+  "id": "es-04",
+  "mode": "universal",
+  "heard": "Hazme una lista de la compra para una cena de ocho personas, dos son vegetarianos y uno es alérgico a los frutos secos. Presupuesto, pues, unos sesenta euros. Nada de pescado.",
+  "output": "Hazme una lista de la compra para una cena de ocho personas, con un presupuesto de unos 60 euros. Dos son vegetarianos y uno es alérgico a los frutos secos. Nada de pescado.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.557
+ },
+ {
+  "id": "es-05",
+  "mode": "codex",
+  "heard": "Quiero un comando que haga copia de seguridad de la base de datos cada noche a las tres, y que guarde solo las últimas siete copias. Si falla, que mande un aviso a Slack. La contraseña no puede estar en el código.",
+  "output": "Quiero un comando que haga una copia de seguridad de la base de datos cada noche a las 3 y que guarde solo las últimas 7 copias. Si falla, que mande un aviso a Slack. La contraseña no puede estar en el código.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.558
+ },
+ {
+  "id": "fr-01",
+  "mode": "claudeCode",
+  "heard": "Euh, alors, le formulaire de contact, il envoie le message deux fois quand on clique vite. Faut désactiver le bouton après le premier clic. Et afficher un petit chargement, genre un spinner. Touche pas au style du formulaire.",
+  "output": "Le formulaire de contact envoie le message deux fois quand on clique vite. Il faut désactiver le bouton après le premier clic et afficher un petit chargement, genre un spinner.\nNe touche pas au style du formulaire.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.08
+ },
+ {
+  "id": "fr-02",
+  "mode": "chatGPT",
+  "heard": "J'aurais besoin d'une lettre de motivation pour un stage en marketing, trois mois, euh non, six mois, à partir de février. Je suis en deuxième année. Une page maximum, et pas trop scolaire.",
+  "output": "Je voudrais une lettre de motivation pour un stage de six mois en marketing, à partir de février. Je suis en deuxième année.\n\nElle doit tenir en une page maximum et ne pas être trop scolaire.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.56
+ },
+ {
+  "id": "fr-03",
+  "mode": "cursor",
+  "heard": "Dans le tableau de bord, remplace le camembert par un graphique en barres. Les couleurs, garde les mêmes. Et ajoute le total en haut, en gras. Ah et l'export PDF, on le fera plus tard.",
+  "output": "Dans le tableau de bord, remplace le camembert par un graphique en barres, en gardant les mêmes couleurs. Ajoute aussi le total en haut, en gras.\n\nL'export PDF, on le fera plus tard.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.557
+ },
+ {
+  "id": "fr-04",
+  "mode": "universal",
+  "heard": "Propose-moi un menu de la semaine pour deux adultes et un enfant de quatre ans. Pas de porc. Et il faut que ça prenne moins de trente minutes le soir. Ah, et le mercredi on mange dehors, donc pas besoin.",
+  "output": "Propose-moi un menu de la semaine pour deux adultes et un enfant de 4 ans, sans porc, avec des plats qui prennent moins de 30 minutes le soir. Pas besoin de prévoir le mercredi, on mange dehors.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.558
+ },
+ {
+  "id": "fr-05",
+  "mode": "codex",
+  "heard": "On doit migrer de Webpack vers Vite. Il faut garder les alias d'import et les variables d'environnement. Je pense que le plugin SVG va poser problème mais je suis pas sûr. C'est terminé quand npm run build passe sans erreur.",
+  "output": "Objectif : migrer de Webpack vers Vite.\nContexte : je pense que le plugin SVG va poser problème, mais je ne suis pas sûr.\nContraintes : garde les alias d'import et les variables d'environnement.\nTerminé quand : `npm run build` passe sans erreur.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.56
+ },
+ {
+  "id": "pl-01",
+  "mode": "claudeCode",
+  "heard": "No więc, yyy, na stronie koszyka kod rabatowy nie działa, jak ktoś wpisze małymi literami. Ma działać niezależnie od wielkości liter. I pokaż komunikat, jak kod wygasł. Nie ruszaj płatności.",
+  "output": "Na stronie koszyka kod rabatowy nie działa, gdy ktoś wpisze go małymi literami. Ma działać niezależnie od wielkości liter. Pokaż też komunikat, kiedy kod wygasł.\nNie ruszaj płatności.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.038
+ },
+ {
+  "id": "pl-02",
+  "mode": "chatGPT",
+  "heard": "Napisz mi maila do szkoły, że syn nie przyjdzie we wtorek, nie, w środę, bo ma wizytę u dentysty. Klasa czwarta b. Krótko i grzecznie.",
+  "output": "Napisz krótkiego i grzecznego maila do szkoły, że mój syn z klasy 4b nie przyjdzie w środę, ponieważ ma wizytę u dentysty.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.129
+ },
+ {
+  "id": "pl-03",
+  "mode": "cursor",
+  "heard": "W tabeli użytkowników dodaj wyszukiwanie po nazwisku i po mailu. Ma szukać dopiero po trzech znakach, nie od razu. Paginacja zostaje jak jest, po dwadzieścia pięć.",
+  "output": "W tabeli użytkowników dodaj wyszukiwanie po nazwisku i po mailu. Ma szukać dopiero po trzech znakach, nie od razu. Paginacja zostaje bez zmian, po 25.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.388
+ },
+ {
+  "id": "pl-04",
+  "mode": "universal",
+  "heard": "Potrzebuję pomysłu na prezent dla taty, sześćdziesiąte urodziny. Lubi wędkowanie i stare samochody. Budżet tak do pięciuset złotych. Tylko żadnych kubków i skarpetek.",
+  "output": "Potrzebuję pomysłu na prezent dla taty na sześćdziesiąte urodziny. Lubi wędkowanie i stare samochody. Budżet to maksymalnie około 500 zł. Tylko żadnych kubków ani skarpetek.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.172
+ },
+ {
+  "id": "pl-05",
+  "mode": "codex",
+  "heard": "Zrób endpoint, który zwraca listę faktur z danego miesiąca. Parametr month w formacie rok myślnik miesiąc. Chyba trzeba dodać indeks na kolumnę created_at, ale nie jestem pewien. Autoryzacji nie zmieniaj.",
+  "output": "Zrób endpoint, który zwraca listę faktur z danego miesiąca, z parametrem month w formacie RRRR-MM. Chyba trzeba dodać indeks na kolumnę created_at, ale nie jestem pewien.\n\nAutoryzacji nie zmieniaj.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.555
+ },
+ {
+  "id": "tr-01",
+  "mode": "claudeCode",
+  "heard": "Şey, ödeme sayfasında, ıı, toplam tutar yanlış hesaplanıyor, indirim iki kere düşülüyor. Bunu düzelt. Sanırım calculateTotal fonksiyonunda, emin değilim. Vergi hesabına dokunma.",
+  "output": "Ödeme sayfasında toplam tutar yanlış hesaplanıyor, indirim iki kere düşülüyor. Bunu düzelt. Sanırım sorun calculateTotal fonksiyonunda, ama emin değilim.\nVergi hesabına dokunma.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.554
+ },
+ {
+  "id": "tr-02",
+  "mode": "chatGPT",
+  "heard": "Müdürüme bir mail yazmam lazım, cuma günü, yok, perşembe günü izin istiyorum. Annem ameliyat olacak. Kısa ve resmi olsun.",
+  "output": "Müdürüme perşembe günü için izin istediğim bir mail yaz. Sebebi, annemin ameliyat olacak olması. Mail kısa ve resmi olsun.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.563
+ },
+ {
+  "id": "tr-03",
+  "mode": "cursor",
+  "heard": "Ürün kartlarına favori butonu ekle, kalp şeklinde olsun. Tıklayınca kırmızı olsun. Giriş yapmamış kullanıcıya giriş penceresi açılsın. Kart boyutunu değiştirme.",
+  "output": "Ürün kartlarına kalp şeklinde bir favori butonu ekle, tıklayınca kırmızı olsun. Giriş yapmamış kullanıcıya giriş penceresi açılsın. Kart boyutunu değiştirme.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.563
+ },
+ {
+  "id": "tr-04",
+  "mode": "universal",
+  "heard": "Dört kişilik bir aile için Antalya'da bir haftalık tatil planı yap. Çocuklar altı ve dokuz yaşında. Bütçe elli bin lira, yok, altmış bin olsun. Müze istemiyoruz, deniz ve doğa.",
+  "output": "Antalya'da dört kişilik ailemiz için bir haftalık tatil planı yap. Çocuklar 6 ve 9 yaşında. Bütçemiz 60.000 lira. Müze istemiyoruz, deniz ve doğa istiyoruz.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.563
+ },
+ {
+  "id": "tr-05",
+  "mode": "codex",
+  "heard": "Projedeki bütün var kullanımlarını let ya da const yap. Sadece src klasöründe, test klasörüne şimdilik dokunma. Lint hatasız geçince iş bitmiş sayılır.",
+  "output": "Hedef: Projedeki bütün `var` kullanımlarını `let` ya da `const` yap.\n\nKısıtlar: Sadece `src` klasöründe çalış, test klasörüne şimdilik dokunma.\n\nBitti sayılma koşulu: Lint hatasız geçiyor.",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.56
+ },
+ {
+  "id": "zh-01",
+  "mode": "claudeCode",
+  "heard": "那个，嗯，用户列表页面翻页有问题，点第二页还是显示第一页的数据。你看一下UserList.vue，把它修好。样式不要动。",
+  "output": "用户列表页面翻页有问题：点第二页还是显示第一页的数据。看一下 UserList.vue，把它修好。\n样式不要动。",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.036
+ },
+ {
+  "id": "zh-02",
+  "mode": "chatGPT",
+  "heard": "帮我写一封邮件给客户，说发货要推迟，本来是周三，现在改成周五，不对，下周一。原因是仓库盘点。语气要诚恳，别太长。",
+  "output": "帮我给客户写一封邮件，告诉他们发货要推迟到下周一，原因是仓库盘点。语气要诚恳，别太长。",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.558
+ },
+ {
+  "id": "zh-03",
+  "mode": "cursor",
+  "heard": "在设置页面加一个深色模式的开关，默认跟随系统。用户选了以后要记住，存在localStorage里。字体大小先不要改。",
+  "output": "在设置页面加一个深色模式开关，默认跟随系统。用户选择之后要记住，存在 localStorage 里。字体大小先不要改。",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.557
+ },
+ {
+  "id": "zh-04",
+  "mode": "universal",
+  "heard": "我想给我妈买个生日礼物，她六十五岁，喜欢种花，也喜欢听戏。预算大概五百块，呃，不对，八百以内吧。不要保健品。给我五个建议。",
+  "output": "我想给我妈买个生日礼物，她65岁，喜欢种花，也喜欢听戏。预算800元以内。不要保健品。给我5个建议。",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.155
+ },
+ {
+  "id": "zh-05",
+  "mode": "codex",
+  "heard": "写一个Python脚本，把data文件夹里的CSV合并成一个文件，按日期排序，重复的行去掉。空文件跳过，不要报错。只用标准库，别用pandas。",
+  "output": "写一个Python脚本，把data文件夹里的CSV合并成一个文件，按日期排序，去掉重复的行。空文件直接跳过，不要报错。只用标准库，不要用pandas。",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.038
+ },
+ {
+  "id": "ja-01",
+  "mode": "claudeCode",
+  "heard": "えっと、ログイン画面なんですけど、パスワードを間違えた時にエラーが出ないんですよね。赤い文字でエラーを出してほしいです。あ、ボタンのデザインは変えないでください。",
+  "output": "ログイン画面で、パスワードを間違えた時にエラーが出ません。赤い文字でエラーを出してほしいです。\nボタンのデザインは変えないでください。",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.054
+ },
+ {
+  "id": "ja-02",
+  "mode": "chatGPT",
+  "heard": "取引先にメールを書いてほしくて、打ち合わせを火曜日から、えー、木曜日じゃなくて金曜日に変更したいんです。時間は同じ十四時。丁寧に、短めで。",
+  "output": "取引先に送るメールを書いてください。打ち合わせを火曜日から金曜日に変更したいという内容で、時間は同じ14時です。丁寧に、短めでお願いします。",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.561
+ },
+ {
+  "id": "ja-03",
+  "mode": "cursor",
+  "heard": "商品一覧ページに並び替えを追加して。価格の安い順と高い順、あと新着順。デフォルトは新着順で。フィルターはそのままにしておいて。",
+  "output": "商品一覧ページに並び替えを追加して。並び順は価格の安い順、高い順、新着順で、デフォルトは新着順にして。フィルターはそのままにしておいて。",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.109
+ },
+ {
+  "id": "ja-04",
+  "mode": "universal",
+  "heard": "京都の旅行プランを考えてほしい。二泊三日で、大人二人。予算は一人五万円、いや、四万円くらい。お寺は去年行ったので今回はなしで、美味しいものとカフェ中心で。",
+  "output": "京都の二泊三日の旅行プランを考えてほしい。大人2人で、予算は1人4万円くらい。\nお寺は去年行ったので今回はなしで、美味しいものとカフェを中心にしてほしい。",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.129
+ },
+ {
+  "id": "ja-05",
+  "mode": "codex",
+  "heard": "utils.tsの中の日付の関数をテストしてほしい。Vitestを使って、うるう年と月末のケースを必ず入れて。関数自体は直さないで、バグがあったら報告だけして。",
+  "output": "utils.tsの中の日付の関数を、Vitestを使ってテストしてほしい。うるう年と月末のケースは必ず入れて。\n\n関数自体は直さないで、バグがあったら報告だけして。",
+  "ask": null,
+  "missed": [],
+  "violations": [],
+  "seconds": 1.057
+ }
+]
